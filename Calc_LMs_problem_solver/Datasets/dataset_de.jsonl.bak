@@ -1,0 +1,1306 @@
+{"grade": "3-4", "input": "Wenn du zwei Äpfel hast und du gibst einen deinem Freund. Wie viele Äpfel hast du noch?", "target": "2 - 1"}
+{"grade": "3-4", "input": "Lena kauft 5 rote und 7 blaue Stifte. Wie viele Stifte hat sie zusammen?", "target": "5 + 7"}
+{"grade": "3-4", "input": "Tom hat 15 Murmeln und verliert 6 davon. Wie viele Murmeln bleiben ihm?", "target": "15 - 6"}
+{"grade": "3-4", "input": "In einer Eierschachtel sind 4 Reihen mit je 6 Eiern. Wie viele Eier sind in der Schachtel?", "target": "4 * 6"}
+{"grade": "3-4", "input": "28 Bonbons werden gerecht auf 4 Kinder verteilt. Wie viele Bonbons bekommt jedes Kind?", "target": "28 / 4"}
+{"grade": "3-4", "input": "Ein Brötchen kostet 50 Cent. Mia kauft 3 Brötchen. Wie viel muss sie bezahlen?", "target": "50 * 3"}
+{"grade": "3-4", "input": "Tim bezahlt ein Buch für 7 Euro mit einem 10-Euro-Schein. Wie viel Wechselgeld bekommt er?", "target": "10 - 7"}
+{"grade": "3-4", "input": "Ein 8 m langes Seil wird in 2 m lange Stücke geschnitten. Wie viele Stücke erhält man?", "target": "8 / 2"}
+{"grade": "3-4", "input": "Der Film beginnt um 14 Uhr und dauert 2 Stunden. Wann endet der Film?", "target": "14 + 2"}
+{"grade": "3-4", "input": "Emma übt 30 Minuten Klavier und danach noch 25 Minuten. Wie lange übt sie insgesamt?", "target": "30 + 25"}
+{"grade": "3-4", "input": "Auf dem Schulhof stehen 5 Fahrradständer. In jedem Ständer stehen 3 Fahrräder. Wie viele Fahrräder sind es?", "target": "5 * 3"}
+{"grade": "3-4", "input": "17 Äpfel werden auf 4 Körbe verteilt. In jedem Korb liegen gleich viele Äpfel. Wie viele Äpfel bleiben übrig?", "target": "17 - 4 * 4"}
+{"grade": "3-4", "input": "Jonas spart jede Woche 2 Euro. Nach wie vielen Wochen hat er 14 Euro gespart?", "target": "14 / 2"}
+{"grade": "3-4", "input": "Das Buch hat 243 Seiten. Sara hat schon 128 Seiten gelesen. Wie viele Seiten fehlen noch?", "target": "243 - 128"}
+{"grade": "3-4", "input": "Eine Torte wird in 8 Stücke geteilt. Jedes Stück kostet 2 Euro. Wie teuer ist die ganze Torte?", "target": "8 * 2"}
+{"grade": "3-4", "input": "In der Klasse sind 24 Kinder. 9 Kinder gehen in die Pause. Wie viele Kinder bleiben im Raum?", "target": "24 - 9"}
+{"grade": "3-4", "input": "48 Puzzleteile werden in Päckchen zu 6 Teilen verpackt. Wie viele Päckchen ergeben sich?", "target": "48 / 6"}
+{"grade": "3-4", "input": "Ein Sprungbrett ist 3 m breit. Wie breit sind 5 solche Bretter nebeneinander?", "target": "5 * 3"}
+{"grade": "3-4", "input": "Paul schläft von 20 Uhr abends bis 6 Uhr morgens. Wie viele Stunden schläft er?", "target": "24 - 20 + 6"}
+{"grade": "3-4", "input": "Anna hat 8 Euro und bekommt von ihrer Oma 5 Euro dazu. Wie viel Geld hat sie jetzt?", "target": "8 + 5"}
+{"grade": "3-4", "input": "Ein quadratisches Beet hat eine Seitenlänge von 4 m. Wie groß ist der Umfang des Beetes?", "target": "4 * 4"}
+{"grade": "3-4", "input": "Ein Rechteck ist 5 cm lang und 3 cm breit. Wie groß ist sein Umfang?", "target": "2 * (5 + 3)"}
+{"grade": "3-4", "input": "Ein Auto hat 4 Räder. Wie viele Räder haben 9 Autos zusammen?", "target": "9 * 4"}
+{"grade": "3-4", "input": "36 Äpfel werden gleichmäßig auf 6 Teller verteilt. Wie viele Äpfel liegen auf jedem Teller?", "target": "36 / 6"}
+{"grade": "3-4", "input": "Im Bus sitzen 34 Fahrgäste. An der Haltestelle steigen 12 Fahrgäste zu. Wie viele sind jetzt im Bus?", "target": "34 + 12"}
+{"grade": "3-4", "input": "Ein Kuchen wird in 16 Stücke geschnitten. 7 Stücke werden gegessen. Wie viele Stücke bleiben übrig?", "target": "16 - 7"}
+{"grade": "3-4", "input": "Ein Lolli kostet 1 Euro. Wie viel kosten 2 Lollis?", "target": "2 * 1"}
+{"grade": "3-4", "input": "Ein Gartenschlauch ist 12 m lang. 5 m liegen im Beet. Wie viel Schlauch liegt frei?", "target": "12 - 5"}
+{"grade": "3-4", "input": "Eine Spinne hat 8 Beine. Wie viele Beine haben 7 Spinnen zusammen?", "target": "7 * 8"}
+{"grade": "3-4", "input": "64 Murmeln passen gleichmäßig in 8 Gläser. Wie viele Murmeln sind in jedem Glas?", "target": "64 / 8"}
+{"grade": "3-4", "input": "7 Vögel sitzen auf einem Zaun, 3 fliegen weg. Wie viele bleiben sitzen?", "target": "7 - 3"}
+{"grade": "3-4", "input": "In einem Aquarium sind 12 Fische. 5 werden dazugekauft. Wie viele sind es jetzt?", "target": "12 + 5"}
+{"grade": "3-4", "input": "Ein Buch hat 96 Seiten. Tim liest 34 Seiten. Wie viele Seiten sind noch übrig?", "target": "96 - 34"}
+{"grade": "3-4", "input": "4 Kinder bekommen je 5 Bonbons. Wie viele Bonbons werden insgesamt verteilt?", "target": "4 * 5"}
+{"grade": "3-4", "input": "54 Blumen werden auf 6 Vasen verteilt. Wie viele Blumen stehen in jeder Vase?", "target": "54 / 6"}
+{"grade": "3-4", "input": "Ein Schokoriegel kostet 2 Euro. Wie viel kosten 9 Riegel zusammen?", "target": "9 * 2"}
+{"grade": "3-4", "input": "Mama kauft für 15 Euro ein und bezahlt mit einem 20-Euro-Schein. Wie viel Wechselgeld bekommt sie?", "target": "20 - 15"}
+{"grade": "3-4", "input": "Ein Auto fährt 30 km und danach noch 45 km. Wie weit fährt es insgesamt?", "target": "30 + 45"}
+{"grade": "3-4", "input": "In der Klasse sind 20 Kinder, davon 12 Mädchen. Wie viele Jungen sind in der Klasse?", "target": "20 - 12"}
+{"grade": "3-4", "input": "Eine Woche hat 7 Tage. Wie viele Tage haben 3 Wochen?", "target": "3 * 7"}
+{"grade": "3-4", "input": "63 Äpfel werden gerecht auf 9 Körbe verteilt. Wie viele Äpfel liegen in jedem Korb?", "target": "63 / 9"}
+{"grade": "3-4", "input": "Eine Schulstunde dauert 45 Minuten. Wie lange dauern 2 Schulstunden?", "target": "45 + 45"}
+{"grade": "3-4", "input": "Der Wecker klingelt um 7 Uhr. Leo schläft noch 8 Stunden. Wie spät ist es dann?", "target": "7 + 8"}
+{"grade": "3-4", "input": "Im Klassenzimmer stehen 8 Tische, an jedem 4 Stühle. Wie viele Stühle sind es?", "target": "8 * 4"}
+{"grade": "3-4", "input": "36 Kaugummis werden gerecht auf 6 Kinder verteilt. Wie viele bekommt jedes Kind?", "target": "36 / 6"}
+{"grade": "3-4", "input": "Ein Lineal ist 30 cm lang. Wie lang sind 4 Lineale hintereinander?", "target": "4 * 30"}
+{"grade": "3-4", "input": "Das Buch hat 99 Seiten. Lisa hat schon 45 Seiten gelesen. Wie viele Seiten fehlen?", "target": "99 - 45"}
+{"grade": "3-4", "input": "Auf dem Schreibtisch liegen zwei Stapel mit je 25 Blättern. Wie viele Blätter sind es?", "target": "25 + 25"}
+{"grade": "3-4", "input": "16 Eier stehen in Reihen zu 4 Eiern. Wie viele Reihen sind das?", "target": "16 / 4"}
+{"grade": "3-4", "input": "In 7 Päckchen sind je 3 Kekse. Wie viele Kekse sind es zusammen?", "target": "7 * 3"}
+{"grade": "3-4", "input": "Auf dem Bauernhof sind 18 Hühner und 11 Enten. Wie viele Tiere sind es zusammen?", "target": "18 + 11"}
+{"grade": "3-4", "input": "40 Gummibärchen werden gerecht auf 5 Kinder verteilt. Wie viele bekommt jedes Kind?", "target": "40 / 5"}
+{"grade": "3-4", "input": "Eine Packung enthält 10 Stifte. Wie viele Stifte sind in 6 Packungen?", "target": "10 * 6"}
+{"grade": "3-4", "input": "Sara hat 8 Aufkleber und Mia hat 9 Aufkleber. Wie viele haben sie zusammen?", "target": "8 + 9"}
+{"grade": "3-4", "input": "Ein Dutzend Eier sind 12 Eier. Wie viele Eier sind 3 Dutzend?", "target": "3 * 12"}
+{"grade": "3-4", "input": "Ein Gartenzaun ist 50 m lang. 12 m sind schon montiert. Wie viel Zaun fehlt noch?", "target": "50 - 12"}
+{"grade": "3-4", "input": "Im Kino gibt es 6 Reihen mit je 9 Sitzplätzen. Wie viele Plätze sind es?", "target": "6 * 9"}
+{"grade": "3-4", "input": "48 Bonbons werden in 8 Tüten gefüllt. Wie viele Bonbons sind in jeder Tüte?", "target": "48 / 8"}
+{"grade": "3-4", "input": "Das Doppelte von 13.", "target": "2 * 13"}
+{"grade": "3-4", "input": "Die Hälfte von 50.", "target": "50 / 2"}
+{"grade": "3-4", "input": "Paul baut 3 Türme mit je 8 Bausteinen und legt noch 4 Bausteine dazu. Wie viele Bausteine sind es?", "target": "3 * 8 + 4"}
+{"grade": "3-4", "input": "Eine Stunde hat 60 Minuten. Wie viele Minuten haben 2 Stunden?", "target": "2 * 60"}
+{"grade": "3-4", "input": "Ein 120 cm langes Tuch wird um 45 cm gekürzt. Wie lang ist es danach?", "target": "120 - 45"}
+{"grade": "3-4", "input": "In 7 Körben liegen je 9 Äpfel. Wie viele Äpfel sind es?", "target": "9 * 7"}
+{"grade": "3-4", "input": "72 Murmeln werden auf 9 Kinder verteilt. Wie viele bekommt jedes Kind?", "target": "72 / 9"}
+{"grade": "3-4", "input": "Ein Fahrrad hat 2 Räder. Wie viele Räder haben 15 Fahrräder?", "target": "15 * 2"}
+{"grade": "3-4", "input": "Finn hat 11 Sticker und bekommt 6 dazu. Wie viele hat er jetzt?", "target": "11 + 6"}
+{"grade": "3-4", "input": "Von 30 Eiswürfeln sind 19 geschmolzen. Wie viele sind übrig?", "target": "30 - 19"}
+{"grade": "3-4", "input": "4 Spielzeugautos kosten je 25 Cent. Wie viel kosten sie zusammen?", "target": "4 * 25"}
+{"grade": "3-4", "input": "Von 200 Blättern sind 75 schon beschrieben. Wie viele sind noch frei?", "target": "200 - 75"}
+{"grade": "3-4", "input": "Wie viel ist 8 mal 8?", "target": "8 * 8"}
+{"grade": "3-4", "input": "64 Sticker passen auf 8 Seiten. Wie viele Sticker sind auf jeder Seite?", "target": "64 / 8"}
+{"grade": "3-4", "input": "In 3 Nestern liegen je 9 Eier. Wie viele Eier sind es?", "target": "3 * 9"}
+{"grade": "3-4", "input": "45 Seiten sollen auf 5 Tage verteilt werden. Wie viele Seiten pro Tag?", "target": "45 / 5"}
+{"grade": "3-4", "input": "Lena fädelt 15 rote und 27 blaue Perlen auf. Wie viele Perlen sind es zusammen?", "target": "15 + 27"}
+{"grade": "3-4", "input": "Von 100 Bonbons sind 57 gegessen. Wie viele sind übrig?", "target": "100 - 57"}
+{"grade": "3-4", "input": "Im Festzelt stehen 6 Tische mit je 7 Stühlen. Wie viele Stühle sind es?", "target": "6 * 7"}
+{"grade": "3-4", "input": "24 Sticker werden auf 6 Seiten geklebt, auf jeder Seite gleich viele. Wie viele pro Seite?", "target": "24 / 6"}
+{"grade": "3-4", "input": "Wie viel ist 9 plus 9?", "target": "9 + 9"}
+{"grade": "3-4", "input": "In 3 Schachteln sind je 12 Buntstifte. Wie viele Stifte sind es?", "target": "12 * 3"}
+{"grade": "3-4", "input": "In einer Schublade liegen 6 blaue und 9 grüne Socken. Wie viele Socken sind es zusammen?", "target": "6 + 9"}
+{"grade": "3-4", "input": "In der Puzzlebox sind schon 14 Teile richtig gelegt, 15 fehlen noch. Wie viele Teile hat das Puzzle?", "target": "14 + 15"}
+{"grade": "3-4", "input": "In der Klasse sind 18 Mädchen und 14 Jungen. Wie viele Kinder sind es?", "target": "18 + 14"}
+{"grade": "3-4", "input": "Von 27 Luftballons platzen 8. Wie viele bleiben übrig?", "target": "27 - 8"}
+{"grade": "3-4", "input": "Ein Regal hat 5 Fächer, in jedem liegen 6 Bücher. Wie viele Bücher sind es?", "target": "5 * 6"}
+{"grade": "3-4", "input": "42 Äpfel werden gleichmäßig auf 7 Teller gelegt. Wie viele Äpfel liegen auf jedem Teller?", "target": "42 / 7"}
+{"grade": "3-4", "input": "Eine Kerze kostet 3 Euro. Wie viel kosten 3 Kerzen zusammen?", "target": "3 * 3"}
+{"grade": "3-4", "input": "Mia hat 75 Cent und bekommt 25 Cent dazu. Wie viele Cent hat sie jetzt?", "target": "75 + 25"}
+{"grade": "3-4", "input": "Ein Lied dauert 2 Minuten. Wie lange dauern 4 Lieder?", "target": "4 * 2"}
+{"grade": "3-4", "input": "Ein Seil ist 84 cm lang, 45 cm liegen auf dem Tisch. Wie viele cm liegen unter dem Tisch?", "target": "84 - 45"}
+{"grade": "3-4", "input": "Oma hat 60 Murmeln, Omi hat halb so viele. Wie viele Murmeln hat Omi?", "target": "60 / 2"}
+{"grade": "3-4", "input": "Sema hat 12 Aufkleber, Anna hat doppelt so viele. Wie viele Aufkleber hat Anna?", "target": "12 * 2"}
+{"grade": "3-4", "input": "In 4 Sportkisten sind je 6 Bälle. Wie viele Bälle sind es zusammen?", "target": "4 * 6"}
+{"grade": "3-4", "input": "56 Kerzen werden gleichmäßig auf 8 Kränze verteilt. Wie viele Kerzen hat jeder Kranz?", "target": "56 / 8"}
+{"grade": "3-4", "input": "Ein Heft kostet 2 Euro. Wie viel kosten 5 Hefte?", "target": "5 * 2"}
+{"grade": "3-4", "input": "Ein Ordner hat 26 Seiten, 8 sind schon beschrieben. Wie viele Seiten sind noch frei?", "target": "26 - 8"}
+{"grade": "3-4", "input": "Der Zug hat 45 Plätze, 28 sind belegt. Wie viele Plätze sind frei?", "target": "45 - 28"}
+{"grade": "3-4", "input": "Auf 4 Tischen liegen je 2 Bücher. Wie viele Bücher sind es?", "target": "4 * 2"}
+{"grade": "3-4", "input": "Ein Ei kostet 40 Cent. Wie viel kosten 4 Eier?", "target": "4 * 40"}
+{"grade": "3-4", "input": "Nina hat 18 Plättchen und gibt 7 davon ab. Wie viele bleiben ihr?", "target": "18 - 7"}
+{"grade": "3-4", "input": "Auf der Wiese sind 13 Schafe und 9 Ziegen. Wie viele Tiere sind es?", "target": "13 + 9"}
+{"grade": "3-4", "input": "24 Bilder werden auf 4 Seiten geklebt, auf jede gleich viele. Wie viele pro Seite?", "target": "24 / 4"}
+{"grade": "3-4", "input": "Ein Pullover kostet 18 Euro und ein Schal 7 Euro. Wie viel kosten beide zusammen?", "target": "18 + 7"}
+{"grade": "3-4", "input": "Wie viel ist das Dreifache von 7?", "target": "3 * 7"}
+{"grade": "3-4", "input": "Wie viel ist ein Viertel von 8?", "target": "8 / 4"}
+{"grade": "3-4", "input": "Wie viel ist die Hälfte von 100?", "target": "100 / 2"}
+{"grade": "3-4", "input": "Berechne 8 mal 5.", "target": "8 * 5"}
+{"grade": "3-4", "input": "Berechne 40 geteilt durch 8.", "target": "40 / 8"}
+{"grade": "3-4", "input": "Tim hat 23 Euro und gibt 8 Euro für ein Geschenk aus. Wie viel bleibt ihm?", "target": "23 - 8"}
+{"grade": "3-4", "input": "3 Autos haben zusammen 12 Räder. Wie viele Räder hat ein Auto?", "target": "12 / 3"}
+{"grade": "3-4", "input": "Im Bus sind 21 Fahrgäste, an der Haltestelle steigen 9 aus. Wie viele bleiben im Bus?", "target": "21 - 9"}
+{"grade": "3-4", "input": "Leila steckt 36 Blumen in Vasen zu je 6. Wie viele Vasen braucht sie?", "target": "36 / 6"}
+{"grade": "3-4", "input": "Ein Würfel hat 6 Flächen. Wie viele Flächen haben 3 Würfel zusammen?", "target": "3 * 6"}
+{"grade": "3-4", "input": "Papa wiegt 90 kg, sein Sohn 30 kg. Wie viel schwerer ist Papa?", "target": "90 - 30"}
+{"grade": "3-4", "input": "7 Nachbarn geben je 2 Euro für ein Geschenk. Wie viel Geld kommt zusammen?", "target": "7 * 2"}
+{"grade": "3-4", "input": "Im Saal stehen 4 Reihen mit je 9 Stühlen. Wie viele Stühle sind es?", "target": "4 * 9"}
+{"grade": "3-4", "input": "35 Bonbons werden gerecht auf 5 Kinder verteilt. Wie viele bekommt jedes Kind?", "target": "35 / 5"}
+{"grade": "3-4", "input": "In zwei Tüten sind 14 und 18 Gummibärchen. Wie viele sind es zusammen?", "target": "14 + 18"}
+{"grade": "3-4", "input": "45 Sticker werden auf 9 Kinder verteilt. Wie viele bekommt jedes Kind?", "target": "45 / 9"}
+{"grade": "3-4", "input": "Der Film beginnt um 18 Uhr und dauert 2 Stunden. Wann endet er?", "target": "18 + 2"}
+{"grade": "3-4", "input": "Hannah hat 28 Sticker und verschenkt 13. Wie viele bleiben ihr?", "target": "28 - 13"}
+{"grade": "3-4", "input": "Sam fährt morgens 15 km und nachmittags 12 km. Wie viele Kilometer sind das zusammen?", "target": "15 + 12"}
+{"grade": "3-4", "input": "Wie viel ist das Doppelte von 11?", "target": "2 * 11"}
+{"grade": "3-4", "input": "In 3 Fotoalben sind je 8 Bilder. Wie viele Bilder sind es zusammen?", "target": "3 * 8"}
+{"grade": "3-4", "input": "Ein Buch hat 88 Seiten. Leo liest 23. Wie viele Seiten fehlen noch?", "target": "88 - 23"}
+{"grade": "3-4", "input": "72 Kaugummis werden auf 8 Kinder verteilt. Wie viele bekommt jedes Kind?", "target": "72 / 8"}
+{"grade": "3-4", "input": "3 Kinotickets kosten je 4 Euro. Wie viel kosten sie zusammen?", "target": "3 * 4"}
+{"grade": "3-4", "input": "Im Speisesaal stehen 6 Tische mit je 4 Stühlen. Wie viele Stühle sind es?", "target": "6 * 4"}
+{"grade": "3-4", "input": "30 Brezeln werden in Tüten zu je 6 gepackt. Wie viele Tüten ergeben sich?", "target": "30 / 6"}
+{"grade": "3-4", "input": "Eine Runde dauert 3 Minuten. Wie lange dauern 3 Runden?", "target": "3 * 3"}
+{"grade": "3-4", "input": "Eine Bibliothek hat 7 Regale mit je 15 Büchern. Wie viele Bücher sind es insgesamt?", "target": "7 * 15"}
+{"grade": "3-4", "input": "Marco bezahlt 2 Kinokarten für je 9 Euro. Wie viel bezahlt er zusammen?", "target": "2 * 9"}
+{"grade": "3-4", "input": "Ein Schwimmbecken ist 25 m lang. Wie viele Meter sind 8 Bahnen?", "target": "8 * 25"}
+{"grade": "3-4", "input": "Eine Klasse fährt mit 24 Kindern in einen Park. 9 bleiben im Bus zurück. Wie viele steigen aus?", "target": "24 - 9"}
+{"grade": "3-4", "input": "Ein Timer tickt 60 Sekunden pro Minute. Wie viele Sekunden sind 7 Minuten?", "target": "7 * 60"}
+{"grade": "3-4", "input": "Auf einem Teller liegen 6 Äpfel. Auf 4 Tellern? (gleich viele)", "target": "6 * 4"}
+{"grade": "3-4", "input": "Ein Ball kostet 5 Euro und ein Schläger 12 Euro. Wie viel sind beide zusammen?", "target": "5 + 12"}
+{"grade": "3-4", "input": "Ein Auto fährt 30 km in einer Stunde. Wie weit fährt es in 5 Stunden?", "target": "5 * 30"}
+{"grade": "3-4", "input": "Ein Gärtner pflanzt 18 Setzlinge. 7 welken. Wie viele wachsen noch?", "target": "18 - 7"}
+{"grade": "3-4", "input": "Ein Ordner fasst 12 Blätter. Wie viele Blätter sind in 6 Ordnern?", "target": "6 * 12"}
+{"grade": "3-4", "input": "Eine Tüte enthält 30 Bonbons. 4 Kinder teilen sie gerecht. Wie viele pro Kind?", "target": "30 / 4"}
+{"grade": "3-4", "input": "Ein Fahrrad hat 2 Räder. Wie viele Räder haben 14 Fahrräder?", "target": "14 * 2"}
+{"grade": "3-4", "input": "Kira zählt 45 Sterne. Sie sieht noch 28 dazu. Wie viele sieht sie insgesamt?", "target": "45 + 28"}
+{"grade": "3-4", "input": "Ein Kuchen wiegt 800 g und wird in 4 Teile geteilt. Wie schwer ist ein Teil?", "target": "800 / 4"}
+{"grade": "3-4", "input": "Ein Leuchtturm hat 3 Lichter in 5 Farben? Nein: Er hat 5 Leuchten und jede zeigt 3 Lichter. Wie viele?", "target": "5 * 3"}
+{"grade": "3-4", "input": "Auf einem Baum sitzen 34 Vögel. 16 fliegen weg. Wie viele bleiben?", "target": "34 - 16"}
+{"grade": "3-4", "input": "Ein Zugfenster ist 1 m breit. Zusammen sind 15 Fenster in einer Reihe? Wie viele Meter breit ist die Reihe?", "target": "15 * 1"}
+{"grade": "3-4", "input": "Eine Bäckerei backt 4 Bleche mit je 12 Brötchen. Wie viele Brötchen?", "target": "4 * 12"}
+{"grade": "3-4", "input": "Lina hat 8 Euro und spart noch 30 Wochen je 2 Euro. Wie viel hat sie nach dem Sparen?", "target": "8 + 30 * 2"}
+{"grade": "3-4", "input": "Ein Schaf hat 4 Beine. Wie viele Beine haben 9 Schafe?", "target": "9 * 4"}
+{"grade": "3-4", "input": "Ein Auto fährt 240 km in 4 Stunden gleich schnell. Wie viele km pro Stunde?", "target": "240 / 4"}
+{"grade": "3-4", "input": "Eine Jacke mit 3 Türen? Nein: mit 3 Taschen hat in jeder 5 Euro. Wie viele Euro?", "target": "3 * 5"}
+{"grade": "3-4", "input": "Ein Drache hat 4 Beine. Wie viele Beine haben 12 Drachen?", "target": "12 * 4"}
+{"grade": "3-4", "input": "Ein Schulbus hat 21 Sitzplätze. 39 Schüler wollen fahren. Wie viele fehlen?", "target": "39 - 21"}
+{"grade": "3-4", "input": "Ein Zweig hat 9 Blätter und der andere 7. Wie viele Blätter insgesamt?", "target": "9 + 7"}
+{"grade": "3-4", "input": "Eine Klasse 3a hat 12 Jungen und 13 Mädchen. Wie viele Kinder?", "target": "12 + 13"}
+{"grade": "3-4", "input": "Ein Vogelhaus hat 4 Stöcke mit je 3 Nestern? Nein: 4 Etagen mit je 6 Vogeleiern. Wie viele Eier insgesamt?", "target": "4 * 6"}
+{"grade": "3-4", "input": "Ein Radiergummi kostet 30 Cent. Wie viel kosten 10 Radiergummis?", "target": "10 * 30"}
+{"grade": "3-4", "input": "Eine Pflanze wächst 3 cm pro Woche. Wie viel nach 9 Wochen?", "target": "9 * 3"}
+{"grade": "3-4", "input": "In einem Hundepark sieht Tarek 22 Hunde. 9 gehen nach Hause. Wie viele bleiben?", "target": "22 - 9"}
+{"grade": "3-4", "input": "Eine Torte hat 12 Kerzen. Eine zweite 15. Wie viele Kerzen zusammen?", "target": "12 + 15"}
+{"grade": "3-4", "input": "Ein kleiner Lastwagen lädt 40 Kisten. Der große 60. Wie viele insgesamt?", "target": "40 + 60"}
+{"grade": "3-4", "input": "Jede Klasse darf 8 Stühle zur Festhalle bringen. 5 Klassen machen das. Wie viele Stühle?", "target": "5 * 8"}
+{"grade": "3-4", "input": "Ein Handstand dauert 6 Sekunden. Wie lange sind 5 Handstände?", "target": "5 * 6"}
+{"grade": "3-4", "input": "Milch in 6 Packungen zu je 1 L. Wie viele Liter Milch?", "target": "6 * 1"}
+{"grade": "3-4", "input": "Ein Wurm im Garten? Ein Regenwurm: 14 Stück heute, 11 gestern. Wie viele insgesamt?", "target": "14 + 11"}
+{"grade": "3-4", "input": "Ein Flugzeug fliegt 2 Stunden mit 500 km/h. Wie weit?", "target": "2 * 500"}
+{"grade": "3-4", "input": "Eine Muschel wiegt 4 g. Wie viel wiegen 7 Muscheln?", "target": "7 * 4"}
+{"grade": "3-4", "input": "Ein Auto hat 4 Räder. Wie viele Räder haben 3 Autos?", "target": "3 * 4"}
+{"grade": "3-4", "input": "Korb 1: 17 Äpfel. Korb 2: 9 Äpfel. Wie viele insgesamt?", "target": "17 + 9"}
+{"grade": "3-4", "input": "Ein Kind spart 60 Cent und bekommt 35 dazu. Wie viel besitzt es?", "target": "60 + 35"}
+{"grade": "3-4", "input": "Eine Lehrerin hat 72 Bleistifte und verteilt je 6 pro Tisch. Wie viele Tische?", "target": "72 / 6"}
+{"grade": "3-4", "input": "Ein Wolkenkratzer hat 30 Stockwerke. Wie viele Fenster bei 8 pro Etage?", "target": "30 * 8"}
+{"grade": "3-4", "input": "Ein Bäcker verkauft 55 Brezeln am Vormittag und 45 am Nachmittag. Als: Wie viele mehr vormittags?", "target": "55 - 45"}
+{"grade": "3-4", "input": "4 Freunde kaufen zusammen ein Geschenk für 32 Euro. Wie viel bezahlt jeder gleich viel?", "target": "32 / 4"}
+{"grade": "3-4", "input": "Ein Zoo baut ein Gehege und braucht 6 Zaunpfosten pro Seite. 4 Seiten. Wie viele Pfosten?", "target": "6 * 4"}
+{"grade": "3-4", "input": "An einem Tag scheint die Sonne 6 Stunden, am nächsten 8. Wie viel zusammen?", "target": "6 + 8"}
+{"grade": "3-4", "input": "Ein Würfel-Eiswürfel hat 6 Flächen. Wie viele Flächen haben 10 Würfel?", "target": "6 * 10"}
+{"grade": "3-4", "input": "Pack 1 hat 54 Karten, Pack 2 37. Um wie viel sind das mehr in Pack 1?", "target": "54 - 37"}
+{"grade": "3-4", "input": "Ein Wohnzimmer hat 4 Wände; an jeder 3 Bilder. Wie viele Bilder?", "target": "4 * 3"}
+{"grade": "3-4", "input": "Eine Briefmarke ist 90 Cent wert für 3 Briefe? Ein Brief braucht eine 90 c-Marke. 3 Briefe kosten wie viel?", "target": "3 * 90"}
+{"grade": "3-4", "input": "In einem Parkplatz parken 27 Autos. 13 markieren den Eingang? Einfach: 27 Autos, 13 fahren weg. Wie viele bleiben?", "target": "27 - 13"}
+{"grade": "3-4", "input": "Eine Schachtel Buntstifte hat 4 grüne, 5 rote und 6 blaue. Wie viele Stifte zusammen?", "target": "4 + 5 + 6"}
+{"grade": "3-4", "input": "Ein Wasserball kostet 75 Cent. Wie viel kosten 4 Wasserbälle?", "target": "4 * 75"}
+{"grade": "3-4", "input": "In einem Fitnessstudio laufen 5 Leute auf je 12 Minuten Band? Nein: 12 Leute je 5 Minuten. Wie viele Minuten insgesamt?", "target": "12 * 5"}
+{"grade": "3-4", "input": "Ein Kind liest 8 Seiten am Montag und 14 am Dienstag. Wie viele insgesamt?", "target": "8 + 14"}
+{"grade": "3-4", "input": "Der Kühlschrank hat 24 Eier, du nimmst 9 heraus. Wie viele bleiben?", "target": "24 - 9"}
+{"grade": "3-4", "input": "Ein Hund frisst 2 Portionen am Tag. Wie viele in 7 Tagen?", "target": "7 * 2"}
+{"grade": "3-4", "input": "Ein Regenschirm kostet 6 Euro und eine Jacke kostet 3-mal so viel. Wie viel kostet die Jacke?", "target": "6 * 3"}
+{"grade": "3-4", "input": "Eine Schatzkarte zeigt 13 Schätze. Der Pirat findet 9. Wie viele fehlen noch?", "target": "13 - 9"}
+{"grade": "3-4", "input": "Ein Junge hat 4 Münzen zu je 10 Cent. Wie viel Cent hat er?", "target": "4 * 10"}
+{"grade": "3-4", "input": "Bei einem Turnier gibt es 6 Gruppen mit je 9 Spielern. Wie viele Spieler?", "target": "6 * 9"}
+{"grade": "3-4", "input": "Ein Baum verliert im Herbst 48 Blätter, 17 fliegen davon. Wie viele fallen auf die Erde?", "target": "48 - 17"}
+{"grade": "3-4", "input": "Eine Tablette wiegt 1 g. Wie viel wiegen 9 Tabletten?", "target": "9 * 1"}
+{"grade": "3-4", "input": "Ein Mädchen zählt 27 freundliche Hunde, der Bruder 18. Wie viele zusammen?", "target": "27 + 18"}
+{"grade": "3-4", "input": "Ein Fernseher ist 5 Stunden an pro Tag. Wie viele Stunden in 3 Tagen?", "target": "5 * 3"}
+{"grade": "3-4", "input": "Eine Aufgab: 4 Papageien und 3 Wellensittiche. Wie viele Vögel?", "target": "4 + 3"}
+{"grade": "3-4", "input": "Ein Rezept braucht 12 Eier. Du hast schon 5. Wie viele musst du kaufen?", "target": "12 - 5"}
+{"grade": "3-4", "input": "9 Bleistifte kosten zusammen 54 Cent. Was kostet ein Bleistift?", "target": "54 / 9"}
+{"grade": "3-4", "input": "Ein Turm aus Bauklötzen ist 4 hoch und hat 6 Etagen? Einfach: 6 Etagen à 4 Klötze. Wie viele Klötze?", "target": "6 * 4"}
+{"grade": "3-4", "input": "Ein Springbrunnen hat 5 Wasserstrahlen und 3 Trockene? Egal: Ein Pool 7 m breit, der andere 3 m schmaler. Wie breit ist der zweite?", "target": "7 - 3"}
+{"grade": "3-4", "input": "Eine Fahrt mit dem Roller dauert 15 min hin und 15 min zurück. Wie viele Minuten insgesamt?", "target": "15 + 15"}
+{"grade": "3-4", "input": "Ein Igel sammelt 6 Beeren pro Tag. Wie viele in 4 Tagen?", "target": "6 * 4"}
+{"grade": "3-4", "input": "Die Klasse hat 30 Tafeln? Nein: 30 Stundenpläne. 19 sind gedruckt. Wie viele fehlen?", "target": "30 - 19"}
+{"grade": "3-4", "input": "Ein Känguru macht 7 Sprünge à 3 m. Wie weit springt es?", "target": "7 * 3"}
+{"grade": "3-4", "input": "Ein Fahrrad braucht 2 Reifen. Wie viele Reifen für 11 Fahrräder?", "target": "11 * 2"}
+{"grade": "3-4", "input": "In einer Kiste liegen 18 Seifen? Eher: 18 Magnete. 6 Kinder teilen gerecht. Wie viele pro Kind?", "target": "18 / 6"}
+{"grade": "3-4", "input": "Ein Vogelhaus: 6 Vögel hinten, 4 vorne. Wie viele zusammen?", "target": "6 + 4"}
+{"grade": "3-4", "input": "In einer Klasse sind 11 Kinder schon da, 5 kommen später dazu. Wie viele sind jetzt da?", "target": "11 + 5"}
+{"grade": "3-4", "input": "Ein Fotoalbum hat 6 Seiten mit je 4 Fotos. Wie viele Fotos?", "target": "6 * 4"}
+{"grade": "3-4", "input": "Eine Treppe führt zum Turm: 3 Treppen à 10 Stufen. Wie viele Stufen?", "target": "3 * 10"}
+{"grade": "3-4", "input": "Ein Stickerheft hat 25 Sticker, du gibst 7 Freunden je einen. Wie viele bleiben übrig?", "target": "25 - 7"}
+{"grade": "3-4", "input": "Ein Pferd kann 15 km in 3 Stunden? Eher: Der Traktor fährt 13 km/h die Stunde. Nach 3 Stunden?", "target": "3 * 13"}
+{"grade": "3-4", "input": "Ein Kind hat 3 Schokoriegel und kauft 4 dazu. Dann isst es 2. Wie viele sind noch übrig?", "target": "3 + 4 - 2"}
+{"grade": "3-4", "input": "Eine Buslinie fährt in einer Stunde 12-mal quer durch die Stadt? Ein Linienbus fährt 5 Runden à 6 km. Wie viele km?", "target": "5 * 6"}
+{"grade": "3-4", "input": "Der Fernseher ist 4+6 Stunden an? Anna schaut heute 90 min, morgen 30 min. Wie viele Minuten zusammen?", "target": "90 + 30"}
+{"grade": "3-4", "input": "Ein Rucksack hat 4 große Fächer. Wie viele Fächer haben 5 Rucksäcke?", "target": "4 * 5"}
+{"grade": "3-4", "input": "Ein Hund rennt dem Ball 8-mal hinterher, je 12 m. Wie viele Meter?", "target": "8 * 12"}
+{"grade": "3-4", "input": "Aus einer Tüte mit 50 Gummibärchen isst du 21. Wie viele bleiben?", "target": "50 - 21"}
+{"grade": "3-4", "input": "Ein Schleier? Ein Flugzeug hat 2 Flügel. 7 Flugzeuge. Wie viele Flügel?", "target": "7 * 2"}
+{"grade": "3-4", "input": "Zwei Stände verkaufen Zitronen: 18 + 15. Wie viele zusammen?", "target": "18 + 15"}
+{"grade": "3-4", "input": "Ein Würfelbehälter enthält 64 Würfel, aufgeteilt auf 8 Reihen gleich. Wie viele pro Reihe?", "target": "64 / 8"}
+{"grade": "3-4", "input": "Ein Schwimmer legt 15 Bahnen zurück, sein Freund 20. Wie viele mehr der Freund?", "target": "20 - 15"}
+{"grade": "3-4", "input": "Ein Computer hat 100 Pixel in einer Zeile? Ein Malbuch: 100 Punkte, du verbindest 35. Wie viele übrig?", "target": "100 - 35"}
+{"grade": "3-4", "input": "In drei Gärten wachsen je 12 Karotten. Wie viele Karotten?", "target": "3 * 12"}
+{"grade": "3-4", "input": "Ein Vogel trinkt 6 ml Wasser am Tag. Wie viele ml in 5 Tagen?", "target": "5 * 6"}
+{"grade": "3-4", "input": "Eine Flasche hat 9 Haustierfische? Falsch: Ein Aquarium 9 , eins 8. Wie viele zusammen?", "target": "9 + 8"}
+{"grade": "3-4", "input": "Ein Legoschloss braucht 28 gelbe und 14 rote Steine. Wie viele insgesamt?", "target": "28 + 14"}
+{"grade": "3-4", "input": "Eine Woche hat 7 Tage. Wie viele Tage sind 12 Wochen?", "target": "7 * 12"}
+{"grade": "3-4", "input": "Das Schwimmteam: 15 Kinder, 6 mit roter Kappe. Wie viele ohne?", "target": "15 - 6"}
+{"grade": "3-4", "input": "Ein Zugrädchen dreht 15 Umdrehungen pro Sekunde? Ein Trommelwirbel: 30 Schläge in 3 Sekunden. Wie viele pro Sekunde?", "target": "30 / 3"}
+{"grade": "3-4", "input": "Ein Einhorn hat ein Horn. 9 Einhörner. Wie viele Hörner?", "target": "9 * 1"}
+{"grade": "3-4", "input": "Panzer: Im Zoo 11 Elefanten, 6 im Wasser. Wie viele an Land?", "target": "11 - 6"}
+{"grade": "3-4", "input": "Ein Poster besteht aus 8 Streifen à 2 Bilder. Wie viele Bilder?", "target": "8 * 2"}
+{"grade": "3-4", "input": "Ein Schmetterling hat 2 Flügel. 15 Schmetterlinge. Wie viele Flügel?", "target": "15 * 2"}
+{"grade": "3-4", "input": "Eine Eistüte kostet 45 Cent für eine Kugel. Wie viel für 3 Kugeln?", "target": "3 * 45"}
+{"grade": "3-4", "input": "Eine Schulwoche hat 4 Mathestunden. Wie viele in 5 Wochen?", "target": "5 * 4"}
+{"grade": "3-4", "input": "Ein Chor hat 24 Sänger, 9 davon Kinder. Wie viele Erwachsene?", "target": "24 - 9"}
+{"grade": "3-4", "input": "Ein Läufer joggt 6 km und geht 2 km. Wie viele km insgesamt?", "target": "6 + 2"}
+{"grade": "3-4", "input": "Eine Schachtel mit 30 Pralinen wird auf 5 Personen verteilt. Wie viele pro Person?", "target": "30 / 5"}
+{"grade": "3-4", "input": "Ein Auto braucht 3 Joghurts? Ein Kind isst 3 Portionen Obst am Tag. Wie viele in 7 Tagen?", "target": "3 * 7"}
+{"grade": "3-4", "input": "Ein Kompass zeigt 4 Richtungen. 9 Kompasse? Wie viele Richtungen insgesamt? Das ist eine Fangfrage: ein Kompass hat 4. Lass es: Wie viele Himmelsrichtungen bei 3 Wanderern (jeder 4)?", "target": "3 * 4"}
+{"grade": "3-4", "input": "Eine Schnecke legt in 5 Tagen je 6 Spuren? Sie kriecht 5 Minuten und schafft 40 cm. Wie viel pro Minute?", "target": "40 / 5"}
+{"grade": "3-4", "input": "Ein Bilderbuch hat 28 Seiten. Du liest 12 beim Bäcker? Eher: Du liest 12, Bruder liest den Rest. Wie viele Seiten hat der Bruder gelesen?", "target": "28 - 12"}
+{"grade": "3-4", "input": "Auf vier Swings schaukeln je 2 Kinder. Wie viele Kinder insgesamt?", "target": "4 * 2"}
+{"grade": "3-4", "input": "Ein Pharao? Ein Osterkorb: 9 Geschenke + 12 Eier? Nein: 9 Eier und 12 Ostereier. Wie viele zusammen?", "target": "9 + 12"}
+{"grade": "3-4", "input": "Ein Deckenventilator hat 3 Flügel. 8 Ventilatoren. Wie viele Flügel?", "target": "8 * 3"}
+{"grade": "3-4", "input": "Ein Kind zählt 21 Sterne, das andere 14. Wie viele Unterschied?", "target": "21 - 14"}
+{"grade": "3-4", "input": "Ein Paket mit 18 Socken? 6 Packungen à 3 Socken? Wie viele Socken?", "target": "6 * 3"}
+{"grade": "3-4", "input": "Eine Laterne leuchtet 8 Stunden pro Nacht. Wie viele Stunden in 4 Nächten?", "target": "8 * 4"}
+{"grade": "3-4", "input": "Ein Rad schlägt um? Fahrradreif? Ein Rad dreht sich 12-mal pro Minute. Wie oft in 5 Minuten?", "target": "12 * 5"}
+{"grade": "3-4", "input": "Eine Tür hat 1 Klinke. Wie viele Klinken in einem Haus mit 6 Türen?", "target": "6 * 1"}
+{"grade": "3-4", "input": "Ein Spiel: 3 Würfel à 6 Seiten. Wie viele Seiten zusammen?", "target": "3 * 6"}
+{"grade": "3-4", "input": "Du sammelst 35 Steine, der Freund 43. Wie viele mehr hat der Freund?", "target": "43 - 35"}
+{"grade": "3-4", "input": "Ein Klettergerüst hat 4 Leitern und eine Schaukel. 7 Gerüste? Wie viele Leitern?", "target": "7 * 4"}
+{"grade": "3-4", "input": "Ein Goldfisch braucht 3 Tröpfchen Futter pro Tag. Wie viele in 6 Tagen?", "target": "6 * 3"}
+{"grade": "3-4", "input": "In einem Bus sitzen 19 Leute, 7 stehen. Wie viele sind im Bus insgesamt?", "target": "19 + 7"}
+{"grade": "3-4", "input": "Eine Tina Klebe: 80 Sticker pro Seite. 3 Seiten. Wie viele Sticker?", "target": "3 * 80"}
+{"grade": "3-4", "input": "Ein Schulsportfest: 5 Staffeln à 4 Läufer. Wie viele Läufer?", "target": "5 * 4"}
+{"grade": "3-4", "input": "Ein Ball rollt in 1 Sekunde 3 m. Wie viele m in 12 Sekunden?", "target": "12 * 3"}
+{"grade": "5-6", "input": "Mama gießt 1/2 Liter Milch und 1/4 Liter Wasser in einen Topf. Wie viel Flüssigkeit ist im Topf?", "target": "1/2 + 1/4"}
+{"grade": "5-6", "input": "Von einer Pizza sind 3/4 übrig. Mia isst noch 1/4 davon. Wie viel Pizza bleibt übrig?", "target": "3/4 - 1/4"}
+{"grade": "5-6", "input": "Die Hälfte von 2/3 einer Torte gehört Onkel Tom. Welcher Bruchteil der Torte ist das?", "target": "1/2 * 2/3"}
+{"grade": "5-6", "input": "1/2 Liter Saft wird auf Flaschen zu je 1/8 Liter gefüllt. Wie viele Flaschen werden benötigt?", "target": "1/2 / 1/8"}
+{"grade": "5-6", "input": "Lisa kauft 1.5 kg Äpfel und 0.75 kg Birnen. Wie viel Obst kauft sie zusammen?", "target": "1.5 + 0.75"}
+{"grade": "5-6", "input": "Ein Pullover kostet 40 Euro. Im Schlussverkauf gibt es 25% Rabatt. Wie viel Euro spart man?", "target": "40 * 0.25"}
+{"grade": "5-6", "input": "In einer Klasse mit 24 Kindern tragen 50% Sportkleidung. Wie viele Kinder sind das?", "target": "24 * 0.5"}
+{"grade": "5-6", "input": "Die Temperaturen an drei Tagen sind 20, 22 und 24 Grad. Wie hoch ist die Durchschnittstemperatur?", "target": "(20 + 22 + 24) / 3"}
+{"grade": "5-6", "input": "Die Noten von Tim sind 2, 3, 2 und 4. Wie ist sein Durchschnitt?", "target": "(2 + 3 + 2 + 4) / 4"}
+{"grade": "5-6", "input": "Ein Garten ist 12 m lang und 8 m breit. Wie groß ist die Gartenfläche?", "target": "12 * 8"}
+{"grade": "5-6", "input": "Ein quadratisches Blatt Papier hat eine Seitenlänge von 7 cm. Wie groß ist seine Fläche?", "target": "7^2"}
+{"grade": "5-6", "input": "Ein Dreieck hat eine Grundseite von 10 cm und eine Höhe von 6 cm. Wie groß ist seine Fläche?", "target": "(10 * 6) / 2"}
+{"grade": "5-6", "input": "Wie viele Zentimeter sind 2.5 m?", "target": "2.5 * 100"}
+{"grade": "5-6", "input": "Wie viele Gramm sind 3 kg?", "target": "3 * 1000"}
+{"grade": "5-6", "input": "Beim Backen werden 5/2 kg Mehl und 5/4 kg Zucker verwendet. Wie viel Zutat ist das zusammen?", "target": "5/2 + 5/4"}
+{"grade": "5-6", "input": "Ein Handy kostet 500 Euro. Der Preis steigt um 10%. Wie viel kostet es danach?", "target": "500 * 1.1"}
+{"grade": "5-6", "input": "Wie viel sind 20% von 150 Euro?", "target": "150 * 0.2"}
+{"grade": "5-6", "input": "Ein 2.4 m langes Band wird um 1.05 m gekürzt. Wie lang ist es danach?", "target": "2.4 - 1.05"}
+{"grade": "5-6", "input": "Eine gedachte Zahl plus 7 ergibt 15. Wie heißt die Zahl?", "target": "x + 7 = 15"}
+{"grade": "5-6", "input": "Das Doppelte einer Zahl minus 3 ist 9. Wie heißt die Zahl?", "target": "2x - 3 = 9"}
+{"grade": "5-6", "input": "Ein Karton ist 20 cm lang, 10 cm breit und 5 cm hoch. Wie groß ist sein Volumen?", "target": "20 * 10 * 5"}
+{"grade": "5-6", "input": "120 Euro werden im Verhältnis 2 : 1 auf zwei Kinder verteilt. Wie viel bekommt das ältere Kind?", "target": "120 * 2/3"}
+{"grade": "5-6", "input": "Ein Auto fährt 90 km in 2 Stunden. Wie hoch ist seine Durchschnittsgeschwindigkeit?", "target": "90 / 2"}
+{"grade": "5-6", "input": "Frau Huber kauft 3 kg Kartoffeln zu 2 Euro je kg und 1 kg Zwiebeln zu 3 Euro. Was muss sie zahlen?", "target": "3 * 2 + 1 * 3"}
+{"grade": "5-6", "input": "Ein Fass fasst 60 Liter. Nach dem Abfüllen sind noch 23 Liter drin. Wie viele Liter wurden abgefüllt?", "target": "60 - 23"}
+{"grade": "5-6", "input": "Eine Packung hat 6 Reihen mit je 8 Aufklebern. Wie viele Aufkleber sind in der Packung?", "target": "6 * 8"}
+{"grade": "5-6", "input": "Ein T-Shirt kostet nach 50% Rabatt 12 Euro. Was war der ursprüngliche Preis?", "target": "0.5 * x = 12"}
+{"grade": "5-6", "input": "126 Seiten werden gleichmäßig auf 6 Kapitel verteilt. Wie viele Seiten hat jedes Kapitel?", "target": "126 / 6"}
+{"grade": "5-6", "input": "Ein gleichseitiges Dreieck hat eine Seitenlänge von 9 cm. Wie groß ist sein Umfang?", "target": "3 * 9"}
+{"grade": "5-6", "input": "Ben sammelt 3.25 Euro Taschengeld und bekommt 1.75 Euro dazu. Wie viel Geld hat er jetzt?", "target": "3.25 + 1.75"}
+{"grade": "5-6", "input": "Wie viele sind 2/3 von 18?", "target": "2/3 * 18"}
+{"grade": "5-6", "input": "Ein Liter Saft kostet 80 Cent. Wie viel kosten 1.5 Liter?", "target": "1.5 * 80"}
+{"grade": "5-6", "input": "Wie viel ist die Hälfte von 3/4?", "target": "1/2 * 3/4"}
+{"grade": "5-6", "input": "Addiere 1/3 und 1/6.", "target": "1/3 + 1/6"}
+{"grade": "5-6", "input": "Berechne 5/6 minus 1/2.", "target": "5/6 - 1/2"}
+{"grade": "5-6", "input": "Im Topf sind 3/4 Liter Suppe und 1/2 Liter Wasser. Wie viel Flüssigkeit ist es zusammen?", "target": "3/4 + 1/2"}
+{"grade": "5-6", "input": "Berechne 2.4 mal 3.", "target": "2.4 * 3"}
+{"grade": "5-6", "input": "Wie viel sind 0.25 von 200?", "target": "0.25 * 200"}
+{"grade": "5-6", "input": "Wie viel sind 15% von 80 Euro?", "target": "80 * 0.15"}
+{"grade": "5-6", "input": "Auf einen Preis von 120 Euro kommen 20% Rabatt. Wie viel Euro Rabatt?", "target": "120 * 0.2"}
+{"grade": "5-6", "input": "Ein Artikel kostet 120 Euro, dazu kommen 19% Mehrwertsteuer. Wie viel Euro Steuer?", "target": "120 * 0.19"}
+{"grade": "5-6", "input": "Der Durchschnitt von 5, 7 und 9.", "target": "(5 + 7 + 9) / 3"}
+{"grade": "5-6", "input": "Der Durchschnitt von 1.5, 2.5 und 3.5.", "target": "(1.5 + 2.5 + 3.5) / 3"}
+{"grade": "5-6", "input": "Ein Rechteck ist 14 m lang und 6 m breit. Wie groß ist die Fläche?", "target": "14 * 6"}
+{"grade": "5-6", "input": "Ein Quadrat hat 16 cm Seitenlänge. Wie groß ist die Fläche?", "target": "11^2"}
+{"grade": "5-6", "input": "Ein Dreieck hat eine Grundseite von 15 cm und eine Höhe von 8 cm. Wie groß ist die Fläche?", "target": "15 * 8 / 2"}
+{"grade": "5-6", "input": "Ein Rechteck ist 7 m lang und 4 m breit. Wie groß ist der Umfang?", "target": "2 * (7 + 4)"}
+{"grade": "5-6", "input": "Ein Quader ist 3, 4 und 5 cm lang. Wie groß ist das Volumen?", "target": "3 * 4 * 5"}
+{"grade": "5-6", "input": "Wie viele Gramm hat 1.2 kg?", "target": "1.2 * 1000"}
+{"grade": "5-6", "input": "Wie viele Kilometer sind 2500 m?", "target": "2500 / 1000"}
+{"grade": "5-6", "input": "Wie viele Minuten sind 2 Stunden und 5 Minuten?", "target": "2 * 60 + 5"}
+{"grade": "5-6", "input": "Eine Zahl geteilt durch 5 ergibt 12. Wie heißt die Zahl?", "target": "x / 5 = 12"}
+{"grade": "5-6", "input": "Das 4-Fache einer Zahl ist 36. Wie heißt die Zahl?", "target": "4x = 36"}
+{"grade": "5-6", "input": "Eine Zahl plus die Hälfte der Zahl ergibt 15. Wie heißt die Zahl?", "target": "x + 1/2 x = 15"}
+{"grade": "5-6", "input": "3/4 kg Äpfel kosten 6 Euro. Wie viel kostet 1 kg?", "target": "6 / (3/4)"}
+{"grade": "5-6", "input": "Ein Kuchen ist zu 2/5 aufgegessen. Wie viel Kuchen bleibt übrig?", "target": "1 - 2/5"}
+{"grade": "5-6", "input": "Berechne 1/4 plus 3/8.", "target": "1/4 + 3/8"}
+{"grade": "5-6", "input": "Addiere 2.5 und 3.75.", "target": "2.5 + 3.75"}
+{"grade": "5-6", "input": "Berechne 100 minus 4.5.", "target": "100 - 4.5"}
+{"grade": "5-6", "input": "Berechne 3.2 mal 10.", "target": "3.2 * 10"}
+{"grade": "5-6", "input": "Wie viel sind 75% von 240?", "target": "240 * 0.75"}
+{"grade": "5-6", "input": "Auf 35 Euro gibt es 40% Rabatt. Wie viel Euro Rabatt?", "target": "35 * 0.4"}
+{"grade": "5-6", "input": "Der Durchschnitt von 12, 14, 16 und 18.", "target": "(12 + 14 + 16 + 18) / 4"}
+{"grade": "5-6", "input": "5 Hefte kosten je 2 Euro und 3 Bleistifte je 1 Euro. Wie viel kostet alles zusammen?", "target": "5 * 2 + 3 * 1"}
+{"grade": "5-6", "input": "Ein Trapez hat parallele Seiten von 10 cm und 6 cm und eine Höhe von 4 cm. Wie groß ist die Fläche?", "target": "(10 + 6) * 4 / 2"}
+{"grade": "5-6", "input": "Ein Parallelogramm hat eine Grundseite von 12 cm und eine Höhe von 5 cm. Wie groß ist die Fläche?", "target": "12 * 5"}
+{"grade": "5-6", "input": "Ein Würfel hat eine Kantenlänge von 6 cm. Wie groß ist sein Volumen?", "target": "6^3"}
+{"grade": "5-6", "input": "Wie viele Kilogramm sind 250 g?", "target": "250 / 1000"}
+{"grade": "5-6", "input": "Wie viele Minuten sind 1.5 Stunden?", "target": "1.5 * 60"}
+{"grade": "5-6", "input": "Ein Auto fährt 90 km in 1.5 Stunden. Wie hoch ist die Durchschnittsgeschwindigkeit?", "target": "90 / 1.5"}
+{"grade": "5-6", "input": "Teile 12.5 Euro durch 5.", "target": "12.5 / 5"}
+{"grade": "5-6", "input": "Die Hälfte einer Zahl ist 8. Wie heißt die Zahl?", "target": "x / 2 = 8"}
+{"grade": "5-6", "input": "Eine Zahl plus 3.5 ergibt 10. Wie heißt die Zahl?", "target": "x + 3.5 = 10"}
+{"grade": "5-6", "input": "Das 3-Fache einer Zahl minus 2 ergibt 13. Wie heißt die Zahl?", "target": "3x - 2 = 13"}
+{"grade": "5-6", "input": "Berechne 2/5 plus 3/10.", "target": "2/5 + 3/10"}
+{"grade": "5-6", "input": "Berechne 3/4 mal 2/3.", "target": "3/4 * 2/3"}
+{"grade": "5-6", "input": "Berechne 5/6 geteilt durch 1/3.", "target": "5/6 / 1/3"}
+{"grade": "5-6", "input": "Teile 4.8 durch 6.", "target": "4.8 / 6"}
+{"grade": "5-6", "input": "Wie viel sind 5% von 400?", "target": "400 * 0.05"}
+{"grade": "5-6", "input": "Eine halbe Pizza hat 3 Stücke. Wie viele Stücke hat eine ganze Pizza?", "target": "3 * 2"}
+{"grade": "5-6", "input": "Berechne 2/5 plus 1/4.", "target": "2/5 + 1/4"}
+{"grade": "5-6", "input": "Berechne 3/4 minus 1/6.", "target": "3/4 - 1/6"}
+{"grade": "5-6", "input": "Wie viel ist 9 mal 1/3?", "target": "9 * 1/3"}
+{"grade": "5-6", "input": "Berechne 2/7 geteilt durch 4/7.", "target": "2/7 / 4/7"}
+{"grade": "5-6", "input": "Wie viele sind 3/10 von 50?", "target": "3/10 * 50"}
+{"grade": "5-6", "input": "Berechne 0.4 plus 0.35.", "target": "0.4 + 0.35"}
+{"grade": "5-6", "input": "Berechne 1.8 minus 0.55.", "target": "1.8 - 0.55"}
+{"grade": "5-6", "input": "Berechne 2.25 mal 4.", "target": "2.25 * 4"}
+{"grade": "5-6", "input": "Wie viel sind 30% von 10 Euro?", "target": "10 * 0.3"}
+{"grade": "5-6", "input": "Wie viel sind 12.5% von 200?", "target": "200 * 0.125"}
+{"grade": "5-6", "input": "Ein Preis von 80 Euro wird um 30% gesenkt. Wie viel kostet es danach?", "target": "80 * 0.7"}
+{"grade": "5-6", "input": "Der Durchschnitt von 3, 4, 5, 6 und 7.", "target": "(3 + 4 + 5 + 6 + 7) / 5"}
+{"grade": "5-6", "input": "Ein Dreieck hat eine Grundseite von 12 cm und eine Höhe von 6 cm. Wie groß ist die Fläche?", "target": "12 * 6 / 2"}
+{"grade": "5-6", "input": "Ein Quadrat hat eine Seitenlänge von 13 cm. Wie groß ist der Umfang?", "target": "4 * 13"}
+{"grade": "5-6", "input": "Ein Quader ist 5 cm, 7 cm und 2 cm groß. Wie groß ist das Volumen?", "target": "5 * 7 * 2"}
+{"grade": "5-6", "input": "Wie viele Gramm sind 3.7 kg?", "target": "3.7 * 1000"}
+{"grade": "5-6", "input": "Wie viele Minuten sind 0.75 Stunden?", "target": "0.75 * 60"}
+{"grade": "5-6", "input": "Berechne 100 minus 50.5.", "target": "100 - 50.5"}
+{"grade": "5-6", "input": "Eine Zahl minus 4 ergibt 11. Wie heißt die Zahl?", "target": "x - 4 = 11"}
+{"grade": "5-6", "input": "Das 6-Fache einer Zahl ist 42. Wie heißt die Zahl?", "target": "6x = 42"}
+{"grade": "5-6", "input": "Die Hälfte einer Zahl minus 3 ergibt 4. Wie heißt die Zahl?", "target": "x/2 - 3 = 4"}
+{"grade": "5-6", "input": "Nimm die Differenz von 10 und 2 und multipliziere sie mit 3.", "target": "(10 - 2) * 3"}
+{"grade": "5-6", "input": "Teile das Produkt aus 8 und 4 durch 2.", "target": "8 * 4 / 2"}
+{"grade": "5-6", "input": "Der Preis steigt von 40 auf 65 Euro. Wie viel Euro ist er gestiegen?", "target": "65 - 40"}
+{"grade": "5-6", "input": "2 Flaschen enthalten je 1.25 Liter. Wie viele Liter sind es zusammen?", "target": "1.25 * 2"}
+{"grade": "5-6", "input": "Berechne 1/2 mal 1/2 mal 1/2.", "target": "1/2 * 1/2 * 1/2"}
+{"grade": "5-6", "input": "Berechne 5/8 plus 3/8.", "target": "5/8 + 3/8"}
+{"grade": "5-6", "input": "Berechne 7/9 minus 2/9.", "target": "7/9 - 2/9"}
+{"grade": "5-6", "input": "Berechne 0.2 mal 0.3.", "target": "0.2 * 0.3"}
+{"grade": "5-6", "input": "Berechne 0.5 geteilt durch 0.1.", "target": "0.5 / 0.1"}
+{"grade": "5-6", "input": "Wie viel sind 60% von 25?", "target": "25 * 0.6"}
+{"grade": "5-6", "input": "Ein Regal hat 4 Fächer von je 1.2 m Breite. Wie breit ist das Regal?", "target": "4 * 1.2"}
+{"grade": "5-6", "input": "Der Schulweg ist 650 m lang. Wie lang ist der Weg hin und zurück?", "target": "650 * 2"}
+{"grade": "5-6", "input": "Wie viele Tage haben 8 Wochen?", "target": "8 * 7"}
+{"grade": "5-6", "input": "Ein Liter Saft kostet 80 Cent. Wie viel kosten 3.5 Liter?", "target": "3.5 * 0.8"}
+{"grade": "5-6", "input": "Der Durchschnitt von 100, 200 und 300.", "target": "(100 + 200 + 300) / 3"}
+{"grade": "5-6", "input": "Wie viele sind 2/3 von 21?", "target": "2/3 * 21"}
+{"grade": "5-6", "input": "Wie viele Minuten sind 3/4 Stunde?", "target": "3/4 * 60"}
+{"grade": "5-6", "input": "Wie viele Minuten sind 1/5 Stunde?", "target": "1/5 * 60"}
+{"grade": "5-6", "input": "Der Preis fällt von 45 auf 36 Euro. Wie viel Euro weniger ist es?", "target": "45 - 36"}
+{"grade": "5-6", "input": "4 T-Shirts kosten je 12 Euro plus 5 Euro Versand. Wie viel kostet alles zusammen?", "target": "4 * 12 + 5"}
+{"grade": "5-6", "input": "Wie viele sind 2/3 von 24?", "target": "2/3 * 24"}
+{"grade": "5-6", "input": "Teile 9.99 durch 3.", "target": "9.99 / 3"}
+{"grade": "5-6", "input": "Wie viel Prozent sind 4 von 5?", "target": "4 / 5 * 100"}
+{"grade": "5-6", "input": "Berechne 1.25 plus 2.5.", "target": "1.25 + 2.5"}
+{"grade": "5-6", "input": "Wie viel ist das Fünffache von 3.2?", "target": "5 * 3.2"}
+{"grade": "5-6", "input": "Eine Zahl minus 7 ist 33. Wie heißt die Zahl?", "target": "x - 7 = 33"}
+{"grade": "5-6", "input": "Das 8-Fache einer Zahl ist 96. Wie heißt die Zahl?", "target": "8x = 96"}
+{"grade": "5-6", "input": "Die Hälfte einer Zahl plus 6 ist 14. Wie heißt die Zahl?", "target": "x / 2 + 6 = 14"}
+{"grade": "5-6", "input": "Berechne 4.8 geteilt durch 0.8.", "target": "4.8 / 0.8"}
+{"grade": "5-6", "input": "Ein Rechteck ist 12 cm lang und 8 cm breit. Wie groß ist sein Flächeninhalt?", "target": "12 * 8"}
+{"grade": "5-6", "input": "Ein Bruchteil: 3/4 von 24 Schülern hat die Hausaufgaben. Wie viele sind das?", "target": "3/4 * 24"}
+{"grade": "5-6", "input": "Ein Buch kostet 12 Euro. Im Sale bekommst du 15 % Rabatt. Wie viel abgezogen?", "target": "12 * 0.15"}
+{"grade": "5-6", "input": "Eine Flasche enthält 1.5 Liter Saft. Wie viel Liter sind 4 solcher Flaschen?", "target": "4 * 1.5"}
+{"grade": "5-6", "input": "Ein Zug fährt 90 km/h. Wie weit kommt er in 2 Stunden und 30 Minuten?", "target": "90 * 2.5"}
+{"grade": "5-6", "input": "Ein Würfel hat eine Kantenlänge von 4 cm. Wie groß ist das Volumen?", "target": "4^3"}
+{"grade": "5-6", "input": "Ein Rechteck hat einen Umfang von 30 cm. Eine Seite ist 8 cm. Wie lang ist die andere Seite?", "target": "(30 - 16) / 2"}
+{"grade": "5-6", "input": "5 Freunde teilen 125 Gummibärchen gerecht auf. Wie viele bekommt jeder?", "target": "125 / 5"}
+{"grade": "5-6", "input": "Ein Pulli kostet 40 Euro. Nach einem Rabatt von 10 %: Wie viel kostet er?", "target": "40 * 0.9"}
+{"grade": "5-6", "input": "Ein Quadrat hat 6 cm Seitenlänge. Wie groß ist der Umfang?", "target": "4 * 6"}
+{"grade": "5-6", "input": "In einer Klasse sind 28 Schüler. 1/4 davon sind in der AG. Wie viele in der AG?", "target": "28 / 4"}
+{"grade": "5-6", "input": "Ein Auto fährt 45 km mit 5 Liter Verbrauch pro 100 km. Wie viel Liter für 135 km?", "target": "135 / 100 * 5"}
+{"grade": "5-6", "input": "Eine Pizza wird halbiert und dann jede Hälfte geviertelt. Wie groß ist ein Stück in Brüchen?", "target": "1/2 / 4"}
+{"grade": "5-6", "input": "Ein Hundefutter-Beutel wiegt 7.5 kg. Wie viel wiegen 6 Beutel?", "target": "6 * 7.5"}
+{"grade": "5-6", "input": "Lisa hat 3/5 ihres Gütleins gelesen. Das Buch hat 150 Seiten. Wie viele Seiten hat sie gelesen?", "target": "3/5 * 150"}
+{"grade": "5-6", "input": "Ein Weg ist 3.2 km lang. Du läufst ihn 4-mal komplett. Wie viele km?", "target": "3.2 * 4"}
+{"grade": "5-6", "input": "Eine Pizza kostet 16 Euro. 8 Leute teilen sie gerecht. Wie viel pro Person?", "target": "16 / 8"}
+{"grade": "5-6", "input": "Ein Schwimmbad fasst 6000 L Wasser. Nach wie vielen Minuten 250 L/min ist es voll?", "target": "6000 / 250"}
+{"grade": "5-6", "input": "Ein Flyer: 240 Stück liegen. Die Hälfte wird verteilt. Wie viele bleiben?", "target": "240 / 2"}
+{"grade": "5-6", "input": "Ein Kuchen wird in 12 Stücke geschnitten und 1/6 gegessen. Wie viele Stücke gegessen?", "target": "12 / 6"}
+{"grade": "5-6", "input": "Eine Bahnfahrt kostet 28 Euro. Eine BahnCard 50 halbiert den Fahrpreis. Wie viel spart man?", "target": "28 * 0.5"}
+{"grade": "5-6", "input": "Ein Rad muss pro Tag 5 km gefahren werden. Wie viele km in 9 Tagen?", "target": "5 * 9"}
+{"grade": "5-6", "input": "Erik hat ein Konto mit 150 Euro und hebt 3-mal 25 ab? Wie viel bleibt?", "target": "150 - 3 * 25"}
+{"grade": "5-6", "input": "Ein Quadrat hat die Seitenlänge 4 cm. Wie groß ist der Flächeninhalt?", "target": "4 * 4"}
+{"grade": "5-6", "input": "Evelyn mischt 2 Liter Wasser mit 0.5 Liter Saft. Zusammen wie viel?", "target": "2 + 0.5"}
+{"grade": "5-6", "input": "Wie viel ist die Hälfte von 36?", "target": "36 * 1/2"}
+{"grade": "5-6", "input": "Ein Dreieck hat die Basis 10 cm und Höhe 6 cm. Wie groß ist der Flächeninhalt?", "target": "10 * 6 / 2"}
+{"grade": "5-6", "input": "Eine Banane kostet 30 Cent, ein Apfel 45 Cent. Ein halbes Dutzend von jedem. Wie viel zusammen?", "target": "6 * 0.30 + 6 * 0.45"}
+{"grade": "5-6", "input": "Für einen Schulausflug werden 2 Busse mit je 48 Plätzen gebraucht. 5 Kinder kommen nicht. Wie viele fahren mit?", "target": "2 * 48 - 5"}
+{"grade": "5-6", "input": "Ein Schwimmbad ist 25 m lang. Du schwimmst 12 Bahnen. Wie viele km?", "target": "12 * 25 / 1000"}
+{"grade": "5-6", "input": "3 Brüder teilen 450 g Schokolade gerecht. Wie viel bekommt jeder?", "target": "450 / 3"}
+{"grade": "5-6", "input": "Ein Rechteck hat 15 cm Länge und eine Höhe von 6 cm. Wie groß ist die Fläche?", "target": "15 * 6"}
+{"grade": "5-6", "input": "Wie viel Prozent sind 25 von 200?", "target": "25 / 200 * 100"}
+{"grade": "5-6", "input": "Ein Hemd kostet 30 Euro und wird um 1/3 reduziert. Wie viel kostet es?", "target": "30 * 2/3"}
+{"grade": "5-6", "input": "Bei einem Lauf starten 240 Läufer, 1/8 bricht ab. Wie viele erreichen das Ziel?", "target": "240 * 7/8"}
+{"grade": "5-6", "input": "Ein Quader: Länge 10, Breite 4, Höhe 3. Wie groß ist das Volumen?", "target": "10 * 4 * 3"}
+{"grade": "5-6", "input": "Ein Pool fasst 12000 L. Er ist nach 40 min voll. Wie viele Liter pro Minute?", "target": "12000 / 40"}
+{"grade": "5-6", "input": "Emma kauft 3 kg Äpfel zu 2.50 Euro/kg. Wie viel muss sie zahlen?", "target": "3 * 2.5"}
+{"grade": "5-6", "input": "Ein Zug fährt 180 km in 2 Stunden. Wie schnell ist er im Durchschnitt?", "target": "180 / 2"}
+{"grade": "5-6", "input": "Der Umfang eines Quadrats ist 36 cm. Wie lang ist eine Seite?", "target": "36 / 4"}
+{"grade": "5-6", "input": "Ein Kuchen wird in 8 Stücke geschnitten, 3 davon sind übrig. Wie viel wurde gegessen?", "target": "8 - 3"}
+{"grade": "5-6", "input": "Ein Kind hat 2.75 Euro und bekommt die Hälfte mehr geschenkt. Wie viel hat es jetzt?", "target": "2.75 + 2.75 * 1/2"}
+{"grade": "5-6", "input": "In einem Kino sind 40 % der 250 Plätze belegt. Wie viele Plätze sind frei?", "target": "250 * 0.6"}
+{"grade": "5-6", "input": "Ein LKW lädt 3.5 t Sand ab, die Hälfte seiner Ladung. Wie viel Tonnen bleiben im LKW?", "target": "3.5 * 1/2"}
+{"grade": "5-6", "input": "Ein Schwimmer braucht für 400 m Freistil 5 Minuten. Wie schnell pro 100 m?", "target": "5 / 4"}
+{"grade": "5-6", "input": "Der Stundenplan hat 30 Wochenstunden, 1/6 davon Sport. Wie viele Stunden Sport?", "target": "30 / 6"}
+{"grade": "5-6", "input": "Ein Rechteck hat 24 cm² Fläche und 6 cm Länge. Wie breit ist es?", "target": "24 / 6"}
+{"grade": "5-6", "input": "6 geteilt durch ein drittel: Rechne 6 / 1/3", "target": "6 / 1/3"}
+{"grade": "5-6", "input": "Eine Treppe hat 4 Stockwerke à 12 Stufen. Du gehst 3-mal rauf. Wie viele Stufen?", "target": "3 * 4 * 12"}
+{"grade": "5-6", "input": "Ein Rezept für 24 Brötchen braucht 1.5 kg Mehl. Wie viel Mehl brauchst du für 8 Brötchen?", "target": "1.5 / 24 * 8"}
+{"grade": "5-6", "input": "Zinssatz: 200 Euro zu 4 % im Jahr. Wie viel sind die Zinsen?", "target": "200 * 0.04"}
+{"grade": "5-6", "input": "Ein Regal mit 5 Böden: jeder 1.2 m langes Brett. Wie viel Meter Holz insgesamt?", "target": "5 * 1.2"}
+{"grade": "5-6", "input": "Ein Kreis hat den Radius 5 cm. Wie groß ist der Umfang?", "target": "2 * 3.14 * 5"}
+{"grade": "5-6", "input": "Ein Quadrat hat 49 cm² Fläche. Wie lang ist eine Seite?", "target": "sqrt(49)"}
+{"grade": "5-6", "input": "Ein Dreieck hat 18 cm² Fläche und eine Grundseite von 6 cm. Wie hoch ist es?", "target": "18 * 2 / 6"}
+{"grade": "5-6", "input": "Eine Zahl wird halbiert und ergibt 14. Wie groß war die Zahl?", "target": "14 * 2"}
+{"grade": "5-6", "input": "Ein Löffel Sahne hat 15 g. Wie viele Löffel sind 75 g?", "target": "75 / 15"}
+{"grade": "5-6", "input": "Wie viel sind 20 % von 50 Euro?", "target": "50 * 0.2"}
+{"grade": "5-6", "input": "Ein Marmorkuchen wiegt 1.2 kg. Davon werden 3/4 verteilt. Wie viel wird verteilt?", "target": "1.2 * 3/4"}
+{"grade": "5-6", "input": "Eine Strecke von 3 km in 20 min: Wie viele km pro Stunde?", "target": "3 / 20 * 60"}
+{"grade": "5-6", "input": "Ein Würfel hat das Volumen 125 cm³. Wie lang ist die Kante?", "target": "125 ^ (1/3)"}
+{"grade": "5-6", "input": "Lara liest 6 Seiten in 24 Minuten. Wie lange braucht sie für eine Seite?", "target": "24 / 6"}
+{"grade": "5-6", "input": "Ein Paket kostet 4.80 Euro Versand. Davon 30 % Rabatt. Was kostet es?", "target": "4.8 * 0.7"}
+{"grade": "5-6", "input": "Ein Kassenbon: 3 Artikel à 4.20 Euro plus 1.80 Euro zum Freund. Wie viel Ausgabe?", "target": "3 * 4.2 + 1.8"}
+{"grade": "5-6", "input": "Ein Rechteck ist 5 m breit und 12 m lang. Wie groß ist die Fläche?", "target": "12 * 5"}
+{"grade": "5-6", "input": "Eine 600-mL-Flasche wird zu 3/4 geleert. Wie viel Milliliter sind raus?", "target": "600 * 3/4"}
+{"grade": "5-6", "input": "Eine Pause von 15 min, der Unterricht dauert 45 min. Pause = wie viel Prozent?", "target": "15 / 45 * 100"}
+{"grade": "5-6", "input": "Auf 10 Fragebögen sind je 8 Fragen. Wie viele Fragen insgesamt?", "target": "10 * 8"}
+{"grade": "5-6", "input": "Ein Badewannen-Duschkopf gibt 10 L/min. Wie viel Liter in 6 min?", "target": "10 * 6"}
+{"grade": "5-6", "input": "Ein Hinweg ist 6 km, der Rückweg auch 6 km. Wie viele km insgesamt?", "target": "6 + 6"}
+{"grade": "5-6", "input": "Ein Ballon wiegt 1.5 kg, das Seil 0.3 kg dazu. Wie viel zusammen?", "target": "1.5 + 0.3"}
+{"grade": "5-6", "input": "Der Schall legt 343 m/s zurück. Nach 2 s: Wie weit ist der Schall?", "target": "343 * 2"}
+{"grade": "5-6", "input": "Ein Geschenkpapier ist 2 m lang und 1.5 m breit. Wie groß ist die Fläche?", "target": "2 * 1.5"}
+{"grade": "5-6", "input": "Wie viel ist 2/5 von 240?", "target": "240 * 2/5"}
+{"grade": "5-6", "input": "Auf der Waage liegen 1.2 kg Mehl und 500 g Zucker. Wie viel kg zusammen?", "target": "1.2 + 0.5"}
+{"grade": "5-6", "input": "Taschengeld: 12 Euro im Monat, die Hälfte wird gespart. Wie viel spart er in 6 Monaten?", "target": "12 * 1/2 * 6"}
+{"grade": "5-6", "input": "Eine Torte wiegt 0.8 kg, gegessen werden 25 %. Wie viel kg bleiben übrig?", "target": "0.8 * 0.75"}
+{"grade": "5-6", "input": "Ein Papierstapel ist 4.5 cm hoch und hat 90 Blätter. Wie dick ist ein Blatt?", "target": "4.5 / 90"}
+{"grade": "5-6", "input": "Ein Parallelogramm mit Grundseite 9 cm und Höhe 5 cm: Wie groß ist die Fläche?", "target": "9 * 5"}
+{"grade": "5-6", "input": "Beim Sporttag laufen 7 Teams je 2 km. Wie viele km insgesamt?", "target": "7 * 2"}
+{"grade": "5-6", "input": "Ein Kühlschrank hat 5 Fächer. In jedem liegen 4 Obstschalen. Wie viele Schalen?", "target": "5 * 4"}
+{"grade": "5-6", "input": "Ein Kind sammelt 12 Muscheln pro Stunde und sammelt 3 Stunden. Wie viele Muscheln?", "target": "12 * 3"}
+{"grade": "5-6", "input": "Zwei Drittel einer 90-Minuten-Stunde sind Theorie. Wie viele Minuten?", "target": "90 * 2/3"}
+{"grade": "5-6", "input": "Acht Kisten à 15 kg werden geliefert. Wie viel kg zusammen?", "target": "8 * 15"}
+{"grade": "5-6", "input": "Der Stromverbrauch: 220 V und 15 A. Die Leistung in Watt ist V*A. Rechne.", "target": "220 * 15"}
+{"grade": "5-6", "input": "Ein Korb mit 36 Eiern, 1/6 davon kaputt. Wie viele sind kaputt?", "target": "36 / 6"}
+{"grade": "5-6", "input": "Ein Möbelregal: 2.5 m hoch? 40 Regalbretter à 12 mm Dicke = wie viel cm?", "target": "40 * 12 / 10"}
+{"grade": "5-6", "input": "Ein Urlaub: 14 Tage, die Hälfte davon Regen. Wie viele trockene Tage?", "target": "14 * 1/2"}
+{"grade": "5-6", "input": "Eine Lampe brennt 4 h pro Abend. In 30 Abenden?", "target": "30 * 4"}
+{"grade": "5-6", "input": "Drei Viertel von 68 Schülern sind anwesend. Wie viele Anwesende?", "target": "68 * 3/4"}
+{"grade": "5-6", "input": "Eine Etage hat 92 m², zwei Etagen?", "target": "92 * 2"}
+{"grade": "5-6", "input": "Vier Flaschen enthalten je 0.25 L Saft. Wie viel Liter zusammen?", "target": "4 * 0.25"}
+{"grade": "5-6", "input": "Zoohaltung: 6 Katzen brauchen je 2.5 kg Futter im Monat. Wie viel zusammen?", "target": "6 * 2.5"}
+{"grade": "5-6", "input": "Ein Wagen spart 15 % gegenüber 1600 Euro. Wie viel spart er?", "target": "1600 * 0.15"}
+{"grade": "5-6", "input": "28 Schüler sind anwesend, das sind 4/5 der Klasse. Wie viele Schüler hat die Klasse insgesamt?", "target": "28 / (4/5)"}
+{"grade": "5-6", "input": "Rechteckseiten 12 und 5: Der Flächeninhalt ist?", "target": "12 * 5"}
+{"grade": "5-6", "input": "Ein Preis 64 Euro, Rabatt ein Achtel. Wie viel Rabatt in Euro?", "target": "64 / 8"}
+{"grade": "5-6", "input": "Ein Korb hat 24 Eier, 8 werden herausgenommen. Wie viele Eier bleiben übrig?", "target": "24 - 8"}
+{"grade": "5-6", "input": "Zwei Pakete: 3 kg + 250 g + 1750 g sind wie viel kg?", "target": "3 + 0.25 + 1.75"}
+{"grade": "5-6", "input": "Prozent: 12 von 60 Schülern fahren mit dem Bus. Wie viel Prozent?", "target": "12 / 60 * 100"}
+{"grade": "5-6", "input": "Ein Flugzeug fliegt 800 km/h für 2 h 30 min. Wie weit?", "target": "800 * 2.5"}
+{"grade": "5-6", "input": "Monatslohn 1800 €, davon 20 % Miete. Wie viel Miete?", "target": "1800 * 0.2"}
+{"grade": "5-6", "input": "Eine Rennstrecke 4 km, Läufer 5 Runden. Wie viele m?", "target": "4 * 5 * 1000"}
+{"grade": "5-6", "input": "Vier Freunde teilen 72 € Ticketkosten. Pro Person?", "target": "72 / 4"}
+{"grade": "5-6", "input": "Ein Dreieck mit 4 cm Grundseite und 6 cm Höhe. Wie groß ist die Fläche?", "target": "4 * 6 / 2"}
+{"grade": "5-6", "input": "Ein Liter kostet 1.80 Euro. Wie viel kosten 3.5 Liter Benzin?", "target": "3.5 * 1.8"}
+{"grade": "5-6", "input": "Eine Zutat: 500 g Mehl, du verwendest 375 g. Wie viel Prozent sind das?", "target": "375 / 500 * 100"}
+{"grade": "5-6", "input": "Ein ICE fährt 300 km/h für 1 Stunde und 40 Minuten. Wie weit kommt er?", "target": "300 * 5/3"}
+{"grade": "5-6", "input": "Auf einem Bauernhof legen 12 Hühner je 5 Eier pro Woche. Wie viele Eier zusammen?", "target": "12 * 5"}
+{"grade": "5-6", "input": "Eine Wand ist 4 m hoch und 6 m breit. Wie viele Quadratmeter sind das?", "target": "4 * 6"}
+{"grade": "5-6", "input": "Sechs Tüten mit je 12 Stück und 4 Tüten à 8. Wie viele Stück?", "target": "6 * 12 + 4 * 8"}
+{"grade": "5-6", "input": "Wie viele Bälle sind ein Viertel von 16 Bällen?", "target": "16 * 1/4"}
+{"grade": "5-6", "input": "Ein Fahrrad fährt 45 km in 3 Stunden. Wie viele km pro Stunde?", "target": "45 / 3"}
+{"grade": "5-6", "input": "Bild: Ein Garten 20 m x 12 m, 1/4 ist Pool. Wie groß ist der Pool?", "target": "20 * 12 * 1/4"}
+{"grade": "5-6", "input": "3 Limonade à 2.40 Euro und 2 Wasser à 1.10. Zusammen?", "target": "3 * 2.4 + 2 * 1.1"}
+{"grade": "5-6", "input": "Ein Zug braucht auf 90 km 45 Minuten. km/h?", "target": "90 / 0.75"}
+{"grade": "5-6", "input": "Von 60 Autos sind 15 rot. Welcher Bruchteil ist rot?", "target": "15 / 60"}
+{"grade": "5-6", "input": "Wie viel sind 1/8 von 480?", "target": "480 / 8"}
+{"grade": "5-6", "input": "Aus 1.5 kg Fleisch werden 4/5 zu Hackfleisch verarbeitet. Wie viel kg Hack?", "target": "1.5 * 4/5"}
+{"grade": "5-6", "input": "Ein Klassensatz: 30 Hefte à 24 Seiten. Seitenanzahl?", "target": "30 * 24"}
+{"grade": "5-6", "input": "Eine Tabelle: 4 Reihen à 7 Zeilen. Wie viele Zellen?", "target": "4 * 7"}
+{"grade": "5-6", "input": "Zug: 72 km/h, wie weit in 25 min?", "target": "72 / 60 * 25"}
+{"grade": "5-6", "input": "Einkauf: 2 Melonen à 2.75 + Ananas 3.20. Gesamt?", "target": "2 * 2.75 + 3.2"}
+{"grade": "5-6", "input": "25 % von 16 kg sind?", "target": "16 * 0.25"}
+{"grade": "5-6", "input": "Ein Briefmarkenheft hat 6 Seiten à 8 Marken. Wie viele?", "target": "6 * 8"}
+{"grade": "5-6", "input": "Ein Jahr = 365 Tage. Wie viele Tage sind 3 Jahre?", "target": "365 * 3"}
+{"grade": "5-6", "input": "Halbierung eines Preises von 90 Euro. Was bleibt?", "target": "90 / 2"}
+{"grade": "5-6", "input": "Ein Klettergerüst hat eine 12 m lange Leiter, die in 2 gleich lange Teile geteilt wird. Wie lang ist jeder Teil?", "target": "12 / 2"}
+{"grade": "5-6", "input": "Feier: 5 Torten à 12 Stück. Wie viele Stücke?", "target": "5 * 12"}
+{"grade": "5-6", "input": "Bäckerei: 4 längliche Brote à 1.25 m. Gesamtlänge?", "target": "4 * 1.25"}
+{"grade": "7-8", "input": "Das Dreifache einer Zahl vermehrt um 4 ergibt 19. Wie heißt die Zahl?", "target": "3x + 4 = 19"}
+{"grade": "7-8", "input": "Das Doppelte von x plus 3 ergibt 14. Wie groß ist x?", "target": "2(x + 3) = 14"}
+{"grade": "7-8", "input": "3 kg Äpfel kosten 6 Euro. Wie viel kosten 5 kg?", "target": "6 / 3 * 5"}
+{"grade": "7-8", "input": "5 Maschinen brauchen für eine Arbeit 4 Stunden. Wie lange braucht eine einzelne Maschine?", "target": "5 * 4"}
+{"grade": "7-8", "input": "In einem rechtwinkligen Dreieck sind die Katheten 3 cm und 4 cm lang. Wie lang ist die Hypotenuse?", "target": "sqrt(3^2 + 4^2)"}
+{"grade": "7-8", "input": "In einem rechtwinkligen Dreieck ist die Hypotenuse 13 cm und eine Kathete 5 cm lang. Wie lang ist die andere Kathete?", "target": "sqrt(13^2 - 5^2)"}
+{"grade": "7-8", "input": "Berechne 2 hoch 5.", "target": "2^5"}
+{"grade": "7-8", "input": "Ein quadratisches Feld hat eine Fläche von 144 m^2. Wie lang ist eine Seite?", "target": "sqrt(144)"}
+{"grade": "7-8", "input": "Ein Kreis hat einen Radius von 5 cm. Wie groß ist sein Umfang?", "target": "2 * pi * 5"}
+{"grade": "7-8", "input": "Ein Zylinder hat einen Radius von 3 cm und eine Höhe von 10 cm. Wie groß ist sein Volumen?", "target": "pi * 3^2 * 10"}
+{"grade": "7-8", "input": "Ein Preis von 80 Euro wird um 15% erhöht. Wie hoch ist der neue Preis?", "target": "80 * 1.15"}
+{"grade": "7-8", "input": "Nach einem Rabatt von 20% kostet ein Artikel 64 Euro. Was war der ursprüngliche Preis?", "target": "0.8 * x = 64"}
+{"grade": "7-8", "input": "Frau Kurz legt 2000 Euro zu 3% Jahreszins an. Wie viel Zinsen erhält sie nach einem Jahr?", "target": "2000 * 0.03"}
+{"grade": "7-8", "input": "Zwei Zahlen haben die Summe 10 und die Differenz 2. Wie heißen die Zahlen?", "target": "x + y = 10; x - y = 2"}
+{"grade": "7-8", "input": "Ein Zug fährt mit 120 km/h. Wie weit kommt er in 3 Stunden?", "target": "120 * 3"}
+{"grade": "7-8", "input": "Die Seiten eines Rechtecks verhalten sich wie 3 : 4. Der Umfang beträgt 28 cm. Wie lang sind die Seiten?", "target": "2(3x + 4x) = 28"}
+{"grade": "7-8", "input": "Zwei Winkel eines Dreiecks sind 50 Grad und 60 Grad groß. Wie groß ist der dritte Winkel?", "target": "180 - 50 - 60"}
+{"grade": "7-8", "input": "Die Hälfte einer Zahl ist 9. Wie heißt die Zahl?", "target": "x / 2 = 9"}
+{"grade": "7-8", "input": "In einer Schule mit 600 Schülern sind 45% Mädchen. Wie viele Mädchen sind es?", "target": "600 * 0.45"}
+{"grade": "7-8", "input": "4 Arbeiter brauchen für einen Auftrag 9 Tage. Wie viele Tage brauchen 6 Arbeiter?", "target": "4 * 9 / 6"}
+{"grade": "7-8", "input": "Ein Zimmer ist 6 m lang und 4 m breit. In der Mitte liegt ein Teppich von 3 m × 2 m. Wie groß ist die freie Fläche?", "target": "6 * 4 - 3 * 2"}
+{"grade": "7-8", "input": "Ein Prisma hat eine Grundfläche von 12 cm^2 und eine Höhe von 5 cm. Wie groß ist sein Volumen?", "target": "12 * 5"}
+{"grade": "7-8", "input": "x kg Birnen kosten 3 Euro je kg. Dazu kommen 2 Euro Versand. Wie lautet der Gesamtpreis als Term?", "target": "3x + 2"}
+{"grade": "7-8", "input": "Verdoppelt man eine Zahl und addiert 10, erhält man 34. Wie heißt die Zahl?", "target": "2x + 10 = 34"}
+{"grade": "7-8", "input": "Ein Kreis hat einen Radius von 7 cm. Wie groß ist seine Fläche?", "target": "pi * 7^2"}
+{"grade": "7-8", "input": "Ein Schwimmbecken ist 25 m lang, 10 m breit und 2 m tief. Wie viele Kubikmeter Wasser passen hinein?", "target": "25 * 10 * 2"}
+{"grade": "7-8", "input": "Welches Kapital bringt bei 4% Zinsen nach einem Jahr 40 Euro Zinsen?", "target": "x * 0.04 = 40"}
+{"grade": "7-8", "input": "Zwei Winkel sind Nebenwinkel, der eine ist 35 Grad groß. Wie groß ist der andere?", "target": "180 - 35"}
+{"grade": "7-8", "input": "Eine Zahl geteilt durch 4 ist gleich der Zahl minus 6. Wie heißt die Zahl?", "target": "x / 4 = x - 6"}
+{"grade": "7-8", "input": "Ein Basketballer wirft in 4 Spielen 18, 22, 25 und 15 Punkte. Wie viele Punkte pro Spiel im Durchschnitt?", "target": "(18 + 22 + 25 + 15) / 4"}
+{"grade": "7-8", "input": "Löse die Gleichung: 5x + 3 = 3x + 28.", "target": "5x + 3 = 3x + 28"}
+{"grade": "7-8", "input": "Löse die Gleichung: 4(x - 1) = 12.", "target": "4(x - 1) = 12"}
+{"grade": "7-8", "input": "Löse die Gleichung: 3x - 7 = 2x + 5.", "target": "3x - 7 = 2x + 5"}
+{"grade": "7-8", "input": "Löse die Gleichung: x/3 + 2 = 5.", "target": "x/3 + 2 = 5"}
+{"grade": "7-8", "input": "Löse die Gleichung: 2x + 5 = 8x - 7.", "target": "2x + 5 = 8x - 7"}
+{"grade": "7-8", "input": "Berechne (-3)^2.", "target": "(-3)^2"}
+{"grade": "7-8", "input": "Berechne 2^-3.", "target": "2^-3"}
+{"grade": "7-8", "input": "Berechne 3^3.", "target": "3^3"}
+{"grade": "7-8", "input": "Wie groß ist die Quadratwurzel aus 121?", "target": "sqrt(121)"}
+{"grade": "7-8", "input": "Berechne (5^2)^2 mit dem Potenzgesetz.", "target": "(5^2)^2"}
+{"grade": "7-8", "input": "Schreibe 4.5 * 10^6 als normale Zahl.", "target": "4.5 * 10^6"}
+{"grade": "7-8", "input": "Berechne -8 plus 7.", "target": "-8 + 7"}
+{"grade": "7-8", "input": "Berechne -13 minus -7.", "target": "-13 - (-7)"}
+{"grade": "7-8", "input": "Berechne -7 mal 6.", "target": "(-7) * 6"}
+{"grade": "7-8", "input": "Multipliziere aus: 3(x + 4).", "target": "3(x + 4)"}
+{"grade": "7-8", "input": "Multipliziere aus: -(2x - 5).", "target": "-(2x - 5)"}
+{"grade": "7-8", "input": "Fasse zusammen: 3x + 5x - 2x.", "target": "3x + 5x - 2x"}
+{"grade": "7-8", "input": "Fasse zusammen: 4a - 3b + 2a + b.", "target": "4a - 3b + 2a + b"}
+{"grade": "7-8", "input": "7 kg Kartoffeln kosten 21 Euro. Was kosten 4 kg?", "target": "21 / 7 * 4"}
+{"grade": "7-8", "input": "6 Bauarbeiter brauchen 8 Tage. Wie viele Tage brauchen 4 Bauarbeiter?", "target": "6 * 8 / 4"}
+{"grade": "7-8", "input": "Der Preis von 250 Euro steigt um 12%. Wie hoch ist der neue Preis?", "target": "250 * 1.12"}
+{"grade": "7-8", "input": "Nach einer Preissenkung von 25% kostet ein Artikel 75 Euro. Was war der alte Preis?", "target": "0.75 * x = 75"}
+{"grade": "7-8", "input": "Frau Vogel legt 3000 Euro zu 2.5% Jahreszins an. Wie viel Zinsen nach einem Jahr?", "target": "3000 * 0.025"}
+{"grade": "7-8", "input": "In einem rechtwinkligen Dreieck sind die Katheten 9 cm und 12 cm lang. Wie lang ist die Hypotenuse?", "target": "sqrt(9^2 + 12^2)"}
+{"grade": "7-8", "input": "In einem rechtwinkligen Dreieck ist die Hypotenuse 17 cm und eine Kathete 15 cm lang. Wie lang ist die andere Kathete?", "target": "sqrt(17^2 - 15^2)"}
+{"grade": "7-8", "input": "Ein Trapez hat parallele Seiten von 12 cm und 8 cm und eine Höhe von 6 cm. Wie groß ist die Fläche?", "target": "(12 + 8) * 6 / 2"}
+{"grade": "7-8", "input": "Ein Parallelogramm hat eine Grundseite von 14 cm und eine Höhe von 9 cm. Wie groß ist die Fläche?", "target": "14 * 9"}
+{"grade": "7-8", "input": "Ein Zylinder hat einen Radius von 4 cm und eine Höhe von 10 cm. Wie groß ist sein Volumen?", "target": "pi * 4^2 * 10"}
+{"grade": "7-8", "input": "Ein Zylinder hat einen Radius von 5 cm und eine Höhe von 2 cm. Wie groß ist sein Volumen?", "target": "pi * 5^2 * 2"}
+{"grade": "7-8", "input": "Ein Kreis hat einen Radius von 6 cm. Wie groß ist sein Umfang?", "target": "2 * pi * 6"}
+{"grade": "7-8", "input": "Ein Kreis hat einen Radius von 9 cm. Wie groß ist seine Fläche?", "target": "pi * 9^2"}
+{"grade": "7-8", "input": "Löse die Gleichung: x/2 + x/3 = 5.", "target": "x/2 + x/3 = 5"}
+{"grade": "7-8", "input": "Löse die Gleichung: 3/4 x = 24.", "target": "3/4 x = 24"}
+{"grade": "7-8", "input": "Zwei Zahlen haben die Summe 8 und die Differenz 2. Wie heißen die Zahlen?", "target": "x + y = 8; x - y = 2"}
+{"grade": "7-8", "input": "Zwei Zahlen haben die Summe 10, die eine ist 2 größer als die andere. Wie heißen die Zahlen?", "target": "x + y = 10; x - y = 2"}
+{"grade": "7-8", "input": "Wie viel sind 12% von 350?", "target": "350 * 0.12"}
+{"grade": "7-8", "input": "Der Preis von 2200 Euro steigt um 8%. Wie hoch ist der neue Preis?", "target": "2200 * 1.08"}
+{"grade": "7-8", "input": "Herr Braun legt 600 Euro zu 5% für 2 Jahre an. Wie viel Zinsen erhält er insgesamt?", "target": "600 * 0.05 * 2"}
+{"grade": "7-8", "input": "Berechne 5 plus -3.", "target": "5 + (-3)"}
+{"grade": "7-8", "input": "Berechne 2/3 geteilt durch 4/5.", "target": "2/3 / 4/5"}
+{"grade": "7-8", "input": "Das 2/5-Fache einer Zahl ist 10. Wie heißt die Zahl?", "target": "2/5 x = 10"}
+{"grade": "7-8", "input": "Ein Quader ist 8 cm lang, 5 cm breit und 3 cm hoch. Wie groß ist sein Volumen?", "target": "8 * 5 * 3"}
+{"grade": "7-8", "input": "Eine Gerade durch den Ursprung hat die Steigung 3. Wie groß ist f(5)?", "target": "3 * 5"}
+{"grade": "7-8", "input": "Faktorisiere so weit wie möglich: 6x + 6.", "target": "6x + 6"}
+{"grade": "7-8", "input": "Wie viel Prozent sind 3/5?", "target": "3/5 * 100"}
+{"grade": "7-8", "input": "Wie viel sind 2.5% von 4000 Euro?", "target": "4000 * 0.025"}
+{"grade": "7-8", "input": "Wie viel Prozent von 60 sind 15?", "target": "15 / 60 * 100"}
+{"grade": "7-8", "input": "Rechne 36 km/h in Meter pro Sekunde um.", "target": "36 * 1000 / 3600"}
+{"grade": "7-8", "input": "Löse die Gleichung: 2(x - 3) = x + 4.", "target": "2(x - 3) = x + 4"}
+{"grade": "7-8", "input": "Löse die Gleichung: 7x - 2 = 3x + 10.", "target": "7x - 2 = 3x + 10"}
+{"grade": "7-8", "input": "Löse die Gleichung: 3(x + 2) - 4 = 2x + 1.", "target": "3(x + 2) - 4 = 2x + 1"}
+{"grade": "7-8", "input": "Löse die Gleichung: 5x - 8 = 2x + 7.", "target": "5x - 8 = 2x + 7"}
+{"grade": "7-8", "input": "Löse die Gleichung: 2x + 1 = x/2 + 5.", "target": "2x + 1 = x/2 + 5"}
+{"grade": "7-8", "input": "Löse die Gleichung: 6 - 2x = 3x - 4.", "target": "6 - 2x = 3x - 4"}
+{"grade": "7-8", "input": "Berechne (-2)^3.", "target": "(-2)^3"}
+{"grade": "7-8", "input": "Berechne 3^-2.", "target": "3^-2"}
+{"grade": "7-8", "input": "Berechne 10^4.", "target": "10^4"}
+{"grade": "7-8", "input": "Wie groß ist die Quadratwurzel aus 64?", "target": "sqrt(64)"}
+{"grade": "7-8", "input": "Wie groß ist die Quadratwurzel aus 0.25?", "target": "sqrt(0.25)"}
+{"grade": "7-8", "input": "Schreibe 0.007 in wissenschaftlicher Schreibweise.", "target": "7 * 10^-3"}
+{"grade": "7-8", "input": "Berechne -6 minus -3.", "target": "-6 - (-3)"}
+{"grade": "7-8", "input": "Berechne -15 geteilt durch 5.", "target": "-15 / 5"}
+{"grade": "7-8", "input": "Berechne -2 mal -4.", "target": "(-2) * (-4)"}
+{"grade": "7-8", "input": "Multipliziere aus: 2x(3x - 5).", "target": "2x(3x - 5)"}
+{"grade": "7-8", "input": "Multipliziere aus: (x + 2)(x + 3).", "target": "(x + 2)(x + 3)"}
+{"grade": "7-8", "input": "Fasse zusammen: 5a - 2b + 3a + b.", "target": "5a - 2b + 3a + b"}
+{"grade": "7-8", "input": "Fasse zusammen: 3x^2 + 2x - x^2 + 4x.", "target": "3x^2 + 2x - x^2 + 4x"}
+{"grade": "7-8", "input": "5 Liter Benzin kosten 6.50 Euro. Was kosten 2 Liter?", "target": "6.5 / 5 * 2"}
+{"grade": "7-8", "input": "8 Leute brauchen für einen Umzug 3 Stunden. Wie lange brauchen 2 Leute?", "target": "8 * 3 / 2"}
+{"grade": "7-8", "input": "Ein Preis von 320 Euro steigt um 15%. Wie hoch ist der neue Preis?", "target": "320 * 1.15"}
+{"grade": "7-8", "input": "Nach einer Erhöhung von 20% kostet ein Ticket 48 Euro. Wie viel kostete es vorher?", "target": "1.2 * x = 48"}
+{"grade": "7-8", "input": "Frau Roth legt 5000 Euro zu 1.5% an. Wie viel Zinsen nach einem Jahr?", "target": "5000 * 0.015"}
+{"grade": "7-8", "input": "In einem rechtwinkligen Dreieck sind die Katheten 7 cm und 24 cm lang. Wie lang ist die Hypotenuse?", "target": "sqrt(7^2 + 24^2)"}
+{"grade": "7-8", "input": "In einem rechtwinkligen Dreieck ist die Hypotenuse 25 cm und eine Kathete 7 cm lang. Wie lang ist die andere Kathete?", "target": "sqrt(25^2 - 7^2)"}
+{"grade": "7-8", "input": "Ein Trapez hat parallele Seiten von 15 cm und 9 cm und eine Höhe von 8 cm. Wie groß ist die Fläche?", "target": "(15 + 9) * 8 / 2"}
+{"grade": "7-8", "input": "Löse die Gleichung: 6x + 3 = 5x - 1.", "target": "6x + 3 = 5x - 1"}
+{"grade": "7-8", "input": "Löse die Gleichung: 2(x - 5) = 4x + 1.", "target": "2(x - 5) = 4x + 1"}
+{"grade": "7-8", "input": "Löse die Gleichung: 7(x + 3) = 5x + 17.", "target": "7(x + 3) = 5x + 17"}
+{"grade": "7-8", "input": "Löse die Gleichung: x/2 = x + 3.", "target": "x/2 = x + 3"}
+{"grade": "7-8", "input": "Berechne 1/2 plus 2/3.", "target": "1/2 + 2/3"}
+{"grade": "7-8", "input": "Berechne 5/8 minus 3/10.", "target": "5/8 - 3/10"}
+{"grade": "7-8", "input": "Berechne 3/4 geteilt durch 2/5.", "target": "3/4 / 2/5"}
+{"grade": "7-8", "input": "Wie viel Prozent von 140 sind 35?", "target": "35 / 140 * 100"}
+{"grade": "7-8", "input": "Berechne 0.5 mal 0.3.", "target": "0.5 * 0.3"}
+{"grade": "7-8", "input": "Berechne 4.5 geteilt durch 0.9.", "target": "4.5 / 0.9"}
+{"grade": "7-8", "input": "Ein Preis von 450 Euro wird um 12.5% erhöht. Wie hoch ist der neue Preis?", "target": "450 * 1.125"}
+{"grade": "7-8", "input": "Nach einem Rabatt von 10% kostet ein Artikel 143 Euro. Was war der alte Preis?", "target": "0.9 * x = 143"}
+{"grade": "7-8", "input": "2000 Euro werden zu 5% für 2 Jahre angelegt. Wie viel Zinsen insgesamt (ohne Zinseszins)?", "target": "2000 * 0.05 * 2"}
+{"grade": "7-8", "input": "In einem rechtwinkligen Dreieck sind die Katheten 9 cm und 40 cm lang. Wie lang ist die Hypotenuse?", "target": "sqrt(9^2 + 40^2)"}
+{"grade": "7-8", "input": "Wie lang ist die Raumdiagonale eines Quaders mit den Kanten 2, 3 und 6?", "target": "sqrt(2^2 + 3^2 + 6^2)"}
+{"grade": "7-8", "input": "Ein Trapez hat eine Fläche von 240, eine Grundseite von 32 und eine Höhe von 8. Wie lang ist die andere Grundseite?", "target": "(2 * 240 / 8) - 32"}
+{"grade": "7-8", "input": "Ein Kreis hat einen Durchmesser von 14 cm. Wie groß ist sein Umfang?", "target": "pi * 14"}
+{"grade": "7-8", "input": "Ein Kreis hat einen Radius von 14 cm. Wie groß ist seine Fläche?", "target": "pi * 14^2"}
+{"grade": "7-8", "input": "Berechne das Volumen eines Kegels mit Radius 5 und Höhe 9.", "target": "(1/3) * pi * 5^2 * 9"}
+{"grade": "7-8", "input": "Berechne das Volumen einer Kugel mit Radius 4.", "target": "(4/3) * pi * 4^3"}
+{"grade": "7-8", "input": "7000 Euro werden zu 4.5% Zinseszins für 3 Jahre angelegt. Wie viel Geld ist nach 3 Jahren da?", "target": "7000 * 1.045^3"}
+{"grade": "7-8", "input": "Wie viele sind zwei Drittel von 18?", "target": "2/3 * 18"}
+{"grade": "7-8", "input": "Wie lautet der Kehrwert von 2/3?", "target": "3/2"}
+{"grade": "7-8", "input": "Löse die Gleichung: 3x + 4 = 4x - 2.", "target": "3x + 4 = 4x - 2"}
+{"grade": "7-8", "input": "8 kg Äpfel kosten 12 Euro. Was kosten 3 kg?", "target": "12 / 8 * 3"}
+{"grade": "7-8", "input": "Löse die Gleichung: 3x + 7 = 22.", "target": "3x + 7 = 22"}
+{"grade": "7-8", "input": "Das Doppelte einer Zahl minus 5 ist 13. Wie heißt die Gleichung?", "target": "2x - 5 = 13"}
+{"grade": "7-8", "input": "Berechne den Term 4(x - 3) für x = 7.", "target": "4 * (7 - 3)"}
+{"grade": "7-8", "input": "Fasse zusammen: 3a + 2b - a + 4b.", "target": "2a + 6b"}
+{"grade": "7-8", "input": "Multipliziere aus: 2x(3y - 4).", "target": "6xy - 8x"}
+{"grade": "7-8", "input": "Ein Dreieck hat die Winkel 40° und 65°. Wie groß ist der dritte Winkel?", "target": "180 - 40 - 65"}
+{"grade": "7-8", "input": "Die Steigung einer Geraden durch (0,0) und (4,8) ist?", "target": "8 / 4"}
+{"grade": "7-8", "input": "Preis nach 25 % Erhöhung: der alte Preis war 80 Euro.", "target": "80 * 1.25"}
+{"grade": "7-8", "input": "Löse: 2y = 18.", "target": "2y = 18"}
+{"grade": "7-8", "input": "Der Flächeninhalt eines Kreises mit Radius 3 ist?", "target": "3.14 * 3^2"}
+{"grade": "7-8", "input": "Wandle 0.75 in Prozent um. Rechne: ein Term?", "target": "0.75 * 100"}
+{"grade": "7-8", "input": "Quadriere: (x + 5)^2 ohne auszuklammern? Zähle die Klammern?", "target": "x^2 + 10x + 25"}
+{"grade": "7-8", "input": "Eine Zahl plus ihr Doppeltes ist 30.", "target": "x + 2x = 30"}
+{"grade": "7-8", "input": "Subtrahiere die Terme: 8p - (3p - 2).", "target": "8p - (3p - 2)"}
+{"grade": "7-8", "input": "Ein Zylinder hat den Radius 2 cm und die Höhe 5 cm. Wie groß ist das Volumen?", "target": "π * 2^2 * 5"}
+{"grade": "7-8", "input": "Der Umfang eines Kreises mit Durchmesser 20.", "target": "π * 20"}
+{"grade": "7-8", "input": "Der alte Preis: 48 Euro nach 20 % Rabatt. Wie war der ursprüngliche Preis? Statt berechnen: 48 / 0.8.", "target": "48 / 0.8"}
+{"grade": "7-8", "input": "Ein Fünftel einer Zahl ist 8. Wie lautet die Gleichung?", "target": "x / 5 = 8"}
+{"grade": "7-8", "input": "Ein Auto braucht 6 L auf 100 km. Für 450 km?", "target": "6 / 100 * 450"}
+{"grade": "7-8", "input": "Der Querschnitt? Zylinder V= πr²h, r=3, h=7.", "target": "π * 3^2 * 7"}
+{"grade": "7-8", "input": "Der Umfang eines Rechtecks ist 34, die Länge 10. Wie breit ist es?", "target": "(34 - 2 * 10) / 2"}
+{"grade": "7-8", "input": "Berechne: 2 hoch 5 mal 3 hoch 0.", "target": "2^5 * 3^0"}
+{"grade": "7-8", "input": "Steigung berechnen (1, 2) zu (3, 8).", "target": "(8 - 2) / (3 - 1)"}
+{"grade": "7-8", "input": "Gib den Term: Ein PDA von m und 4 - das Quadrat.", "target": "(m + 4)^2"}
+{"grade": "7-8", "input": "Gleichung umstellen: v = s / t nach s, dann s = v * t.", "target": "s = v * t"}
+{"grade": "7-8", "input": "Einschätzen: 3/4 von 12x mit 2", "target": "3/4 * 12x"}
+{"grade": "7-8", "input": "Ein Angebot: 3 Äpfel kosten 1.80 Euro. Wie viel kosten 8?", "target": "1.8 / 3 * 8"}
+{"grade": "7-8", "input": "Der Radius eines Kreises ist 5 cm. Wie groß ist die Fläche?", "target": "π * 5^2"}
+{"grade": "7-8", "input": "Berechne die Steigung: durch (2, 1) und (4, 7).", "target": "(7 - 1) / (4 - 2)"}
+{"grade": "7-8", "input": "Wandle 3/8 in Dezimal um: Rechnung?", "target": "3 / 8"}
+{"grade": "7-8", "input": "Klammer auflösen: -2(3 - y).", "target": "-6 + 2y"}
+{"grade": "7-8", "input": "Potenzen: vereinfache x³ * x⁴.", "target": "x^7"}
+{"grade": "7-8", "input": "Kathetensatz? Pythagoras: 3 und 4, Hypothenuse?", "target": "sqrt(3^2 + 4^2)"}
+{"grade": "7-8", "input": "Ein Auto fährt 120 km in 1.5 h. Seine Durchschnittsgeschwindigkeit?", "target": "120 / 1.5"}
+{"grade": "7-8", "input": "Textaufgabe: Ein Fünftel erhöht um 3 ergibt 10.", "target": "x/5 + 3 = 10"}
+{"grade": "7-8", "input": "Unabhänge? Wandle 12 L/min in Liter pro Stunde.", "target": "12 * 60"}
+{"grade": "7-8", "input": "Prozent: 30 % von 250 Euro sind 75. Aber welcher Term?", "target": "250 * 0.3"}
+{"grade": "7-8", "input": "Schreibe das Produkt aus -2 und (x - 5) ohne Klammern.", "target": "-2x + 10"}
+{"grade": "7-8", "input": "Verpackung: 4 Stück à 20 m. Fläche?", "target": "4 * 20"}
+{"grade": "7-8", "input": "Eine Waschmaschine kostet netto 400 Euro. Mit 19 % Mehrwertsteuer lautet die Rechnung?", "target": "400 * 1.19"}
+{"grade": "7-8", "input": "In einem rechtwinkligen Dreieck mit Ankathete 5 und Gegenkathete 3: Wie lautet der Ausdruck für den Steigungswinkel?", "target": "tan(alpha) = 3 / 5"}
+{"grade": "7-8", "input": "Vertauschbar: 2 * (a + b) =? Term mit Klammern.", "target": "2a + 2b"}
+{"grade": "7-8", "input": "Verknüpfung importe: 5x + x sind gleich?", "target": "6x"}
+{"grade": "7-8", "input": "Quadrate: x² mal x⁵.", "target": "x^7"}
+{"grade": "7-8", "input": "Bruchterme: 3/(x) mal 4 als Produkt?", "target": "3/x * 4"}
+{"grade": "7-8", "input": "Proportionalität: 4 Hefte 12 Euro, wie viel 7? Dreisatz", "target": "12 / 4 * 7"}
+{"grade": "7-8", "input": "Geradenschnitt: f(x)=2x+1 und g(x)=x+3 gleichsetzen.", "target": "2x + 1 = x + 3"}
+{"grade": "7-8", "input": "Der Umfang eines Quadrats mit A=64 cm²?", "target": "sqrt(64) * 4"}
+{"grade": "7-8", "input": "Terme: 3(2x + 1) - 2(x - 4). Ausmultiplizieren und fassen.", "target": "6x + 3 - 2x + 8"}
+{"grade": "7-8", "input": "Gleichung mit Brüchen: x/2 + 3 = 5.", "target": "x/2 + 3 = 5"}
+{"grade": "7-8", "input": "Mess: Die Mantelfläche eines Zylinders, dann r=6 h=7.", "target": "2π * 6 * 7"}
+{"grade": "7-8", "input": "Verteile die Winkelsumme: In einem Dreieck sind zwei Winkel 55° und 65°. Wie groß ist der dritte Winkel?", "target": "180 - 55 - 65"}
+{"grade": "7-8", "input": "Der Kuchen wird proportional: 4 Personen = 200 g? Ein Rezept für 6 Personen braucht 300 g Mehl. Für 4?", "target": "300 / 6 * 4"}
+{"grade": "7-8", "input": "Bruchgleichung: Löse x/3 = 6.", "target": "x/3 = 6"}
+{"grade": "7-8", "input": "Eine Kugel hat Radius 3. Volumen?", "target": "4/3 * π * 3^3"}
+{"grade": "7-8", "input": "Ausmultiplizieren: (x + 2)(x - 5).", "target": "x^2 - 3x - 10"}
+{"grade": "7-8", "input": "Die Funktionsvorschrift: eine Gerade m=2, b=-3.", "target": "y = 2x - 3"}
+{"grade": "7-8", "input": "Potenzen: (a⁵)².", "target": "a^10"}
+{"grade": "7-8", "input": "Das Verhältnis 2:5 wie 6:x. x ist?", "target": "2/5 = 6/x"}
+{"grade": "7-8", "input": "Rauminhalt: Zylinder & Würfel? Würfel mit Kantenlänge 3 cm. Volumen?", "target": "3^3"}
+{"grade": "7-8", "input": "Term ausrechnen: 2 * (3 + 4) - 5.", "target": "2 * (3 + 4) - 5"}
+{"grade": "7-8", "input": "Lineares Gleichungssystem: x + y = 10 und x - y = 4. Stelle es hin.", "target": "x + y = 10, x - y = 4"}
+{"grade": "7-8", "input": "Prozentsatz: 45 von 900 sind?", "target": "45 / 900 * 100"}
+{"grade": "7-8", "input": "Gegenseite? Ein Quadrat hat die Diagonale 10. Seitenlänge?", "target": "10 / sqrt(2)"}
+{"grade": "7-8", "input": "Ein Liter kostet 1.45, wie viel 4.5 Liter?", "target": "1.45 * 4.5"}
+{"grade": "7-8", "input": "Ein Viertel der Klasse sind 7 Schüler. Eine ganze Klasse sind?", "target": "1/4 * k = 7"}
+{"grade": "7-8", "input": "Umschreiben: 12a : 4.", "target": "12a / 4"}
+{"grade": "7-8", "input": "Pythagoras-Term für die Hypotenuse c bei Katheten 3 und 4.", "target": "3^2 + 4^2"}
+{"grade": "7-8", "input": "Ein Bakterium verdoppelt sich jede Stunde. Nach 5 Stunden: Faktor?", "target": "2^5"}
+{"grade": "7-8", "input": "Mit und ohne Klammer: 6 : 2 * 3 (nach links). Rechnung?", "target": "6 / 2 * 3"}
+{"grade": "7-8", "input": "Termaufstellung: Ein Jogger z + 3 Stunden.", "target": "z + 3"}
+{"grade": "7-8", "input": "Die Steigung aus einer Formel: Steigung = (y2-y1)/(x2-x1). Mit (4,1) und (2,7)?", "target": "(7 - 1) / (2 - 4)"}
+{"grade": "7-8", "input": "Trapezflächen: a=4, c=6, h=3.", "target": "(4 + 6) / 2 * 3"}
+{"grade": "7-8", "input": "Antiproportional: 2 Leute bauen 6 h, 3 Leute?", "target": "2 * 6 / 3"}
+{"grade": "7-8", "input": "Ein Fünftel ist 3/10 des Ganzen? Welche Formel?", "target": "1/5 * x = 3/10"}
+{"grade": "7-8", "input": "Wurzelgleichung: √x = 7. Womit anfangen?", "target": "x = 7^2"}
+{"grade": "7-8", "input": "Eine Pyramide hat eine quadratische Grundfläche mit Seitenlänge 3 und Höhe 4. Wie groß ist das Volumen?", "target": "1/3 * 9 * 4"}
+{"grade": "7-8", "input": "Gib eine Gleichung, die umgekehrt proportional ist: y = 12 / x. Wofür steht x=3?", "target": "12 / 3"}
+{"grade": "7-8", "input": "Wandle um: 2 Stunden 20 Minuten in Minuten.", "target": "2 * 60 + 20"}
+{"grade": "7-8", "input": "Das Papierformat: A4 21x29.7. Ein Viertel dessen Fläche?", "target": "21 * 29.7 / 4"}
+{"grade": "7-8", "input": "Eine Fahrradtour: 7 km bergauf, bergab ist es das Dreifache. Wie viele km bergab?", "target": "3 * 7"}
+{"grade": "7-8", "input": "Linear oder nicht: y = 5x - 2 soll bei x=4.", "target": "5 * 4 - 2"}
+{"grade": "7-8", "input": "Mischungsrechnung: 2 L 80 Cent + 3 L 50 Cent. Gesamtpreis?", "target": "2 * 0.8 + 3 * 0.5"}
+{"grade": "7-8", "input": "Der kleinste gemeinsame Nenner von 1/4 und 1/6.", "target": "kgV(4, 6)"}
+{"grade": "7-8", "input": "Term bilden: Ein drittel des Umfangs eines Quadrats s.", "target": "4s / 3"}
+{"grade": "7-8", "input": "Gleichung mit minus: 12 - 4x = -8.", "target": "12 - 4x = -8"}
+{"grade": "7-8", "input": "Dreieck ABC: Alpha=50°, Beta=70°. Winkel Gamma?", "target": "180 - 50 - 70"}
+{"grade": "7-8", "input": "Prozentrechnung: der Nettopreis ist 89, MwSt 19%. Der Term für den Bruttopreis?", "target": "89 * 1.19"}
+{"grade": "7-8", "input": "Ein Fischteich: Breite 6, Länge 12. Umfang des Rechtecks?", "target": "2 * (12 + 6)"}
+{"grade": "7-8", "input": "Potenzgesetze: x⁶ : x².", "target": "x^4"}
+{"grade": "7-8", "input": "Funktionstabelle erstellen: für x=0,1,2 bei y=x² hoch?", "target": "x^2"}
+{"grade": "7-8", "input": "Winkelsumme Teil Drei: Viereck?", "target": "2 * 180"}
+{"grade": "7-8", "input": "Auto: Neuwert 20000, 15% Wertverlust im Jahr. Term für den Restwert?", "target": "20000 * 0.85"}
+{"grade": "7-8", "input": "Was ist die Lösung der Gleichung? 2x = 3x - 5.", "target": "2x = 3x - 5"}
+{"grade": "7-8", "input": "Der Umfang dieses Quadrats ist 4*7. Und der Flächeninhalt?", "target": "7^2"}
+{"grade": "7-8", "input": "Doppelte Berechnung: Rechne P = U * I mit U=230, I=9.", "target": "230 * 9"}
+{"grade": "7-8", "input": "Um wie viel Prozent steigt 99 auf 108.9? Rechne den Term.", "target": "(108.9 - 99) / 99 * 100"}
+{"grade": "7-8", "input": "Löse: 2(3x - 1) = 10.", "target": "2 * (3x - 1) = 10"}
+{"grade": "7-8", "input": "Ein Bild ist 30 cm breit und 20 cm hoch. Wie groß ist die Fläche?", "target": "30 * 20"}
+{"grade": "7-8", "input": "Wandle den Dezimalbruch in Prozent: 0.04.", "target": "0.04 * 100"}
+{"grade": "7-8", "input": "Wie lautet der Wurzelwert von √144?", "target": "sqrt(144)"}
+{"grade": "7-8", "input": "x² = 81. Schreibe den ersten Schritt beim Auflösen mit Wurzel.", "target": "x = sqrt(81)"}
+{"grade": "7-8", "input": "Betrag: |x - 2| für x=7?", "target": "|7 - 2|"}
+{"grade": "7-8", "input": "Stelle die Gleichung für die Fläche eines Kreises mit Radius r auf.", "target": "π * r^2"}
+{"grade": "7-8", "input": "Ein Term, der die Summe dreier aufeinanderfolgender Zahlen bei n darstellt.", "target": "n + (n+1) + (n+2)"}
+{"grade": "7-8", "input": "Löse 4x - 9 = 7.", "target": "4x - 9 = 7"}
+{"grade": "7-8", "input": "Ein Auto fährt mit 80 km/h. Stelle die Funktion f(t) für die gefahrenen km auf.", "target": "f(t) = 80 * t"}
+{"grade": "7-8", "input": "Das Fünffache einer Zahl vermindert um 12 ist 38.", "target": "5x - 12 = 38"}
+{"grade": "7-8", "input": "Termwert: 3x² für x = 4.", "target": "3 * 4^2"}
+{"grade": "7-8", "input": "Ein Rechteck hat Fläche 36 und Länge 9. Der Term für die Breite?", "target": "36 / 9"}
+{"grade": "7-8", "input": "Der prozentuale Anteil: 15 von 60 in Prozentrechnung.", "target": "15 / 60 * 100"}
+{"grade": "7-8", "input": "Zinsrechnung: 500 Euro, 4 % Zinsen. Zinssatzterm für ein Jahr?", "target": "500 * 0.04"}
+{"grade": "7-8", "input": "Einsetzen: Gerade g(x) = m*x + b mit m=3 und P(2, 7). Gleichung zur Bestimmung von b?", "target": "7 = 3 * 2 + b"}
+{"grade": "7-8", "input": "Der Volumen eines Zylinders aus r und h.", "target": "π * r^2 * h"}
+{"grade": "7-8", "input": "Ein Dreieck ist gleichschenklig mit Basis 12. Umfang 40. Die beiden Schenkel sind?", "target": "(40 - 12) / 2"}
+{"grade": "7-8", "input": "Vereinfache: 5(2a - 3b) - 2(a + b).", "target": "10a - 15b - 2a - 2b"}
+{"grade": "7-8", "input": "Unter der Wurzel: √(x + 5) = 4. Notiere das Quadrieren.", "target": "x + 5 = 16"}
+{"grade": "7-8", "input": "Gleicher Nenner: 3/4 + 1/8 als ein Bruchterm.", "target": "6/8 + 1/8"}
+{"grade": "7-8", "input": "Zwei Autos fahren aufeinander zu, mit 60 und 80 km/h. Wie groß ist die Relativgeschwindigkeit?", "target": "60 + 80"}
+{"grade": "7-8", "input": "Eine Reise: 3 Tage à 120 km am Tag. Kilometer gesamt?", "target": "3 * 120"}
+{"grade": "7-8", "input": "Proportionalität: 5 kg kosten 12 Euro. Wie viel kostet 1 kg?", "target": "12 / 5"}
+{"grade": "7-8", "input": "Fachrechnen: Masse = Dichte x Volumen bei 0.8 g/cm³ und 25 cm³.", "target": "0.8 * 25"}
+{"grade": "7-8", "input": "Ein Anstieg von 4 % pro Jahr. Faktor für 1 Jahr?", "target": "1.04"}
+{"grade": "7-8", "input": "Klammern: (3a)(2a) ausmultiplizieren.", "target": "6a^2"}
+{"grade": "7-8", "input": "Lösungssuche: 10 - x = 3.", "target": "10 - x = 3"}
+{"grade": "7-8", "input": "Prüfe durch Einsetzen, ob der Punkt (7, 5) auf der Geraden y = x - 2 liegt.", "target": "y = 7 - 2"}
+{"grade": "7-8", "input": "Winkel an Parallelen: Wechselwinkel sind gleich. Schreibe einen gleichen Winkel zu 40° hin.", "target": "40°"}
+{"grade": "7-8", "input": "Vier kleine Quadrate mit je 1 cm² bilden eine Reihe. Gib einen Term für die Gesamtfläche an.", "target": "4 * 1"}
+{"grade": "7-8", "input": "Ordnung: Rechengesetz bei Potenzen: (x * y)³ als erweitert.", "target": "x^3 * y^3"}
+{"grade": "7-8", "input": "Berechne die Nullstellen der Funktion f(x) = x² - 2x - 8, indem du die Gleichung aufschreibst.", "target": "x^2 - 2x - 8 = 0"}
+{"grade": "7-8", "input": "Wie lautet der Term für den Flächeninhalt eines Dreiecks mit Grundseite g und Höhe h?", "target": "g * h / 2"}
+{"grade": "7-8", "input": "Ein 7-Eck? Wie groß ist die Winkelsumme in einem Achteck in Grad?", "target": "(8 - 2) * 180"}
+{"grade": "9-10", "input": "Löse die Gleichung x^2 - 5x + 6 = 0.", "target": "x^2 - 5x + 6 = 0"}
+{"grade": "9-10", "input": "Löse die Gleichung x^2 + 4x - 5 = 0.", "target": "x^2 + 4x - 5 = 0"}
+{"grade": "9-10", "input": "Löse die Gleichung 2x^2 - 8x + 6 = 0.", "target": "2x^2 - 8x + 6 = 0"}
+{"grade": "9-10", "input": "Das Quadrat einer Zahl ist 9 größer als das Achtfache der Zahl. Wie heißt die Zahl?", "target": "x^2 = 8x + 9"}
+{"grade": "9-10", "input": "Löse das Gleichungssystem: 3x + 2y = 13 und x - y = 1.", "target": "3x + 2y = 13; x - y = 1"}
+{"grade": "9-10", "input": "Löse das Gleichungssystem: 2x + y = 7 und x - 2y = -4.", "target": "2x + y = 7; x - 2y = -4"}
+{"grade": "9-10", "input": "Eine Gerade hat die Steigung 2 und schneidet die y-Achse bei 3. Wie lautet ihre Funktionsgleichung?", "target": "f(x) = 2x + 3"}
+{"grade": "9-10", "input": "Eine Gerade verläuft durch die Punkte (0, 1) und (2, 5). Wie lautet ihre Gleichung?", "target": "m = 2; f(x) = 2x + 1"}
+{"grade": "9-10", "input": "Wo schneiden sich die Geraden f(x) = 2x + 1 und g(x) = -x + 4?", "target": "2x + 1 = -x + 4"}
+{"grade": "9-10", "input": "Berechne (2^3)^2.", "target": "(2^3)^2"}
+{"grade": "9-10", "input": "In einem rechtwinkligen Dreieck ist die Gegenkathete 3 cm und die Hypotenuse 6 cm lang. Wie groß ist der Winkel alpha?", "target": "sin(a) = 3 / 6"}
+{"grade": "9-10", "input": "In einem rechtwinkligen Dreieck ist die Ankathete 4 cm und die Hypotenuse 8 cm lang. Wie groß ist der Winkel beta?", "target": "cos(b) = 4 / 8"}
+{"grade": "9-10", "input": "Berechne (x + 3)^2.", "target": "(x + 3)^2"}
+{"grade": "9-10", "input": "Faktorisiere x^2 - 9.", "target": "x^2 - 9"}
+{"grade": "9-10", "input": "Das Doppelte einer Zahl plus 5 ist kleiner als 13. Wie lautet die Lösung?", "target": "2x + 5 < 13"}
+{"grade": "9-10", "input": "Ein Trapez hat parallele Seiten von 8 cm und 5 cm sowie eine Höhe von 4 cm. Wie groß ist seine Fläche?", "target": "(8 + 5) * 4 / 2"}
+{"grade": "9-10", "input": "Ein Parallelogramm hat eine Grundseite von 9 cm und eine Höhe von 6 cm. Wie groß ist seine Fläche?", "target": "9 * 6"}
+{"grade": "9-10", "input": "Ein Artikel kostet 50 Euro. Der Preis wird erst um 20% gesenkt und dann noch einmal um 10% auf den neuen Preis. Was kostet er am Ende?", "target": "50 * 0.8 * 0.9"}
+{"grade": "9-10", "input": "Leo legt 2000 Euro zu 5% Zinsen für 2 Jahre an. Wie viel Geld hat er nach den 2 Jahren?", "target": "2000 * 1.05^2"}
+{"grade": "9-10", "input": "Eine Bakterienkultur startet mit 100 Bakterien und verdoppelt sich jede Stunde. Wie viele Bakterien sind nach 4 Stunden da?", "target": "100 * 2^4"}
+{"grade": "9-10", "input": "Der Umfang eines Kreises beträgt 31.4 cm. Wie groß ist sein Radius?", "target": "2 * pi * r = 31.4"}
+{"grade": "9-10", "input": "Die Wurzel aus x plus 1 ergibt 5. Wie groß ist x?", "target": "sqrt(x + 1) = 5"}
+{"grade": "9-10", "input": "Ein Radfahrer fährt 40 km in 2.5 Stunden. Wie hoch ist seine Durchschnittsgeschwindigkeit?", "target": "40 / 2.5"}
+{"grade": "9-10", "input": "Ein Erwachsenenticket kostet 5 Euro, ein Kinderticket 3 Euro. 20 Personen zahlen zusammen 76 Euro. Wie viele Erwachsene sind dabei?", "target": "a + k = 20; 5a + 3k = 76"}
+{"grade": "9-10", "input": "Ein Rechteck hat eine Fläche von 50 m^2. Eine Seite ist 5 m länger als die andere. Wie lang sind die Seiten?", "target": "x(x + 5) = 50"}
+{"grade": "9-10", "input": "Gegeben ist f(x) = 3x - 2. Wie groß ist f(4)?", "target": "f(4) = 3 * 4 - 2"}
+{"grade": "9-10", "input": "Bestimme die Nullstellen von f(x) = x^2 - 4.", "target": "x^2 - 4 = 0"}
+{"grade": "9-10", "input": "12 Bäcker backen 480 Brötchen. Wie viele Brötchen backen 5 Bäcker in derselben Zeit?", "target": "480 / 12 * 5"}
+{"grade": "9-10", "input": "Ein Kreis hat einen Durchmesser von 14 cm. Wie groß ist sein Flächeninhalt?", "target": "pi * 7^2"}
+{"grade": "9-10", "input": "Schreibe 3.5 * 10^4 als normale Zahl.", "target": "3.5 * 10^4"}
+{"grade": "9-10", "input": "Löse die Gleichung: x^2 - 6x + 9 = 0.", "target": "x^2 - 6x + 9 = 0"}
+{"grade": "9-10", "input": "Löse die Gleichung: x^2 - 2x - 8 = 0.", "target": "x^2 - 2x - 8 = 0"}
+{"grade": "9-10", "input": "Löse die Gleichung: x^2 + 9x + 25 = 0.", "target": "x^2 + 9x + 25 = 0"}
+{"grade": "9-10", "input": "Löse die Gleichung: 3x^2 - 27 = 0.", "target": "3x^2 - 27 = 0"}
+{"grade": "9-10", "input": "Löse die Gleichung: x^2 - x - 12 = 0.", "target": "x^2 - x - 12 = 0"}
+{"grade": "9-10", "input": "Löse die Gleichung: x^2 = 9.", "target": "x^2 = 9"}
+{"grade": "9-10", "input": "Das Quadrat einer Zahl vermindert um das Doppelte der Zahl ist 15. Wie heißt die Zahl?", "target": "x^2 - 2x = 15"}
+{"grade": "9-10", "input": "Löse das Gleichungssystem: 3x + 4y = 17 und 2x - y = 4.", "target": "3x + 4y = 17; 2x - y = 4"}
+{"grade": "9-10", "input": "Löse das Gleichungssystem: x + 2y = 7 und 3x - y = 7.", "target": "x + 2y = 7; 3x - y = 7"}
+{"grade": "9-10", "input": "Löse das Gleichungssystem: 5x + 2y = 16 und x - 2y = -4.", "target": "5x + 2y = 16; x - 2y = -4"}
+{"grade": "9-10", "input": "Eine Gerade verläuft durch die Punkte (1, 3) und (3, 7). Wie groß ist ihre Steigung?", "target": "(7 - 3) / (3 - 1)"}
+{"grade": "9-10", "input": "Eine Gerade ist parallel zu f(x) = 3x + 1 und verläuft durch (2, 10). Wie lautet ihre Gleichung?", "target": "f(x) = 3x + 4"}
+{"grade": "9-10", "input": "Eine Gerade steht senkrecht auf f(x) = 2x und verläuft durch (0, 1). Wie lautet ihre Gleichung?", "target": "f(x) = -1/2 x + 1"}
+{"grade": "9-10", "input": "Wo schneiden sich die Geraden f(x) = 3x - 2 und g(x) = -x + 2?", "target": "3x - 2 = -x + 2"}
+{"grade": "9-10", "input": "Bestimme die Nullstellen von f(x) = x^2 - 9.", "target": "x^2 - 9 = 0"}
+{"grade": "9-10", "input": "Gegeben ist f(x) = (x - 2)^2 + 3 in Scheitelpunktform. Was ist der Scheitelpunkt der Parabel?", "target": "(x - 2)^2 + 3"}
+{"grade": "9-10", "input": "Gegeben ist f(x) = 2x^2 + 4x - 6. Wandle in die Scheitelpunktform um.", "target": "2x^2 + 4x - 6"}
+{"grade": "9-10", "input": "In einem rechtwinkligen Dreieck ist die Gegenkathete 6 cm und der Winkel 30 Grad. Wie lang ist die Hypotenuse?", "target": "6 / sin(30°)"}
+{"grade": "9-10", "input": "In einem rechtwinkligen Dreieck ist die Ankathete 5 cm und der Winkel 60 Grad. Wie lang ist die Hypotenuse?", "target": "5 / cos(60°)"}
+{"grade": "9-10", "input": "In einem rechtwinkligen Dreieck ist die Hypotenuse 10 cm und der Winkel 30 Grad. Wie lang ist die Gegenkathete?", "target": "10 * sin(30°)"}
+{"grade": "9-10", "input": "In einem rechtwinkligen Dreieck ist die Gegenkathete 3 cm und die Ankathete 3 cm. Wie groß ist der Winkel alpha?", "target": "tan(a) = 3 / 3"}
+{"grade": "9-10", "input": "Ein Kreisausschnitt hat den Radius 8 und den Winkel 90 Grad. Wie groß ist seine Fläche?", "target": "pi * 8^2 * 90 / 360"}
+{"grade": "9-10", "input": "Wie lang ist der Kreisbogen mit Radius 5 cm und Winkel 72 Grad?", "target": "2 * pi * 5 * 72 / 360"}
+{"grade": "9-10", "input": "Leo legt 1500 Euro zu 3% Zinseszins für 3 Jahre an. Wie viel Geld hat er danach?", "target": "1500 * 1.03^3"}
+{"grade": "9-10", "input": "Ein Schimmel wächst mit dem Faktor 1.5 pro Jahr. Von 200 Einheiten nach 5 Jahren?", "target": "200 * 1.5^5"}
+{"grade": "9-10", "input": "Ein Medikament wird pro Jahr um 20% abgebaut. Wie viel von 800 mg ist nach 3 Jahren übrig?", "target": "800 * 0.8^3"}
+{"grade": "9-10", "input": "Wie groß ist der Abstand der Punkte (1, 1) und (4, 5) im Koordinatensystem?", "target": "sqrt((4 - 1)^2 + (5 - 1)^2)"}
+{"grade": "9-10", "input": "Wie groß ist der Abstand der Punkte (0, 0) und (6, 8)?", "target": "sqrt(6^2 + 8^2)"}
+{"grade": "9-10", "input": "Wie lang ist die Raumdiagonale eines Quaders mit den Kanten 3, 4 und 12?", "target": "sqrt(3^2 + 4^2 + 12^2)"}
+{"grade": "9-10", "input": "Gegeben ist f(x) = 1/x. Wie groß ist f(4)?", "target": "1 / 4"}
+{"grade": "9-10", "input": "Gegeben ist f(x) = 2/x. Wie groß ist f(6)?", "target": "2 / 6"}
+{"grade": "9-10", "input": "Löse die Gleichung ax + b = c nach x auf.", "target": "ax + b = c"}
+{"grade": "9-10", "input": "Wie groß ist f(-3) für f(x) = x^2 - 4?", "target": "(-3)^2 - 4"}
+{"grade": "9-10", "input": "Wie groß ist f(2) für f(x) = 2x^2 - 3x + 1?", "target": "2 * 2^2 - 3 * 2 + 1"}
+{"grade": "9-10", "input": "Löse die Gleichung: 2/x = 6.", "target": "2/x = 6"}
+{"grade": "9-10", "input": "Löse die Gleichung: 3/(x + 1) = 1.", "target": "3/(x + 1) = 1"}
+{"grade": "9-10", "input": "Wie viel sind 34% von 850?", "target": "850 * 0.34"}
+{"grade": "9-10", "input": "Der Preis steigt um 7% und beträgt jetzt 856 Euro. Wie hoch war er vorher?", "target": "1.07 * x = 856"}
+{"grade": "9-10", "input": "Ein Grundstück ist 12 m breit und x m lang und hat eine Fläche von 96 m^2. Wie lang ist es?", "target": "12x = 96"}
+{"grade": "9-10", "input": "Die Summe aus einer Zahl und ihrem Quadrat ist 12. Wie heißt die Zahl?", "target": "x + x^2 = 12"}
+{"grade": "9-10", "input": "Wo schneiden sich die Parabel y = x^2 und die Gerade y = 2x + 3?", "target": "2x + 3 = x^2"}
+{"grade": "9-10", "input": "Faktorisiere so weit wie möglich: x^2 + 6x + 9.", "target": "x^2 + 6x + 9"}
+{"grade": "9-10", "input": "Faktorisiere so weit wie möglich: x^2 - 10x + 25.", "target": "x^2 - 10x + 25"}
+{"grade": "9-10", "input": "Löse die Gleichung: x^3 - 4x = 0 (klammere x aus).", "target": "x^3 - 4x = 0"}
+{"grade": "9-10", "input": "y ist proportional zu x. Bei x = 3 ist y = 12. Wie groß ist die Proportionalitätskonstante k?", "target": "k = 12 / 3"}
+{"grade": "9-10", "input": "y ist umgekehrt proportional zu x. Bei x = 2 ist y = 5. Wie groß ist k?", "target": "k = 5 * 2"}
+{"grade": "9-10", "input": "Wie groß ist das Volumen eines Kegels mit Radius 3 und Höhe 7?", "target": "(1/3) * pi * 3^2 * 7"}
+{"grade": "9-10", "input": "Wie groß ist das Volumen einer Kugel mit Radius 3?", "target": "(4/3) * pi * 3^3"}
+{"grade": "9-10", "input": "Wie groß ist die Oberfläche eines Zylinders mit Radius 2 und Höhe 10?", "target": "2 * pi * 2^2 + 2 * pi * 2 * 10"}
+{"grade": "9-10", "input": "Löse die Gleichung: sqrt(2x) = 6.", "target": "sqrt(2x) = 6"}
+{"grade": "9-10", "input": "Löse die Gleichung: x^2 - 5x - 14 = 0.", "target": "x^2 - 5x - 14 = 0"}
+{"grade": "9-10", "input": "Löse die Gleichung: x^2 + 7x + 12 = 0.", "target": "x^2 + 7x + 12 = 0"}
+{"grade": "9-10", "input": "Löse die Gleichung: 2x^2 + 8x + 6 = 0.", "target": "2x^2 + 8x + 6 = 0"}
+{"grade": "9-10", "input": "Löse die Gleichung: x^2 - 16 = 0.", "target": "x^2 - 16 = 0"}
+{"grade": "9-10", "input": "Löse die Gleichung: x^2 - 4x + 4 = 0.", "target": "x^2 - 4x + 4 = 0"}
+{"grade": "9-10", "input": "Das Quadrat einer Zahl ist 4 mal so groß wie die Zahl. Wie heißt die Zahl?", "target": "x^2 = 4x"}
+{"grade": "9-10", "input": "Löse das Gleichungssystem: 4x + y = 9 und 2x - y = 3.", "target": "4x + y = 9; 2x - y = 3"}
+{"grade": "9-10", "input": "Zwei Zahlen haben die Summe 15 und die Differenz 5. Wie heißen die Zahlen?", "target": "x + y = 15; x - y = 5"}
+{"grade": "9-10", "input": "Löse das Gleichungssystem: 3x + 5y = 19 und x - 2y = -12.", "target": "3x + 5y = 19; x - 2y = -12"}
+{"grade": "9-10", "input": "Eine Gerade verläuft durch die Punkte (2, 5) und (6, 13). Wie groß ist ihre Steigung?", "target": "(13 - 5) / (6 - 2)"}
+{"grade": "9-10", "input": "Eine Gerade verläuft durch die Punkte (0, -1) und (4, 7). Wie groß ist ihre Steigung?", "target": "(7 - (-1)) / (4 - 0)"}
+{"grade": "9-10", "input": "Eine Gerade ist parallel zu y = 4x und verläuft durch (1, 6). Wie lautet ihre Gleichung?", "target": "f(x) = 4x + 2"}
+{"grade": "9-10", "input": "Eine Gerade steht senkrecht auf y = 3x und verläuft durch (0, 2). Wie lautet ihre Gleichung?", "target": "f(x) = -1/3 x + 2"}
+{"grade": "9-10", "input": "Wo schneiden sich die Geraden y = 2x und y = x + 3?", "target": "2x = x + 3"}
+{"grade": "9-10", "input": "Wo schneiden sich die Geraden y = -x + 2 und y = 2x - 1?", "target": "-x + 2 = 2x - 1"}
+{"grade": "9-10", "input": "Bestimme die Nullstellen von f(x) = x^2 - x - 6.", "target": "x^2 - x - 6 = 0"}
+{"grade": "9-10", "input": "Bestimme die Nullstellen von f(x) = x^2 + x - 12.", "target": "x^2 + x - 12 = 0"}
+{"grade": "9-10", "input": "Bestimme die x-Koordinate des Scheitels von f(x) = x^2 - 8x + 7.", "target": "8 / 2"}
+{"grade": "9-10", "input": "In einem rechtwinkligen Dreieck ist die Gegenkathete 5 cm und die Hypotenuse 10 cm lang. Wie groß ist der Winkel alpha?", "target": "sin(a) = 5 / 10"}
+{"grade": "9-10", "input": "In einem rechtwinkligen Dreieck ist die Gegenkathete 3 cm und die Ankathete 6 cm lang. Wie groß ist der Winkel alpha?", "target": "tan(a) = 3 / 6"}
+{"grade": "9-10", "input": "Bei einem Winkel von 30 Grad ist die Ankathete 8 cm lang. Wie lang ist die Gegenkathete?", "target": "8 * tan(30°)"}
+{"grade": "9-10", "input": "Bei einem Winkel von 45 Grad ist die Gegenkathete 7 cm lang. Wie lang ist die Hypotenuse?", "target": "7 / sin(45°)"}
+{"grade": "9-10", "input": "Ein Kreisausschnitt hat den Radius 6 und den Winkel 120 Grad. Wie groß ist seine Fläche?", "target": "pi * 6^2 * 120 / 360"}
+{"grade": "9-10", "input": "Wie lang ist der Kreisbogen mit Radius 9 cm und Winkel 40 Grad?", "target": "2 * pi * 9 * 40 / 360"}
+{"grade": "9-10", "input": "Ein Bestand startet mit 40 und verdoppelt sich alle 3 Stunden. Wie groß ist er nach 6 Stunden?", "target": "40 * 2^(6 / 3)"}
+{"grade": "9-10", "input": "Eine Substanz hat eine Halbwertszeit von 30 Minuten. Von 100 g sind nach 90 Minuten wie viele übrig?", "target": "100 * (1/2)^(90 / 30)"}
+{"grade": "9-10", "input": "2500 Euro werden zu 6% Zinseszins für 4 Jahre angelegt. Wie viel Geld ist danach da?", "target": "2500 * 1.06^4"}
+{"grade": "9-10", "input": "Ein Preis von 200 Euro steigt erst um 12% und dann um 8%. Wie hoch ist der Endpreis?", "target": "200 * 1.12 * 1.08"}
+{"grade": "9-10", "input": "Löse die Gleichung: 4/x = 12.", "target": "4/x = 12"}
+{"grade": "9-10", "input": "Löse die Gleichung: 1/(x - 3) = 2.", "target": "1/(x - 3) = 2"}
+{"grade": "9-10", "input": "Löse die Gleichung: sqrt(x) = 8.", "target": "sqrt(x) = 8"}
+{"grade": "9-10", "input": "Löse die Gleichung: sqrt(x + 3) = 5.", "target": "sqrt(x + 3) = 5"}
+{"grade": "9-10", "input": "Wie groß ist f(-1) für f(x) = x^2 - 3x?", "target": "(-1)^2 - 3 * (-1)"}
+{"grade": "9-10", "input": "Wie groß ist f(3) für f(x) = 3x - x^2?", "target": "3 * 3 - 3^2"}
+{"grade": "9-10", "input": "y ist proportional zu x. Bei x = 7 ist y = 21. Wie groß ist k?", "target": "k = 21 / 7"}
+{"grade": "9-10", "input": "y ist umgekehrt proportional zu x. Bei x = 4 ist y = 3. Wie groß ist k?", "target": "k = 3 * 4"}
+{"grade": "9-10", "input": "Ein Parallelogramm hat eine Grundseite von 18 cm und eine Höhe von 7 cm. Wie groß ist die Fläche?", "target": "18 * 7"}
+{"grade": "9-10", "input": "Ein Dreieck hat eine Grundseite von 18 cm und eine Höhe von 7 cm. Wie groß ist die Fläche?", "target": "18 * 7 / 2"}
+{"grade": "9-10", "input": "Wie groß ist der Abstand des Punktes (5, 12) vom Ursprung?", "target": "sqrt(5^2 + 12^2)"}
+{"grade": "9-10", "input": "Wie groß ist der Abstand der Punkte (2, 3) und (6, 6)?", "target": "sqrt((6 - 2)^2 + (6 - 3)^2)"}
+{"grade": "9-10", "input": "Ein Kreis hat einen Flächeninhalt von 50. Wie groß ist der Radius?", "target": "pi * r^2 = 50"}
+{"grade": "9-10", "input": "Ein Zylinder hat den Radius 5 und die Höhe 4. Wie groß ist sein Volumen?", "target": "pi * 5^2 * 4"}
+{"grade": "9-10", "input": "Zwei Zahlen haben das Produkt 56, eine davon ist 7. Wie heißt die andere?", "target": "7 * x = 56"}
+{"grade": "9-10", "input": "Löse die Gleichung: x^2 - 3x + 2 = 0 (durch Faktorisieren).", "target": "x^2 - 3x + 2 = 0"}
+{"grade": "9-10", "input": "Löse die Gleichung: x^2 + 5x = 0.", "target": "x^2 + 5x = 0"}
+{"grade": "9-10", "input": "Löse die Gleichung: x^2 - 9x = 0.", "target": "x^2 - 9x = 0"}
+{"grade": "9-10", "input": "Eine Gerade hat die Steigung -2 und verläuft durch (1, 1). Wie groß ist f(4)?", "target": "-2 * 4 + 3"}
+{"grade": "9-10", "input": "Wo schneiden sich die Parabel y = x^2 und die Gerade y = x?", "target": "x^2 = x"}
+{"grade": "9-10", "input": "Wie groß ist der y-Achsenabschnitt von f(x) = 2x - 7?", "target": "f(0) = 2 * 0 - 7"}
+{"grade": "9-10", "input": "Löse die quadratische Gleichung: x² - 5x + 6 = 0.", "target": "x^2 - 5x + 6 = 0"}
+{"grade": "9-10", "input": "Der Scheitelpunkt von y = (x - 3)² + 2 ist? Gib den Scheitelpunkt an.", "target": "S(3, 2)"}
+{"grade": "9-10", "input": "Gegeben ist sin(30°) = 0.5. Wie groß ist die Gegenkathete bei einer Hypotenuse von 10?", "target": "sin(30°) * 10"}
+{"grade": "9-10", "input": "Zwei Geraden: y = 2x + 1 und y = -x + 10. Setze gleich.", "target": "2x + 1 = -x + 10"}
+{"grade": "9-10", "input": "Die Wurzelgleichung: √(2x - 1) = 5. Erstes Quadrieren?", "target": "2x - 1 = 25"}
+{"grade": "9-10", "input": "Die Normalform: 2x² + 8x eine quadratische Gleichung mit =0?", "target": "2x^2 + 8x = 0"}
+{"grade": "9-10", "input": "Für Sinus? Ein Leuchtturm wirft einen Schatten; tan(40°) = h/50. Nach h umstellen?", "target": "h = 50 * tan(40°)"}
+{"grade": "9-10", "input": "Steigung senkrechter Geraden: m1=3? m2 = -1/3.", "target": "m2 = -1/3"}
+{"grade": "9-10", "input": "Exponentielle Verdopplung: n=3 Gruppierungen(2³). Verdopplungsfaktor?", "target": "2^3"}
+{"grade": "9-10", "input": "Ein Auto bremst: s = v²/2a. Formel nach v umstellen?", "target": "v = sqrt(2as)"}
+{"grade": "9-10", "input": "Pythagoras im Raum: Quader 3, 4, 12. Raumdiagonale?", "target": "sqrt(3^2 + 4^2 + 12^2)"}
+{"grade": "9-10", "input": "Eine Parabel hat Nullstellen bei 2 und 6. Schreibe als Produkt (x-2)(x-6).", "target": "(x - 2)(x - 6)"}
+{"grade": "9-10", "input": "Ein Kreis hat die Gleichung x² + y² = 25. Wie groß ist der Radius?", "target": "sqrt(25)"}
+{"grade": "9-10", "input": "Einen Bruch kürzen: (x² - 9) / (x² + 3x).", "target": "(x^2 - 9) / (x^2 + 3x)"}
+{"grade": "9-10", "input": "Tangentensteigung m = f'(x0). Bei f(x)=x² und x0=3?", "target": "2 * 3"}
+{"grade": "9-10", "input": "Zerfall: Halbwertszeit nach 3 Halbwertszeiten = 1/8 übrig. Faktor?", "target": "(1/2)^3"}
+{"grade": "9-10", "input": "Ein Geld: Zinseszins 1000 zu 5 % für 2 Jahre.", "target": "1000 * 1.05^2"}
+{"grade": "9-10", "input": "Das Gleichungssystem lösen durch Gleichsetzen: 3x + y = 9, y = x + 1.", "target": "3x + (x + 1) = 9"}
+{"grade": "9-10", "input": "Vektoren addieren: (2, 3) + (4, -1).", "target": "(2 + 4, 3 + (-1))"}
+{"grade": "9-10", "input": "Skalarprodukt von (1, 2, 3) mit (4, 0, -2).", "target": "1 * 4 + 2 * 0 + 3 * (-2)"}
+{"grade": "9-10", "input": "Die Streckenlänge zwischen (1, 1) und (4, 5).", "target": "sqrt((4-1)^2 + (5-1)^2)"}
+{"grade": "9-10", "input": "Eine quadratische Ergänzung: x² + 6x + 9 zu (x + 3)².", "target": "(x + 3)^2"}
+{"grade": "9-10", "input": "Die Gleichung einer Geraden durch A(0,2) B(4,6). Steigung?", "target": "(6 - 2) / 4"}
+{"grade": "9-10", "input": "In einem rechtwinkligen Dreieck ist sin(A) = 5/13. Schreibe das Verhältnis hin.", "target": "sin(A) = 5 / 13"}
+{"grade": "9-10", "input": "Log: 2^x = 64. Die Umformung mit log?", "target": "x = log_2(64)"}
+{"grade": "9-10", "input": "Gib die binomische Formel für (a + b)² an.", "target": "(a + b)^2"}
+{"grade": "9-10", "input": "Die pq-Formel für x² + px + q = 0.", "target": "x = -p/2 ± sqrt((p/2)^2 - q)"}
+{"grade": "9-10", "input": "Löse: 2x² = 32 (Erst umstellen).", "target": "x^2 = 16"}
+{"grade": "9-10", "input": "cos(60°) im rechtwinkligen Dreieck mit Ankathete 5?", "target": "5 / cos(60°)"}
+{"grade": "9-10", "input": "Steigung aus Geradengleichung: y = -2x + 3. m ist?", "target": "m = -2"}
+{"grade": "9-10", "input": "Wachstum: 4 % jährlich über 5 Jahre. Basiswert 200.", "target": "200 * 1.04^5"}
+{"grade": "9-10", "input": "Mittels Mitternachtsformel? Wende Diskriminante von x² - 4x + 4 an.", "target": "(-4)^2 - 4 * 1 * 4"}
+{"grade": "9-10", "input": "Eine rationalen Funktion: Nenner x² - 4 ist 0 bei x=?", "target": "x^2 - 4 = 0"}
+{"grade": "9-10", "input": "Der Kreis hat 2π im Umfang: Bogenlänge für 90° bei r=10.", "target": "90 / 360 * 2π * 10"}
+{"grade": "9-10", "input": "Ein rechtwinkliges Dreieck: cos(alpha) = An/hyp. Schreib in Termform mit 3 und 5.", "target": "cos(alpha) = 3 / 5"}
+{"grade": "9-10", "input": "Parallele Geraden haben gleiche... m. Schreibe den Ansatz: für y=2x+1 parallel durch (0,3).", "target": "y = 2x + 3"}
+{"grade": "9-10", "input": "Zinsformel K_n = K_0 * (1+p)^n für p=0.02, n=10.", "target": "K0 * 1.02^10"}
+{"grade": "9-10", "input": "Logarithmus-Gleichung: 10^x = 1000. log? (lg) form?", "target": "x = lg(1000)"}
+{"grade": "9-10", "input": "Die Scheitelpunktsform aus y = x² - 6x + 10.", "target": "y = (x - 3)^2 + 1"}
+{"grade": "9-10", "input": "Eine Rennbahn: Ein Auto fährt 30 m/s für 4 Sekunden. Wie weit fährt es?", "target": "30 * 4"}
+{"grade": "9-10", "input": "Bruchrechnung trigonometrisch: sin²(θ) + cos²(θ) = ?", "target": "1"}
+{"grade": "9-10", "input": "Volumen Kugel bei r= 1.5 cm: Formel einsetzen.", "target": "4/3 * π * 1.5^3"}
+{"grade": "9-10", "input": "Anstieg über Balken: y = 3x + 1 an der Stelle x, wo y = 7... Notiere: 3x + 1 = 7.", "target": "3x + 1 = 7"}
+{"grade": "9-10", "input": "Radikal gesucht: Stauchung f(x) = x² mit Faktor 1/2 ist g(x) = ?", "target": "g(x) = 1/2 x^2"}
+{"grade": "9-10", "input": "Gleichsetzen mit x beide Seiten: f(x)=x² und g(x)=2x.", "target": "x^2 = 2x"}
+{"grade": "9-10", "input": "Umkehrung Sinus: sin(x) = 0.8 führt zu x = ?", "target": "x = arcsin(0.8)"}
+{"grade": "9-10", "input": "Ein Gemisch: 20% von V=80 ml?", "target": "0.2 * 80"}
+{"grade": "9-10", "input": "Eine Medikament: Wirkstoff 10 mg verdünnt auf die Hälfte 3x: Faktor?", "target": "10 * (1/2)^3"}
+{"grade": "9-10", "input": "Ein frei fallender Gegenstand: s = (1/2)gt². Stelle die Formel nach t um.", "target": "t = sqrt(2s / g)"}
+{"grade": "9-10", "input": "Setze x = 3 in die Funktion f(x) = x² - 4 ein.", "target": "3^2 - 4"}
+{"grade": "9-10", "input": "Sinus-Flächenformel: Berechne 1/2 * a * b * sin(gamma) mit a=3, b=4 und sin(gamma)=0.5, als Term.", "target": "1/2 * 3 * 4 * 0.5"}
+{"grade": "9-10", "input": "Term ohne Nenn: (x+1)/(x-1) mit Einschränkung. Definitionsmenge?", "target": "x ≠ 1"}
+{"grade": "9-10", "input": "Ungleichung: 2x - 4 < 10. Schreibe sie hin.", "target": "2x - 4 < 10"}
+{"grade": "9-10", "input": "Die Nullstelle von f(x) = 3x - 12: Gleichung?", "target": "3x - 12 = 0"}
+{"grade": "9-10", "input": "Trigonometrie: Gegenkathete g, Hypotenuse 13, sin = 12/13. Schreibe g = ?", "target": "g = 12/13 * 13"}
+{"grade": "9-10", "input": "Eine Parabel in Normalform y: a(x-h)²+k. Mit a=2, h=1, k=3?", "target": "y = 2(x - 1)^2 + 3"}
+{"grade": "9-10", "input": "Sind die Geraden mit Steigungen m=1 und m=-1 senkrecht zueinander? Schreibe m1 * m2.", "target": "1 * (-1)"}
+{"grade": "9-10", "input": "Löse 3(2x - 5) = 3x + 6 als Gleichung ohne zu lösen: aufschreiben.", "target": "3(2x - 5) = 3x + 6"}
+{"grade": "9-10", "input": "Berechne den Betrag des Vektors (3, -4).", "target": "sqrt(3^2 + (-4)^2)"}
+{"grade": "9-10", "input": "Setze n = 6 in das exponentielle Wachstum f(n) = 5 * 2^n ein.", "target": "5 * 2^6"}
+{"grade": "9-10", "input": "Wandle 180° ins Bogenmaß um.", "target": "π"}
+{"grade": "9-10", "input": "Ein Verfahren: pq-Formel für x² - 4x + 1 = 0. Schreibe x1,2 = ?", "target": "x = 2 ± sqrt(2^2 - 1)"}
+{"grade": "9-10", "input": "Wie groß ist die Wahrscheinlichkeit, mit einem fairen Würfel eine 4 zu würfeln?", "target": "1/6"}
+{"grade": "9-10", "input": "Wie groß ist die Wahrscheinlichkeit, mit zwei Würfeln zwei Sechsen zu würfeln?", "target": "(1/6) * (1/6)"}
+{"grade": "9-10", "input": "Punktrichtungsform: Gerade durch P mit Richtung v = (2, 1).", "target": "X = P + t * (2, 1)"}
+{"grade": "9-10", "input": "Prüfe über das Skalarprodukt, ob die Vektoren (2, 1) und (-1, 2) senkrecht sind.", "target": "2 * (-1) + 1 * 2"}
+{"grade": "9-10", "input": "Ein Kegel hat den Radius 3 und die Höhe 4. Wie lautet der Volumenterm?", "target": "1/3 * π * 3^2 * 4"}
+{"grade": "9-10", "input": "Energie E = m c² Masse 2.", "target": "2 * c^2"}
+{"grade": "9-10", "input": "Stelle die Formel s = (a + b)/2 * h nach a um.", "target": "a = 2s/h - b"}
+{"grade": "9-10", "input": "Geometrische Reihe: a0=1, r=2 für 3 Terme: Summe 1+2+4. Schreibe die Reihe hin.", "target": "1 + 2 + 4"}
+{"grade": "9-10", "input": "In einer Tüte sind 2 rote und 3 blaue Bälle. Wie groß ist die Wahrscheinlichkeit, zweimal hintereinander rot zu ziehen (mit Zurücklegen)?", "target": "(2/5) * (2/5)"}
+{"grade": "9-10", "input": "Exponentieller Zerfall: 15 % weniger pro Stunde, Start 80.", "target": "80 * 0.85^n"}
+{"grade": "9-10", "input": "Term zur Bestimmung der x-Koordinaten des Schnittpunkts von y=x² und y=4.", "target": "x^2 = 4"}
+{"grade": "9-10", "input": "Bilde den Mittelwert von -5 und 7.", "target": "(-5 + 7) / 2"}
+{"grade": "9-10", "input": "In einem rechtwinkligen Dreieck ist die Gegenkathete 8. Stelle die Sinus-Beziehung mit Hypothenuse H auf.", "target": "sin(alpha) = 8 / H"}
+{"grade": "9-10", "input": "Löse die Gleichung x + 2 = 5 auf, indem du die Gleichung aufschreibst.", "target": "x + 2 = 5"}
+{"grade": "9-10", "input": "Ist die Parabel bei a = 2 in ax² nach oben geöffnet? Schreibe das Vergleichszeichen hin.", "target": "2 > 0"}
+{"grade": "9-10", "input": "Vereinfache den Bruch x² / x, indem du ihn aufschreibst.", "target": "x^2 / x"}
+{"grade": "9-10", "input": "Berechne sin(30°) + cos(60°) als Term.", "target": "0.5 + 0.5"}
+{"grade": "9-10", "input": "Die Parabel y = (x - 4)² + 1 hat ihren Scheitel bei?", "target": "S(4, 1)"}
+{"grade": "9-10", "input": "Eine Ungleichung lösen: 3x + 2 ≥ 11. Schreibe sie hin.", "target": "3x + 2 >= 11"}
+{"grade": "9-10", "input": "Faktorisiere: x² - 36.", "target": "(x - 6)(x + 6)"}
+{"grade": "9-10", "input": "Wandle den Graphen: Verschiebe y = x² um 2 nach oben und 3 nach rechts.", "target": "y = (x - 3)^2 + 2"}
+{"grade": "9-10", "input": "Quadratische Gleichung mit p=-6, q=8. pq-Formel anwenden als Ausdruck.", "target": "x = 3 ± sqrt(9 - 8)"}
+{"grade": "9-10", "input": "Rechne die Geschwindigkeit 60 km/h in m/s um.", "target": "60 / 3.6"}
+{"grade": "9-10", "input": "Wahrscheinlichkeit: drei Münzen, alle Kopf? (1/2)^3.", "target": "(1/2)^3"}
+{"grade": "9-10", "input": "Der Mittelpunktswinkel, drei gleich große Sektoren (3*120°=360°). Schreibe 360/3.", "target": "360 / 3"}
+{"grade": "9-10", "input": "Volumen berechnen: Prisma G=15 cm², h= 4 cm.", "target": "15 * 4"}
+{"grade": "9-10", "input": "Zweite binomische Formel: (a - b)² =?", "target": "a^2 - 2ab + b^2"}
+{"grade": "9-10", "input": "Werte der Funktion? f(x)= |x| + 1 bei x = -3?", "target": "|-3| + 1"}
+{"grade": "9-10", "input": "Lineare Funktion: von m=0 gesprochen ist die Gerade horizontal. Schreibe m = 0.", "target": "m = 0"}
+{"grade": "9-10", "input": "Normalparabel bei x=5 ein Wert? f(5) von x²?", "target": "5^2"}
+{"grade": "9-10", "input": "Stelle einen Term auf: b halbiert und anschließend 3 addiert.", "target": "b/2 + 3"}
+{"grade": "9-10", "input": "Eine Ungleichung am Zahlenstrahl: x > 2, als Schreibe.", "target": "x > 2"}
+{"grade": "9-10", "input": "Die Verdopplungsgleichung: 2^x = 512. Schreibe x = ?", "target": "x = log_2(512)"}
+{"grade": "9-10", "input": "Bei einer antiproportionalen Zuordnung ist k = 24. Berechne y = k/x für x = 6.", "target": "24 / 6"}
+{"grade": "9-10", "input": "Wie groß ist die Länge des Vektors (2, 2, -1)?", "target": "sqrt(2^2 + 2^2 + 1)"}
+{"grade": "9-10", "input": "Rad: Umfang= 2πr. Wenn r wächst von 5 — Differenz der Umfänge r=5, r=7.", "target": "2π * 7 - 2π * 5"}
+{"grade": "9-10", "input": "Berechne den Flächeninhalt eines Rechtecks mit Breite 4 und Höhe 7.", "target": "4 * 7"}
+{"grade": "9-10", "input": "Wie groß ist die Oberfläche einer Kugel mit r = 2?", "target": "4π * 2^2"}
+{"grade": "9-10", "input": "Gleichung umformen: ab+ c = d nach a: (d-c)/b?", "target": "a = (d - c) / b"}
+{"grade": "9-10", "input": "Der Scheitelpunktform direkt: 5(x-2)²-3.", "target": "y = 5(x - 2)^2 - 3"}
+{"grade": "9-10", "input": "Berechne die Hälfte von 2¹⁰, als Term.", "target": "2^10 / 2"}
+{"grade": "9-10", "input": "Länge des Kreisbogens: 45°, r=8. Formel einsetzen.", "target": "45 / 180 * π * 8"}
+{"grade": "9-10", "input": "Die Scheitelform von 2x² + 8x + 8? Faktor 2: 2(x+2)².", "target": "2(x + 2)^2"}
+{"grade": "9-10", "input": "Setze x = 3 in die Exponentialfunktion f(x) = 0.5^x ein.", "target": "0.5^3"}
+{"grade": "9-10", "input": "Trigonometriche Funktion: Amplitude von y = 3 sin(x)? Schreibe den Faktor hin.", "target": "3"}
+{"grade": "9-10", "input": "Differenz zweier Zahlen ist 7. Schreibe a - b = 7.", "target": "a - b = 7"}
+{"grade": "9-10", "input": "Die Gerade hat y-Achsenabschnitt -2 und Steigung 4.", "target": "y = 4x - 2"}
+{"grade": "9-10", "input": "Schreibe den ersten Schritt beim Lösen von 2x² = 8 hin (Wurzel ziehen).", "target": "x^2 = 4"}
+{"grade": "9-10", "input": "Wie lautet der Faktor bei einem Aufschlag von 30 %?", "target": "1.3"}
+{"grade": "9-10", "input": "Steigung in Prozent: 6 m auf 100 m.", "target": "6 / 100"}
+{"grade": "9-10", "input": "pq-Formel mit x² - 2x - 3: Schreibe die beiden Schritte: p/2 und die Wurzel.", "target": "x = 1 ± sqrt(1 + 3)"}
+{"grade": "9-10", "input": "Berechne den halben Umfang des Dreiecks mit den Seiten 6, 8 und 10.", "target": "(6 + 8 + 10) / 2"}
+{"grade": "9-10", "input": "Bruchterme: (4x²)/(2x) kürzen.", "target": "(4x^2) / (2x)"}
+{"grade": "9-10", "input": "Lösungsmenge? Notiere die Gleichung 5x² = 0, was mit x=0... Als: aufschreiben.", "target": "5x^2 = 0"}
+{"grade": "9-10", "input": "Definitionsbereich bei Wurzel x²? Globale? Definitionsmenge in R für |x|.", "target": "D = R"}
+{"grade": "9-10", "input": "Zinseszins: 500 Euro, doppelt in 5 Jahren? Modelliere mit 2 = 1,1^x?", "target": "2 = 1.1^x"}
+{"grade": "9-10", "input": "Parallelogrammfläche aus Vektorpfeilen: |(2,3) x (5,1)|? Eher Betrag der Determinante.", "target": "|2 * 1 - 3 * 5|"}
+{"grade": "9-10", "input": "Ein Dreieck hat einen rechten Winkel, sodass alpha + beta = 90° gilt. Schreibe die Summengleichung hin.", "target": "alpha + beta = 90°"}
+{"grade": "9-10", "input": "f(x) = 10 - x². Die y-Wert bei x = 2.", "target": "10 - 4"}
+{"grade": "9-10", "input": "Schreibe die Kreisgleichung eines Kreises mit Radius 6 um den Ursprung.", "target": "x^2 + y^2 = 36"}
+{"grade": "9-10", "input": "Ein Freund teilt 15 Schokoriegel gerecht auf 3 Personen. Wie viele bekommt jede Person?", "target": "15 / 3"}
+{"grade": "9-10", "input": "Aus zwei Punkten (0,0) und (3,6) eine Gerade: Steigung?", "target": "6 / 3"}
+{"grade": "9-10", "input": "Exponentialgleichung: 3^x = 27. x = ?", "target": "x = log_3(27)"}
+{"grade": "9-10", "input": "Setze die Ableitung f'(x) = 2x + 4 gleich null.", "target": "2x + 4 = 0"}
+{"grade": "9-10", "input": "Verteilungsfrage: Kombinatorik n=10, k=3? C(10,3)=(10!)/(3!7!)", "target": "10! / (3! * 7!)"}
+{"grade": "9-10", "input": "Der darunterliegende Graph von f(x)= e^x bei x=0.", "target": "e^0"}
+{"grade": "9-10", "input": "Skalarprodukt senkrecht? (1, 2) mal (2, -1) wird 0: rechne es.", "target": "1 * 2 + 2 * (-1)"}
+{"grade": "9-10", "input": "Term für den Umfang eines Halbkreises r=3?", "target": "π * 3 + 6"}
+{"grade": "9-10", "input": "Berechne den Schnittpunkt der Geraden y = 3x - 2 und y = -x + 6, indem du die Gleichung aufstellst.", "target": "3x - 2 = -x + 6"}
+{"grade": "9-10", "input": "Wie groß ist der Kreisbogen eines Viertels mit Radius 8?", "target": "1/4 * 2π * 8"}
+{"grade": "9-10", "input": "Gib die Gleichung an, die die Nullstellensuche von f(x) = x² - 5x darstellt.", "target": "x^2 - 5x = 0"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = x^3. Wie lautet die Ableitung?", "target": "d/dx x^3"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = x^2 + 3x - 5. Wie lautet die Ableitung?", "target": "d/dx (x^2 + 3x - 5)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = x * e^x. Wie lautet die Ableitung?", "target": "d/dx (x * e^x)"}
+{"grade": "11-12", "input": "Wie groß ist die Steigung der Tangente an f(x) = x^2 an der Stelle x = 3?", "target": "f'(3) = 2 * 3"}
+{"grade": "11-12", "input": "Bestimme den Scheitelpunkt von f(x) = x^2 - 4x + 5.", "target": "f'(x) = 2x - 4 = 0"}
+{"grade": "11-12", "input": "Wie lautet die Stammfunktion von f(x) = x^2?", "target": "∫ x^2 dx"}
+{"grade": "11-12", "input": "Berechne das Integral von 0 bis 2 über x dx.", "target": "∫_0^2 x dx"}
+{"grade": "11-12", "input": "Wie groß ist die Fläche zwischen f(x) = x und der x-Achse von 0 bis 3?", "target": "∫_0^3 x dx"}
+{"grade": "11-12", "input": "Löse die Gleichung 2^x = 16.", "target": "2^x = 16"}
+{"grade": "11-12", "input": "Löse die Gleichung 3^(x + 1) = 81.", "target": "3^(x + 1) = 81"}
+{"grade": "11-12", "input": "Berechne den Zehnerlogarithmus von 1000.", "target": "log10(1000)"}
+{"grade": "11-12", "input": "Löse die Gleichung ln(x) = 2.", "target": "ln(x) = 2"}
+{"grade": "11-12", "input": "Löse die Gleichung 2^x = 10.", "target": "2^x = 10"}
+{"grade": "11-12", "input": "Löse sin(x) = 1/2 für x zwischen 0 und 360 Grad.", "target": "sin(x) = 1/2"}
+{"grade": "11-12", "input": "Ein Dreieck hat die Seiten a = 5, b = 6 und c = 7. Berechne cos(gamma).", "target": "cos(g) = (5^2 + 6^2 - 7^2) / (2 * 5 * 6)"}
+{"grade": "11-12", "input": "Aus 5 Personen sollen 2 ausgewählt werden. Wie viele Möglichkeiten gibt es?", "target": "C(5, 2)"}
+{"grade": "11-12", "input": "Wie groß ist die Wahrscheinlichkeit, beim Münzwurf Kopf zu bekommen?", "target": "P = 1/2"}
+{"grade": "11-12", "input": "Wie groß ist die Wahrscheinlichkeit, mit einem Würfel eine 6 zu würfeln?", "target": "P = 1/6"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = (2x + 1)^3. Wie lautet die Ableitung?", "target": "d/dx (2x + 1)^3"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = e^(2x). Wie lautet die Ableitung?", "target": "d/dx e^(2x)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = ln(x). Wie lautet die Ableitung?", "target": "d/dx ln(x)"}
+{"grade": "11-12", "input": "Vereinfache f(x) = (x^2 - 1) / (x - 1).", "target": "(x^2 - 1) / (x - 1)"}
+{"grade": "11-12", "input": "Berechne den Grenzwert von sin(x) / x für x gegen 0.", "target": "lim x→0 (sin(x) / x)"}
+{"grade": "11-12", "input": "Gib eine Stammfunktion von f(x) = 3x^2 an.", "target": "∫ 3x^2 dx"}
+{"grade": "11-12", "input": "Ein Rechteck hat den festen Umfang 20. Wie groß muss es sein, damit die Fläche maximal wird?", "target": "A = l(10 - l); A' = 10 - 2l = 0"}
+{"grade": "11-12", "input": "Löse die Gleichung e^x = 5.", "target": "e^x = 5"}
+{"grade": "11-12", "input": "Wie groß ist der Betrag des Vektors (3, 4)?", "target": "sqrt(3^2 + 4^2)"}
+{"grade": "11-12", "input": "Stehen die Vektoren (1, 2) und (2, -1) senkrecht aufeinander?", "target": "1 * 2 + 2 * (-1)"}
+{"grade": "11-12", "input": "Ein Stoff hat eine Halbwertszeit von 10 Stunden. Von 1000 mg sind nach 20 Stunden wie viele übrig?", "target": "1000 * (1/2)^(20 / 10)"}
+{"grade": "11-12", "input": "Gegeben ist sin(30 Grad). Wie lautet der genaue Wert?", "target": "sin(30°)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = x^5. Wie lautet die Ableitung?", "target": "d/dx x^5"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = 4x^3. Wie lautet die Ableitung?", "target": "d/dx 4x^3"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = 1/x. Wie lautet die Ableitung?", "target": "d/dx 1/x"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = sqrt(x). Wie lautet die Ableitung?", "target": "d/dx sqrt(x)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = sin(x). Wie lautet die Ableitung?", "target": "d/dx sin(x)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = cos(x). Wie lautet die Ableitung?", "target": "d/dx cos(x)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = x / (x + 1). Wie lautet die Ableitung (Quotientenregel)?", "target": "d/dx (x / (x + 1))"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = sin(2x). Wie lautet die Ableitung (Kettenregel)?", "target": "d/dx sin(2x)"}
+{"grade": "11-12", "input": "Wie groß ist die Steigung von f(x) = x^3 - 4x an der Stelle x = 2?", "target": "f'(2) = 3 * 2^2 - 4"}
+{"grade": "11-12", "input": "Wie groß ist die Steigung der Tangente an f(x) = x^2 an der Stelle x = 1?", "target": "f'(1) = 2 * 1"}
+{"grade": "11-12", "input": "Bestimme das Extremum von f(x) = x^2 - 6x + 8.", "target": "2x - 6 = 0"}
+{"grade": "11-12", "input": "Wie lautet die Stammfunktion von f(x) = x + 1?", "target": "∫ (x + 1) dx"}
+{"grade": "11-12", "input": "Wie lautet die Stammfunktion von f(x) = sin(x)?", "target": "∫ sin(x) dx"}
+{"grade": "11-12", "input": "Berechne das Integral von 0 bis 1 über x^2 dx.", "target": "∫_0^1 x^2 dx"}
+{"grade": "11-12", "input": "Berechne das Integral von 1 bis 3 über 2 dx.", "target": "∫_1^3 2 dx"}
+{"grade": "11-12", "input": "Wie groß ist die Fläche unter f(x) = 3x zwischen 0 und 3?", "target": "∫_0^3 3x dx"}
+{"grade": "11-12", "input": "Löse die Gleichung: 5^x = 125.", "target": "5^x = 125"}
+{"grade": "11-12", "input": "Löse die Gleichung: (1/2)^x = 1/16.", "target": "(1/2)^x = 1/16"}
+{"grade": "11-12", "input": "Löse die Gleichung: 2^(3x) = 64.", "target": "2^(3x) = 64"}
+{"grade": "11-12", "input": "Berechne log2(8).", "target": "log2(8)"}
+{"grade": "11-12", "input": "Berechne log3(81).", "target": "log3(81)"}
+{"grade": "11-12", "input": "Löse die Gleichung: log10(x) = 2.", "target": "log10(x) = 2"}
+{"grade": "11-12", "input": "Löse die Gleichung: ln(2x) = 1.", "target": "ln(2x) = 1"}
+{"grade": "11-12", "input": "Löse cos(x) = 1/2 für x zwischen 0 und 360 Grad.", "target": "cos(x) = 1/2"}
+{"grade": "11-12", "input": "Löse tan(x) = 1 für x zwischen 0 und 180 Grad.", "target": "tan(x) = 1"}
+{"grade": "11-12", "input": "Aus 10 Personen sollen 3 ausgewählt werden. Wie viele Möglichkeiten gibt es?", "target": "C(10, 3)"}
+{"grade": "11-12", "input": "Auf wie viele Arten können 5 Personen in einer Reihe angeordnet werden?", "target": "5!"}
+{"grade": "11-12", "input": "Wie viele Anordnungen gibt es für 4 verschiedene Buchstaben?", "target": "4!"}
+{"grade": "11-12", "input": "Wie groß ist die Wahrscheinlichkeit, mit zwei Würfeln zwei Sechsen zu werfen?", "target": "1/6 * 1/6"}
+{"grade": "11-12", "input": "Wie groß ist die Wahrscheinlichkeit, bei 3 Münzwürfen genau 2 mal Kopf zu werfen?", "target": "C(3, 2) * (1/2)^2 * (1/2)"}
+{"grade": "11-12", "input": "Wie groß ist der Betrag des Vektors (-3, 4)?", "target": "sqrt((-3)^2 + 4^2)"}
+{"grade": "11-12", "input": "Wie groß ist der Betrag des Vektors (2, 2, 1)?", "target": "sqrt(2^2 + 2^2 + 1^2)"}
+{"grade": "11-12", "input": "Berechne das Skalarprodukt der Vektoren (2, 3) und (2, -4).", "target": "2 * 2 + 3 * (-4)"}
+{"grade": "11-12", "input": "Stehen die Vektoren (3, 1) und (1, -3) orthogonal aufeinander?", "target": "3 * 1 + 1 * (-3)"}
+{"grade": "11-12", "input": "Berechne den Grenzwert von (x^2 - 4) / (x - 2) für x gegen 2.", "target": "lim x→2 ((x^2 - 4) / (x - 2))"}
+{"grade": "11-12", "input": "Berechne den Grenzwert von 1/x für x gegen unendlich.", "target": "lim x→∞ (1 / x)"}
+{"grade": "11-12", "input": "Wie lautet die Stammfunktion von f(x) = e^x?", "target": "∫ e^x dx"}
+{"grade": "11-12", "input": "Wie lautet die Stammfunktion von f(x) = cos(x)?", "target": "∫ cos(x) dx"}
+{"grade": "11-12", "input": "Ein Stoff hat eine Halbwertszeit von 5 Jahren. Wie viel von 2000 mg ist nach 15 Jahren übrig?", "target": "2000 * (1/2)^(15 / 5)"}
+{"grade": "11-12", "input": "Ein Bestand wächst jährlich um 6%. Nach wie vielen Jahren hat er sich verdoppelt?", "target": "1.06^t = 2"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = e^(-x). Wie lautet die Ableitung?", "target": "d/dx e^(-x)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = x^2 * e^x. Wie lautet die Ableitung (Produktregel)?", "target": "d/dx (x^2 * e^x)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = ln(3x). Wie lautet die Ableitung (Kettenregel)?", "target": "d/dx ln(3x)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = e^(x^2). Wie lautet die Ableitung (Kettenregel)?", "target": "d/dx e^(x^2)"}
+{"grade": "11-12", "input": "Stehen die Vektoren (1, -2) und (2, 1) senkrecht aufeinander?", "target": "1 * 2 + (-2) * 1"}
+{"grade": "11-12", "input": "Bestimme die Nullstelle von f(x) = 3x - 12.", "target": "3x - 12 = 0"}
+{"grade": "11-12", "input": "Löse die Gleichung: ln(x) + 1 = 3.", "target": "ln(x) + 1 = 3"}
+{"grade": "11-12", "input": "Löse die Gleichung: 2 * 3^x = 54.", "target": "2 * 3^x = 54"}
+{"grade": "11-12", "input": "Löse die Ungleichung: (x - 1)(x + 2) > 0.", "target": "(x - 1)(x + 2) > 0"}
+{"grade": "11-12", "input": "Prüfe die Vektoren (1, 2) und (3, 6) auf Parallelität über das Verhältnis.", "target": "3 / 1 = 6 / 2"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = x^7. Wie lautet die Ableitung?", "target": "d/dx x^7"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = 5x^2. Wie lautet die Ableitung?", "target": "d/dx 5x^2"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = x^(-2). Wie lautet die Ableitung?", "target": "d/dx x^(-2)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = tan(x). Wie lautet die Ableitung?", "target": "d/dx tan(x)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = (x^2 + 1)(x - 2). Wie lautet die Ableitung (Produktregel)?", "target": "d/dx ((x^2 + 1)(x - 2))"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = (x^3 + 2x) / x. Wie lautet die Ableitung (Quotientenregel)?", "target": "d/dx ((x^3 + 2x) / x)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = e^(3x). Wie lautet die Ableitung?", "target": "d/dx e^(3x)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = ln(2x + 1). Wie lautet die Ableitung?", "target": "d/dx ln(2x + 1)"}
+{"grade": "11-12", "input": "Wie groß ist die Steigung von f(x) = x^3 an der Stelle x = -1?", "target": "f'(-1) = 3 * (-1)^2"}
+{"grade": "11-12", "input": "Wie groß ist die Steigung von f(x) = 4x^2 an der Stelle x = 2?", "target": "f'(2) = 8 * 2"}
+{"grade": "11-12", "input": "Bestimme das Extremum von f(x) = 2x^2 - 8x + 3.", "target": "4x - 8 = 0"}
+{"grade": "11-12", "input": "Bestimme die Wendestelle von f(x) = x^3 - 6x.", "target": "f''(x) = 6x = 0"}
+{"grade": "11-12", "input": "Wie lautet die Stammfunktion von f(x) = x^4?", "target": "∫ x^4 dx"}
+{"grade": "11-12", "input": "Wie lautet die Stammfunktion von f(x) = 4x^3?", "target": "∫ 4x^3 dx"}
+{"grade": "11-12", "input": "Wie lautet die Stammfunktion von f(x) = x^2 + x?", "target": "∫ (x^2 + x) dx"}
+{"grade": "11-12", "input": "Berechne das Integral von 1 bis 2 über 3x^2 dx.", "target": "∫_1^2 3x^2 dx"}
+{"grade": "11-12", "input": "Wie groß ist die Fläche zwischen f(x) = x und g(x) = x^2 von 0 bis 1?", "target": "∫_0^1 (x - x^2) dx"}
+{"grade": "11-12", "input": "Löse die Gleichung: e^x = 3.", "target": "e^x = 3"}
+{"grade": "11-12", "input": "Löse die Gleichung: 4^x = 64.", "target": "4^x = 64"}
+{"grade": "11-12", "input": "Löse die Gleichung: 3^(x + 2) = 27.", "target": "3^(x + 2) = 27"}
+{"grade": "11-12", "input": "Berechne log10(0.01).", "target": "log10(0.01)"}
+{"grade": "11-12", "input": "Berechne ln(e).", "target": "ln(e)"}
+{"grade": "11-12", "input": "Berechne ln(1).", "target": "ln(1)"}
+{"grade": "11-12", "input": "Berechne log2(32).", "target": "log2(32)"}
+{"grade": "11-12", "input": "Berechne log5(125).", "target": "log5(125)"}
+{"grade": "11-12", "input": "Löse die Gleichung: ln(x) = 3.", "target": "ln(x) = 3"}
+{"grade": "11-12", "input": "Löse die Gleichung: log10(x) = -1.", "target": "log10(x) = -1"}
+{"grade": "11-12", "input": "Löse die Gleichung: 2 * e^x = 10.", "target": "2 * e^x = 10"}
+{"grade": "11-12", "input": "Löse sin(x) = sqrt(2) / 2 für x zwischen 0 und 360 Grad.", "target": "sin(x) = sqrt(2) / 2"}
+{"grade": "11-12", "input": "Löse cos(x) = 0 für x zwischen 0 und 360 Grad.", "target": "cos(x) = 0"}
+{"grade": "11-12", "input": "Wie groß ist die Wahrscheinlichkeit, bei 2 Münzwürfen mindestens einmal Kopf zu werfen?", "target": "1 - (1/2)^2"}
+{"grade": "11-12", "input": "Wie groß ist die Wahrscheinlichkeit, mit zwei Würfeln die Augensumme 7 zu würfeln?", "target": "6 / 36"}
+{"grade": "11-12", "input": "Aus 7 Personen sollen 4 ausgewählt werden. Wie viele Möglichkeiten?", "target": "C(7, 4)"}
+{"grade": "11-12", "input": "Auf wie viele Arten können 3 verschiedene Bücher angeordnet werden?", "target": "3!"}
+{"grade": "11-12", "input": "Wie groß ist der Betrag des Vektors (7, 24)?", "target": "sqrt(7^2 + 24^2)"}
+{"grade": "11-12", "input": "Berechne das Skalarprodukt der Vektoren (1, 2, 3) und (4, 5, 6).", "target": "1 * 4 + 2 * 5 + 3 * 6"}
+{"grade": "11-12", "input": "Stehen die Vektoren (2, 5) und (5, -2) orthogonal aufeinander?", "target": "2 * 5 + 5 * (-2)"}
+{"grade": "11-12", "input": "Berechne den Grenzwert von (x^2 + x) / x für x gegen 0.", "target": "lim x→0 ((x^2 + x) / x)"}
+{"grade": "11-12", "input": "Berechne den Grenzwert von (2x + 1) / x für x gegen unendlich.", "target": "lim x→∞ ((2x + 1) / x)"}
+{"grade": "11-12", "input": "Wie lautet die Stammfunktion von f(x) = e^(2x)?", "target": "∫ e^(2x) dx"}
+{"grade": "11-12", "input": "Wie lautet die Stammfunktion von f(x) = 1/x?", "target": "∫ 1/x dx"}
+{"grade": "11-12", "input": "Berechne das Integral von 0 bis pi über sin(x) dx.", "target": "∫_0^pi sin(x) dx"}
+{"grade": "11-12", "input": "Ein Zaun mit 100 m soll an einem Haus ein Rechteck maximaler Fläche bilden. Stelle die Zielfunktion auf.", "target": "A = x(100 - 2x); A' = 100 - 4x = 0"}
+{"grade": "11-12", "input": "Eine Substanz hat eine Halbwertszeit von 2 Stunden. Von 100 g sind nach 8 Stunden wie viele übrig?", "target": "100 * (1/2)^(8 / 2)"}
+{"grade": "11-12", "input": "Ein Bestand wächst jährlich um 3%. Nach wie vielen Jahren hat er sich verdoppelt?", "target": "1.03^t = 2"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = sqrt(2x + 1). Wie lautet die Ableitung (Kettenregel)?", "target": "d/dx sqrt(2x + 1)"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = (x - 3)^4. Wie lautet die Ableitung?", "target": "d/dx (x - 3)^4"}
+{"grade": "11-12", "input": "Wie lautet die Stammfunktion von f(x) = 5x^4?", "target": "∫ 5x^4 dx"}
+{"grade": "11-12", "input": "Bestimme die Nullstellen von f(x) = x^3 - x.", "target": "x^3 - x = 0"}
+{"grade": "11-12", "input": "Gegeben ist f(x) = x * sin(x). Wie lautet die Ableitung (Produktregel)?", "target": "d/dx (x * sin(x))"}
+{"grade": "11-12", "input": "Bilde die Ableitung von f(x) = 3x².", "target": "d/dx (3x^2)"}
+{"grade": "11-12", "input": "Die Ableitung von f(x) = e^x ist?", "target": "d/dx (e^x)"}
+{"grade": "11-12", "input": "Bilde die Ableitung von f(x) = ln(x).", "target": "d/dx (ln(x))"}
+{"grade": "11-12", "input": "Ableitung mit Produktregel: f(x) = x * sin(x).", "target": "d/dx (x * sin(x))"}
+{"grade": "11-12", "input": "Löse die Exponentialgleichung: 2^x = 16, schreibe x = ?", "target": "x = log_2(16)"}
+{"grade": "11-12", "input": "Das Integral von f(x) = 4x^3 (Stammfunktion).", "target": "∫ 4x^3 dx"}
+{"grade": "11-12", "input": "Logarithmusgesetz: ln(ab) = ?", "target": "ln(a) + ln(b)"}
+{"grade": "11-12", "input": "Die Kettenregel für f(x) = e^(2x).", "target": "d/dx (e^(2x))"}
+{"grade": "11-12", "input": "Bernoulli-Formel: P(X=k) bei n=10, p=0.5, k=3.", "target": "C(10,3) * 0.5^3 * 0.5^7"}
+{"grade": "11-12", "input": "Grenzwert: lim x→0 von sin(x)/x.", "target": "lim x->0 sin(x)/x"}
+{"grade": "11-12", "input": "Skalarprodukt der Vektoren (1, 2, 3) und (4, 5, 6).", "target": "1*4 + 2*5 + 3*6"}
+{"grade": "11-12", "input": "Vektoren: Kreuzprodukt zweier Vektoren (1, 0, 0) und (0, 1, 0).", "target": "(0, 0, 1)"}
+{"grade": "11-12", "input": "Ebenengleichung in Parameterform aus drei Punkten.", "target": "E: x = A + r*(B-A) + s*(C-A)"}
+{"grade": "11-12", "input": "Wahrscheinlichkeit: Binomial HW mit n=10, p=0.5 für k≥7?", "target": "P(X >= 7)"}
+{"grade": "11-12", "input": "Die Steigung der Tangente bei f(x)=x² in x=3.", "target": "f'(3) = 6"}
+{"grade": "11-12", "input": "Sachaufgabe Halbwertszeit: 100 mg, HWZ 5 h. Nach 10 h?", "target": "100 * (1/2)^2"}
+{"grade": "11-12", "input": "Integral von 2x + 1, als unbestimmtes Integral.", "target": "∫ (2x + 1) dx"}
+{"grade": "11-12", "input": "Stammfunktion von f(x) = 1/x ist?", "target": "F(x) = ln|x|"}
+{"grade": "11-12", "input": "Die zweite Ableitung von f(x) = x³.", "target": "f''(x) = 6x"}
+{"grade": "11-12", "input": "Umkehrfunktion von f(x) = 2x + 1.", "target": "f^-1(x) = (x - 1)/2"}
+{"grade": "11-12", "input": "Die Ereigniswahrscheinlichkeit: mindestens eine 6 bei 2 Würfeln?", "target": "1 - (5/6)^2"}
+{"grade": "11-12", "input": "Abstand Punkt-Ebene berechnen: Schritt: Normalenvektor n angeben.", "target": "n = (1, 2, 2)"}
+{"grade": "11-12", "input": "Kettenregel auf f(x) = sin(3x).", "target": "d/dx (sin(3x))"}
+{"grade": "11-12", "input": "Krümmung: u''(x) bestimmen für u(x)= e^x.", "target": "u''(x) = e^x"}
+{"grade": "11-12", "input": "Wachstumsmodell f(t) = 200 * e^(0.05t). t einsetzen für t=10.", "target": "200 * e^(0.5)"}
+{"grade": "11-12", "input": "Rechnen mit log: log_a(b) + log_a(c).", "target": "log_a(bc)"}
+{"grade": "11-12", "input": "Bestimme das bestimmte Integral von 0 bis 3 über 2x dx. Schreibe den Rechenweg-Start.", "target": "∫_0^3 2x dx"}
+{"grade": "11-12", "input": "Quotientenregel für f(x) = (2x)/(x+1).", "target": "d/dx (2x / (x+1))"}
+{"grade": "11-12", "input": "Ableitung von f(x) = cos(x).", "target": "d/dx (cos(x))"}
+{"grade": "11-12", "input": "ln Gleichung: ln(x) = 2, x = ?", "target": "x = e^2"}
+{"grade": "11-12", "input": "Extremwerte: Ableitung von f(x) = x³ - 3x + 1 null setzen.", "target": "3x^2 - 3 = 0"}
+{"grade": "11-12", "input": "Vektor: Berechne den Abstand von A(1,2) zu B(4,6).", "target": "sqrt((4-1)^2 + (6-2)^2)"}
+{"grade": "11-12", "input": "Das Skalarprodukt für orthogonale Vektoren (1,a) und (2,3) null setzen.", "target": "1*2 + a*3 = 0"}
+{"grade": "11-12", "input": "Wendepunkt-Kriterium: Bestimme f''(x) von f(x)=2x³.", "target": "f''(x) = 12x"}
+{"grade": "11-12", "input": "Zinseszins-Exponent: 1.05^x = 2, x = ?", "target": "x = log(2) / log(1.05)"}
+{"grade": "11-12", "input": "Partielle Integration? Schreibe das unbestimmte Integral von x e^x.", "target": "∫ x e^x dx"}
+{"grade": "11-12", "input": "Wende die Summenregel an: Leite 3x² + 4x ab.", "target": "6x + 4"}
+{"grade": "11-12", "input": "Normale Steigung: m_T = 2 hat Normale m_N = -1/2.", "target": "m_N = -1/2"}
+{"grade": "11-12", "input": "Berechne das Volumen einer Pyramide mit V = (1/3) * A * h, A = 12, h = 6.", "target": "(1/3) * 12 * 6"}
+{"grade": "11-12", "input": "Die Ableitung der Wurzelfunktion f(x) = √x.", "target": "d/dx (sqrt(x))"}
+{"grade": "11-12", "input": "Dreiecksfläche über zwei Vektoren a und b: 1/2 |a x b|.", "target": "1/2 * |a x b|"}
+{"grade": "11-12", "input": "Verkette g(x) = x² und f(u) = u³: Bilde f(g(x)).", "target": "(x^2)^3"}
+{"grade": "11-12", "input": "Berechne den Mittelwert der Zahlen 4, 8 und 12.", "target": "(4 + 8 + 12) / 3"}
+{"grade": "11-12", "input": "Reihe: arithmetische Reihe 1 bis 10: Summenformel n(n+1)/2 mit n=10.", "target": "10 * 11 / 2"}
+{"grade": "11-12", "input": "Exponential: Wachstum f(t) = 200 * 1.02^t. Verdopplungszeit?", "target": "1.02^t = 2"}
+{"grade": "11-12", "input": "Sinussatz: a/sin(A) = b/sin(B). Schreibe den Anteil mit a=4, A=30, B=45 hin.", "target": "4 / sin(30°) = b / sin(45°)"}
+{"grade": "11-12", "input": "Schreibe den bekannten Wert von cos(60°) auf.", "target": "cos(60°) = 0.5"}
+{"grade": "11-12", "input": "Löse die einfache Differenzialgleichung y' = 2x, indem du die Stammfunktion bildest.", "target": "y = x^2 + C"}
+{"grade": "11-12", "input": "E-Funktion ableiten Produktregel: f(x) = x e^x.", "target": "d/dx (x e^x)"}
+{"grade": "11-12", "input": "Schreibe den Wert von sin(30°) als Bruch.", "target": "sin(30°) = 1/2"}
+{"grade": "11-12", "input": "Vektorsumme: (1, 2, 3) - (3, 2, 1).", "target": "(1 - 3, 2 - 2, 3 - 1)"}
+{"grade": "11-12", "input": "Rotationsvolumen: Stelle das Integral über die Kreisscheibe mit konstantem r = 2 über x von 0 bis 4 auf.", "target": "∫_0^4 π * 4 dx"}
+{"grade": "11-12", "input": "Berechne das Skalarprodukt der Vektoren a=(2,3) und b=(-1,4).", "target": "2*(-1) + 3*4"}
+{"grade": "11-12", "input": "Der Tangens von 45° als Wert.", "target": "tan(45°) = 1"}
+{"grade": "11-12", "input": "Bestimme die waagerechte Tangente von f(x) = x² - 4x: Ableitung null.", "target": "2x - 4 = 0"}
+{"grade": "11-12", "input": "Vervollständige: Was ergibt die Ableitung von a^x?", "target": "d/dx (a^x)"}
+{"grade": "11-12", "input": "Bestimmtes Integral von 1 bis 2 über x².", "target": "∫_1^2 x^2 dx"}
+{"grade": "11-12", "input": "Betrag eines Vektors (3, 4, 12).", "target": "sqrt(3^2 + 4^2 + 12^2)"}
+{"grade": "11-12", "input": "Eulersche: Zusammen 2 Komplexe Zahlen (3+2i)+(1-4i).", "target": "(3 + 2i) + (1 - 4i)"}
+{"grade": "11-12", "input": "Standard-Normalverteilung: Schreibe P(Z ≤ z) um. Verteilungsfunktion Φ(z).", "target": "Φ(z)"}
+{"grade": "11-12", "input": "Wende die Kettenregel an: Leite e^(2x) ab.", "target": "e^(2x) * 2"}
+{"grade": "11-12", "input": "Der Gradient einer Fläche? Schreibe f(x,y) = x² + y² den Gradienten ∇f.", "target": "∇f = (2x, 2y)"}
+{"grade": "11-12", "input": "Ebenengleichung Koordinatenform: aus n=(1,2,1) mal (x,y,z)=4.", "target": "x + 2y + z = 4"}
+{"grade": "11-12", "input": "Limakotes: lim x→∞ von 1/x.", "target": "lim x->∞ 1/x = 0"}
+{"grade": "11-12", "input": "Stelle das unbestimmte Integral von (x + 2)³ auf.", "target": "∫ (x + 2)^3 dx"}
+{"grade": "11-12", "input": "Vektorlänge der Differenz: |(4, 5) - (1, 1)|.", "target": "sqrt((4-1)^2 + (5-1)^2)"}
+{"grade": "11-12", "input": "Gib das Taylorpolynom ersten Grades für sin(x) an der Stelle 0 an.", "target": "T_1(x) = x"}
+{"grade": "11-12", "input": "Bilde die Ableitung des Kugelvolumens V(r) = (4/3)·π·r³ nach r.", "target": "dV/dr = 4πr^2"}
+{"grade": "11-12", "input": "Extremwert mit zwei Unbekannten? In R: f'(x) = 2x - 6. Nullsetzen.", "target": "2x - 6 = 0"}
+{"grade": "11-12", "input": "Berechne den Mittelpunkt der Strecke von A(2, 1) zu B(8, 5).", "target": "((2+8)/2, (1+5)/2)"}
+{"grade": "11-12", "input": "Geometrie: Bogenlänge? Parameterkurve s(t), als Doppelpunkt? Ableite s'(t) = 4t.", "target": "s'(t) = 4t"}
+{"grade": "11-12", "input": "Bernoulli-kette: P(X=0) bei n=5, p=0.1.", "target": "0.9^5"}
+{"grade": "11-12", "input": "Produktregel auf 2 üblichs: f' g + f g' mit f = x und g = e^x.", "target": "1 * e^x + x * e^x"}
+{"grade": "11-12", "input": "Verwirrende? Besser: 4√x ist 4 * x^(1/2). Schreibe als Potenz.", "target": "4 * x^(1/2)"}
+{"grade": "11-12", "input": "Analytische Geometrie: Gerade durch (1, 2) mit Richtung (3, 0) schreiben.", "target": "g = (1, 2) + t * (3, 0)"}
+{"grade": "11-12", "input": "Der Winkel zwischen zwei Vektoren? cos(theta) = dot/(|a||b|) mit a und b.", "target": "cos(theta) = (a·b) / (|a| |b|)"}
+{"grade": "11-12", "input": "Standardisierte Zufallsgröße: z = (x - explizit) / sigma. Mit x=10, mu=8, sigma=2.", "target": "z = (10 - 8) / 2"}
+{"grade": "11-12", "input": "Kurvendiskussion: Nullstellen von f(x) = x(x-3).", "target": "x(x - 3) = 0"}
+{"grade": "11-12", "input": "Die Standardabweichung ist die Wurzel der Varianz. Schreibe den Ausdruck hin.", "target": "sqrt(Var)"}
+{"grade": "11-12", "input": "Bestimme die Wendepunkte: f''(x) = 6x - 6 null.", "target": "6x - 6 = 0"}
+{"grade": "11-12", "input": "Ableitung von f(x) = 5^x.", "target": "d/dx (5^x) = 5^x * ln(5)"}
+{"grade": "11-12", "input": "Substitution beim Integral: ∫ 2x e^(x²) dx. Setze u = x².", "target": "u = x^2, du = 2x dx"}
+{"grade": "11-12", "input": "Stelle die Tangentengleichung t(x) auf, wenn f(2)=3 und f'(2)=5 gelten.", "target": "t(x) = 5(x - 2) + 3"}
+{"grade": "11-12", "input": "Gib den Anfangswert y(0) bei einer Exponentialgleichung y = C * e^(kt) an.", "target": "y(0) = C"}
+{"grade": "11-12", "input": "Wann sind zwei Vektoren parallel zueinander? Schreibe die Bedingung mit einem Parameter r auf.", "target": "a = r * b"}
+{"grade": "11-12", "input": "Bilde die dritte Ableitung von f(x) = x⁴.", "target": "f'''(x) = 24x"}
+{"grade": "11-12", "input": "Teile den Bruch (x+1)/(x(x+2)) mit einem Partialbruchansatz in zwei Brüche.", "target": "A/x + B/(x+2)"}
+{"grade": "11-12", "input": "Nimm p=0.7 und n=3. Schreibe die Binomialformel für P(X=2) hin.", "target": "C(3,2) * 0.7^2 * 0.3"}
+{"grade": "11-12", "input": "Werte das bestimmte Integral von 0 bis 1 über 1 dx als Schreibweise hin.", "target": "∫_0^1 1 dx"}
+{"grade": "11-12", "input": "Definition einer Funktion f ist injektiv? Schreibe f(x1)=f(x2) -> x1=x2.", "target": "f(x1) = f(x2) => x1 = x2"}
+{"grade": "11-12", "input": "Berechne die Krümmung an x=0: Setze in f''(x) für f(x) = -x² ein.", "target": "f''(0) = -2"}
+{"grade": "11-12", "input": "Schreibe die Formel für den Betrag des Kreuzprodukts zweier Vektoren a und b auf.", "target": "|a x b| = |a| |b| sin(theta)"}
+{"grade": "11-12", "input": "Berechne die Bogenlänge s = r * phi mit phi = 0.5 und r = 6.", "target": "6 * 0.5"}
+{"grade": "11-12", "input": "Vereinfache f(x) = x⁰ für x ≠ 0: Welchen konstanten Wert hat die Funktion?", "target": "f(x) = 1"}
+{"grade": "11-12", "input": "Bilde die Ableitungen f'(x) und f''(x) von f(x) = x³ - 3x.", "target": "f'(x) = 3x^2 - 3, f''(x) = 6x"}
+{"grade": "11-12", "input": "Exponentiell: N(t) = N0 * 2^(t/TD): Wachstum mit T=3, N0=40 für t=T.", "target": "40 * 2^1"}
+{"grade": "11-12", "input": "Wie viele mögliche Reihenfolgen gibt es für die Buchstaben A, B und C?", "target": "3!"}
+{"grade": "11-12", "input": "Bilde die Ableitung x'(t) der Parameterkurve x(t) = t².", "target": "x'(t) = 2t"}
+{"grade": "11-12", "input": "Notiere die Limes-Schreibweise: Für x gegen a strebt f(x) gegen L.", "target": "lim x->a f(x) = L"}
+{"grade": "11-12", "input": "Integrale - Hauptsatz: F(b) - F(a) ist die Fläche. Schreibe das Symbol.", "target": "∫_a^b f(x) dx = F(b) - F(a)"}
+{"grade": "11-12", "input": "Berechne den Erwartungswert E(X) = n*p für n = 20 und p = 0.5.", "target": "20 * 0.5"}
+{"grade": "11-12", "input": "Wie hängt der Steigungswinkel alpha mit der Steigung m einer Geraden zusammen?", "target": "tan(alpha) = m"}
+{"grade": "11-12", "input": "Zeige, dass (1, 2) und (2, 4) linear abhängig sind, indem du das Vielfache angibst.", "target": "(2, 4) = 2(1, 2)"}
+{"grade": "11-12", "input": "Berechne das Integral von 1 * ln(x) dx mit der Methode der partiellen Integration.", "target": "∫ 1 * ln(x) dx"}
+{"grade": "11-12", "input": "Leite f(x) = 2x * ln(x) mit der Produktregel ab.", "target": "d/dx (2x * ln(x))"}
+{"grade": "11-12", "input": "Berechne den Flächeninhalt unter der Kurve y = 4 von 0 bis 3 (Rechteck).", "target": "4 * 3"}
+{"grade": "11-12", "input": "Scheitelpunktsform: Bestimme den Scheitel von y = x² - 4x + 7.", "target": "y = (x - 2)^2 + 3"}
+{"grade": "11-12", "input": "Der Abstand zweier Geraden? Schreibe die Bedingung für parallele Geraden hin: gleiche Richtung.", "target": "v1 = k * v2"}
+{"grade": "11-12", "input": "Ein Vektor aus zwei Punkten: A(1, 0) B(3, 4): AB=Vektor.", "target": "B - A = (2, 4)"}
+{"grade": "11-12", "input": "Integriere f(x) = sin(x): Stammfunktion.", "target": "F(x) = -cos(x) + C"}
+{"grade": "11-12", "input": "Bestimme die Nullstellen der Parabel f(x) = x² - 9.", "target": "x^2 - 9 = 0"}
+{"grade": "11-12", "input": "Wie groß ist die W'keit, mindestens zweimal Kopf bei 3 Würfen?", "target": "P(X >= 2)"}
+{"grade": "11-12", "input": "Differentialgleichung lösen: y' = ky hat Lösung?", "target": "y = C * e^(kx)"}
+{"grade": "11-12", "input": "Der Abstand von Punkt P(1, -2, 2) zu O? Betrag des Vektors.", "target": "|(1, -2, 2)| = 3"}
+{"grade": "11-12", "input": "Stelle das allgemeine Glied a_n einer arithmetischen Folge mit Start a1 und Differenz d auf.", "target": "a_n = a1 + (n-1) * d"}
+{"grade": "11-12", "input": "Bestimme die Extremstelle von f(x) = x² - 2x, indem du die Ableitung null setzt.", "target": "2x - 2 = 0"}
+{"grade": "11-12", "input": "Sind die Vektoren (1, 1) und (1, -1) orthogonal? Berechne das Skalarprodukt.", "target": "1*1 + 1*(-1)"}
+{"grade": "11-12", "input": "Schreibe den Grenzwert von (x - 1)/(x - 1) für x gegen 1 auf.", "target": "lim x->1 (x-1)/(x-1)"}
+{"grade": "11-12", "input": "Normalverteilung: Wahrscheinlichkeit 2 Standardabweichungen, schreibe sigma.", "target": "P(± 2σ)"}
+{"grade": "11-12", "input": "Halbwertszeit → Exp. Zerfall: 0.5 = e^(k*T_H). Stelle k dar.", "target": "k = ln(0.5) / T_H"}
+{"grade": "11-12", "input": "Wie berechnet man den Umfang eines Kreises mit Radius r?", "target": "2π * r"}
+{"grade": "11-12", "input": "Radius des Kreises aus dem Umfang 12π.", "target": "r = 12π / (2π)"}
+{"grade": "11-12", "input": "Kombinatorik: n! für n = 6.", "target": "6!"}
+{"grade": "11-12", "input": "Notiere den Ausdruck (a + b)⁴ (vierte binomische Formel, ohne Ausmultiplizieren).", "target": "(a + b)^4"}
+{"grade": "11-12", "input": "Löse das Gleichungssystem mit dem Einsetzungsverfahren: setze y = 2x in x + y = 9 ein.", "target": "x + 2x = 9"}
+{"grade": "11-12", "input": "Schreibe den bekannten Wert von cos(0) auf.", "target": "cos(0) = 1"}
+{"grade": "11-12", "input": "Bestimme die fehlende x-Koordinate so, dass (3, 6) orthogonal zu (x, -2) ist.", "target": "3x + 6*(-2) = 0"}
+{"grade": "11-12", "input": "Schreibe die notwendige Bedingung für eine Extremstelle hin: f'(x) = 0.", "target": "f'(x) = 0"}
+{"grade": "11-12", "input": "Löse die Logarithmusgleichung log(x) = 3 nach x auf.", "target": "x = 10^3"}
+{"grade": "11-12", "input": "Berechne 2^x für x = 3.", "target": "2^3"}
+{"grade": "11-12", "input": "Wie lautet das unbestimmte Integral der e-Funktion f(x) = 3 * e^(2x)?", "target": "∫ 3 e^(2x) dx"}
+{"grade": "11-12", "input": "Bestimme die zweite Ableitung von f(x) = e^x * x.", "target": "f''(x) = e^x * (x + 2)"}

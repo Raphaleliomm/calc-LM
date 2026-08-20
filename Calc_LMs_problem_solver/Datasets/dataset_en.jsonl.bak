@@ -1,0 +1,1306 @@
+{"grade": "3-4", "input": "If you have two apples and you give one to your friend, how many apples do you have left?", "target": "2 - 1"}
+{"grade": "3-4", "input": "Lena buys 5 red and 7 blue pens. How many pens does she have altogether?", "target": "5 + 7"}
+{"grade": "3-4", "input": "Tom has 15 marbles and loses 6 of them. How many marbles does he have left?", "target": "15 - 6"}
+{"grade": "3-4", "input": "An egg carton has 4 rows with 6 eggs each. How many eggs are in the carton?", "target": "4 * 6"}
+{"grade": "3-4", "input": "28 candies are shared equally among 4 children. How many candies does each child get?", "target": "28 / 4"}
+{"grade": "3-4", "input": "A roll costs 50 cents. Mia buys 3 rolls. How much does she have to pay?", "target": "50 * 3"}
+{"grade": "3-4", "input": "Tim pays for a book that costs 7 euros with a 10-euro note. How much change does he get?", "target": "10 - 7"}
+{"grade": "3-4", "input": "An 8 m long rope is cut into 2 m long pieces. How many pieces do you get?", "target": "8 / 2"}
+{"grade": "3-4", "input": "The movie starts at 2 p.m. and lasts 2 hours. When does it end?", "target": "14 + 2"}
+{"grade": "3-4", "input": "Emma practices piano for 30 minutes and then another 25 minutes. How long does she practice in total?", "target": "30 + 25"}
+{"grade": "3-4", "input": "There are 5 bike racks in the schoolyard. Each rack holds 3 bikes. How many bikes are there?", "target": "5 * 3"}
+{"grade": "3-4", "input": "17 apples are placed into 4 baskets. Each basket gets the same number of apples. How many apples are left over?", "target": "17 - 4 * 4"}
+{"grade": "3-4", "input": "Jonas saves 2 euros every week. After how many weeks has he saved 14 euros?", "target": "14 / 2"}
+{"grade": "3-4", "input": "The book has 243 pages. Sara has already read 128 pages. How many pages are left?", "target": "243 - 128"}
+{"grade": "3-4", "input": "A cake is cut into 8 slices. Each slice costs 2 euros. How much does the whole cake cost?", "target": "8 * 2"}
+{"grade": "3-4", "input": "There are 24 children in the class. 9 children go out for recess. How many children stay in the room?", "target": "24 - 9"}
+{"grade": "3-4", "input": "48 puzzle pieces are packed into packs of 6 pieces. How many packs do you get?", "target": "48 / 6"}
+{"grade": "3-4", "input": "A springboard is 3 m wide. How wide are 5 such boards placed side by side?", "target": "5 * 3"}
+{"grade": "3-4", "input": "Paul sleeps from 8 p.m. until 6 a.m. How many hours does he sleep?", "target": "24 - 20 + 6"}
+{"grade": "3-4", "input": "Anna has 8 euros and gets 5 more euros from her grandma. How much money does she have now?", "target": "8 + 5"}
+{"grade": "3-4", "input": "A square flower bed has a side length of 4 m. What is the perimeter of the bed?", "target": "4 * 4"}
+{"grade": "3-4", "input": "A rectangle is 5 cm long and 3 cm wide. What is its perimeter?", "target": "2 * (5 + 3)"}
+{"grade": "3-4", "input": "A car has 4 wheels. How many wheels do 9 cars have in total?", "target": "9 * 4"}
+{"grade": "3-4", "input": "36 apples are placed equally onto 6 plates. How many apples are on each plate?", "target": "36 / 6"}
+{"grade": "3-4", "input": "There are 34 passengers on the bus. At the stop, 12 passengers get on. How many are on the bus now?", "target": "34 + 12"}
+{"grade": "3-4", "input": "A cake is cut into 16 slices. 7 slices are eaten. How many slices are left?", "target": "16 - 7"}
+{"grade": "3-4", "input": "A lollipop costs 1 euro. How much do 2 lollipops cost?", "target": "2 * 1"}
+{"grade": "3-4", "input": "A garden hose is 12 m long. 5 m of it lie in the flower bed. How much hose is not in the bed?", "target": "12 - 5"}
+{"grade": "3-4", "input": "A spider has 8 legs. How many legs do 7 spiders have together?", "target": "7 * 8"}
+{"grade": "3-4", "input": "64 marbles are placed equally into 8 glasses. How many marbles are in each glass?", "target": "64 / 8"}
+{"grade": "3-4", "input": "7 birds sit on a fence, 3 fly away. How many stay?", "target": "7 - 3"}
+{"grade": "3-4", "input": "There are 12 fish in an aquarium. 5 more are bought. How many are there now?", "target": "12 + 5"}
+{"grade": "3-4", "input": "A book has 96 pages. Tim reads 34 pages. How many pages are left?", "target": "96 - 34"}
+{"grade": "3-4", "input": "4 children each get 5 candies. How many candies are handed out in total?", "target": "4 * 5"}
+{"grade": "3-4", "input": "54 flowers are placed in 6 vases. How many flowers are in each vase?", "target": "54 / 6"}
+{"grade": "3-4", "input": "A chocolate bar costs 2 euros. How much do 9 bars cost together?", "target": "9 * 2"}
+{"grade": "3-4", "input": "Mom buys groceries for 15 euros and pays with a 20-euro note. How much change does she get?", "target": "20 - 15"}
+{"grade": "3-4", "input": "A car drives 30 km and then another 45 km. How far does it drive in total?", "target": "30 + 45"}
+{"grade": "3-4", "input": "There are 20 children in the class, 12 of them are girls. How many boys are in the class?", "target": "20 - 12"}
+{"grade": "3-4", "input": "A week has 7 days. How many days do 3 weeks have?", "target": "3 * 7"}
+{"grade": "3-4", "input": "63 apples are shared equally among 9 baskets. How many apples are in each basket?", "target": "63 / 9"}
+{"grade": "3-4", "input": "A school lesson lasts 45 minutes. How long do 2 lessons last?", "target": "45 + 45"}
+{"grade": "3-4", "input": "The alarm rings at 7 o'clock. Leo sleeps 8 more hours. What time is it then?", "target": "7 + 8"}
+{"grade": "3-4", "input": "There are 8 tables in the classroom, each with 4 chairs. How many chairs are there?", "target": "8 * 4"}
+{"grade": "3-4", "input": "36 gums are shared equally among 6 children. How many does each child get?", "target": "36 / 6"}
+{"grade": "3-4", "input": "A ruler is 30 cm long. How long are 4 rulers in a row?", "target": "4 * 30"}
+{"grade": "3-4", "input": "The book has 99 pages. Lisa has already read 45 pages. How many pages are left?", "target": "99 - 45"}
+{"grade": "3-4", "input": "There are two stacks of 25 sheets each on the desk. How many sheets are there?", "target": "25 + 25"}
+{"grade": "3-4", "input": "16 eggs stand in rows of 4. How many rows are there?", "target": "16 / 4"}
+{"grade": "3-4", "input": "There are 3 cookies in each of 7 packs. How many cookies are there in total?", "target": "7 * 3"}
+{"grade": "3-4", "input": "On the farm there are 18 chickens and 11 ducks. How many animals are there together?", "target": "18 + 11"}
+{"grade": "3-4", "input": "40 gummy bears are shared equally among 5 children. How many does each child get?", "target": "40 / 5"}
+{"grade": "3-4", "input": "A pack contains 10 pens. How many pens are in 6 packs?", "target": "10 * 6"}
+{"grade": "3-4", "input": "Sara has 8 stickers and Mia has 9 stickers. How many do they have together?", "target": "8 + 9"}
+{"grade": "3-4", "input": "A dozen eggs are 12 eggs. How many eggs are 3 dozen?", "target": "3 * 12"}
+{"grade": "3-4", "input": "A garden fence is 50 m long. 12 m are already mounted. How much fence is missing?", "target": "50 - 12"}
+{"grade": "3-4", "input": "In the cinema there are 6 rows with 9 seats each. How many seats are there?", "target": "6 * 9"}
+{"grade": "3-4", "input": "48 candies are put into 8 bags. How many candies are in each bag?", "target": "48 / 8"}
+{"grade": "3-4", "input": "Calculate the double of 13.", "target": "2 * 13"}
+{"grade": "3-4", "input": "Calculate half of 50.", "target": "50 / 2"}
+{"grade": "3-4", "input": "Paul builds 3 towers with 8 blocks each and adds 4 more blocks. How many blocks are there?", "target": "3 * 8 + 4"}
+{"grade": "3-4", "input": "An hour has 60 minutes. How many minutes do 2 hours have?", "target": "2 * 60"}
+{"grade": "3-4", "input": "A 120 cm long cloth is shortened by 45 cm. How long is it afterwards?", "target": "120 - 45"}
+{"grade": "3-4", "input": "There are 9 apples in each of 7 baskets. How many apples are there?", "target": "9 * 7"}
+{"grade": "3-4", "input": "72 marbles are shared among 9 children. How many does each child get?", "target": "72 / 9"}
+{"grade": "3-4", "input": "A bicycle has 2 wheels. How many wheels do 15 bicycles have?", "target": "15 * 2"}
+{"grade": "3-4", "input": "Finn has 11 stickers and gets 6 more. How many does he have now?", "target": "11 + 6"}
+{"grade": "3-4", "input": "Of 30 ice cubes, 19 have melted. How many are left?", "target": "30 - 19"}
+{"grade": "3-4", "input": "4 toy cars cost 25 cents each. How much do they cost together?", "target": "4 * 25"}
+{"grade": "3-4", "input": "Of 200 sheets, 75 are already written on. How many are still blank?", "target": "200 - 75"}
+{"grade": "3-4", "input": "What is 8 times 8?", "target": "8 * 8"}
+{"grade": "3-4", "input": "64 stickers fit on 8 pages. How many stickers are on each page?", "target": "64 / 8"}
+{"grade": "3-4", "input": "There are 9 eggs in each of 3 nests. How many eggs are there?", "target": "3 * 9"}
+{"grade": "3-4", "input": "45 pages are to be split over 5 days. How many pages per day?", "target": "45 / 5"}
+{"grade": "3-4", "input": "Lena strings 15 red and 27 blue beads. How many beads are there in total?", "target": "15 + 27"}
+{"grade": "3-4", "input": "Of 100 candies, 57 have been eaten. How many are left?", "target": "100 - 57"}
+{"grade": "3-4", "input": "In the marquee there are 6 tables with 7 chairs each. How many chairs are there?", "target": "6 * 7"}
+{"grade": "3-4", "input": "24 stickers are glued onto 6 pages, the same number on each page. How many per page?", "target": "24 / 6"}
+{"grade": "3-4", "input": "What is 9 plus 9?", "target": "9 + 9"}
+{"grade": "3-4", "input": "There are 12 crayons in each of 3 boxes. How many crayons are there?", "target": "12 * 3"}
+{"grade": "3-4", "input": "There are 6 blue and 9 green socks in a drawer. How many socks are there in total?", "target": "6 + 9"}
+{"grade": "3-4", "input": "In the puzzle box, 14 pieces are already placed correctly, 15 are still missing. How many pieces does the puzzle have?", "target": "14 + 15"}
+{"grade": "3-4", "input": "There are 18 girls and 14 boys in the class. How many children are there?", "target": "18 + 14"}
+{"grade": "3-4", "input": "Of 27 balloons, 8 burst. How many are left?", "target": "27 - 8"}
+{"grade": "3-4", "input": "A shelf has 5 compartments, each with 6 books. How many books are there?", "target": "5 * 6"}
+{"grade": "3-4", "input": "42 apples are placed equally on 7 plates. How many apples are on each plate?", "target": "42 / 7"}
+{"grade": "3-4", "input": "A candle costs 3 euros. How much do 3 candles cost together?", "target": "3 * 3"}
+{"grade": "3-4", "input": "Mia has 75 cents and gets 25 cents more. How many cents does she have now?", "target": "75 + 25"}
+{"grade": "3-4", "input": "A song lasts 2 minutes. How long do 4 songs last?", "target": "4 * 2"}
+{"grade": "3-4", "input": "A rope is 84 cm long, 45 cm lie on the table. How many cm lie under the table?", "target": "84 - 45"}
+{"grade": "3-4", "input": "Grandma has 60 marbles, Granny has half as many. How many marbles does Granny have?", "target": "60 / 2"}
+{"grade": "3-4", "input": "Sema has 12 stickers, Anna has twice as many. How many stickers does Anna have?", "target": "12 * 2"}
+{"grade": "3-4", "input": "In 4 sports boxes there are 6 balls each. How many balls are there in total?", "target": "4 * 6"}
+{"grade": "3-4", "input": "56 candles are placed equally on 8 wreaths. How many candles does each wreath have?", "target": "56 / 8"}
+{"grade": "3-4", "input": "A notebook costs 2 euros. How much do 5 notebooks cost?", "target": "5 * 2"}
+{"grade": "3-4", "input": "A folder has 26 pages, 8 are already written on. How many pages are still blank?", "target": "26 - 8"}
+{"grade": "3-4", "input": "The train has 45 seats, 28 are occupied. How many seats are free?", "target": "45 - 28"}
+{"grade": "3-4", "input": "There are 2 books on each of 4 tables. How many books are there?", "target": "4 * 2"}
+{"grade": "3-4", "input": "An egg costs 40 cents. How much do 4 eggs cost?", "target": "4 * 40"}
+{"grade": "3-4", "input": "Nina has 18 counters and gives away 7 of them. How many does she have left?", "target": "18 - 7"}
+{"grade": "3-4", "input": "In the meadow there are 13 sheep and 9 goats. How many animals are there?", "target": "13 + 9"}
+{"grade": "3-4", "input": "24 pictures are glued onto 4 pages, the same number on each page. How many per page?", "target": "24 / 4"}
+{"grade": "3-4", "input": "A sweater costs 18 euros and a scarf 7 euros. How much do both cost together?", "target": "18 + 7"}
+{"grade": "3-4", "input": "What is three times 7?", "target": "3 * 7"}
+{"grade": "3-4", "input": "What is a quarter of 8?", "target": "8 / 4"}
+{"grade": "3-4", "input": "What is half of 100?", "target": "100 / 2"}
+{"grade": "3-4", "input": "Calculate 8 times 5.", "target": "8 * 5"}
+{"grade": "3-4", "input": "Calculate 40 divided by 8.", "target": "40 / 8"}
+{"grade": "3-4", "input": "Tim has 23 euros and spends 8 euros on a gift. How much does he have left?", "target": "23 - 8"}
+{"grade": "3-4", "input": "3 cars have 12 wheels in total. How many wheels does one car have?", "target": "12 / 3"}
+{"grade": "3-4", "input": "There are 21 passengers on the bus; 9 get off at the stop. How many stay on the bus?", "target": "21 - 9"}
+{"grade": "3-4", "input": "Leila puts 36 flowers into vases of 6 each. How many vases does she need?", "target": "36 / 6"}
+{"grade": "3-4", "input": "A cube has 6 faces. How many faces do 3 cubes have together?", "target": "3 * 6"}
+{"grade": "3-4", "input": "Dad weighs 90 kg, his son 30 kg. How much heavier is Dad?", "target": "90 - 30"}
+{"grade": "3-4", "input": "7 neighbours each give 2 euros for a gift. How much money is collected?", "target": "7 * 2"}
+{"grade": "3-4", "input": "In the hall there are 4 rows with 9 chairs each. How many chairs are there?", "target": "4 * 9"}
+{"grade": "3-4", "input": "35 candies are shared equally among 5 children. How many does each child get?", "target": "35 / 5"}
+{"grade": "3-4", "input": "There are 14 and 18 gummy bears in two bags. How many are there in total?", "target": "14 + 18"}
+{"grade": "3-4", "input": "45 stickers are shared among 9 children. How many does each child get?", "target": "45 / 9"}
+{"grade": "3-4", "input": "The film starts at 6 p.m. and lasts 2 hours. When does it end?", "target": "18 + 2"}
+{"grade": "3-4", "input": "Hannah has 28 stickers and gives away 13. How many does she have left?", "target": "28 - 13"}
+{"grade": "3-4", "input": "Sam rides 15 km in the morning and 12 km in the afternoon. How many kilometres is that in total?", "target": "15 + 12"}
+{"grade": "3-4", "input": "What is the double of 11?", "target": "2 * 11"}
+{"grade": "3-4", "input": "There are 8 pictures in each of 3 photo albums. How many pictures are there in total?", "target": "3 * 8"}
+{"grade": "3-4", "input": "A book has 88 pages. Leo reads 23. How many pages are still missing?", "target": "88 - 23"}
+{"grade": "3-4", "input": "72 gums are shared among 8 children. How many does each child get?", "target": "72 / 8"}
+{"grade": "3-4", "input": "3 cinema tickets cost 4 euros each. How much do they cost together?", "target": "3 * 4"}
+{"grade": "3-4", "input": "In the dining hall there are 6 tables with 4 chairs each. How many chairs are there?", "target": "6 * 4"}
+{"grade": "3-4", "input": "30 pretzels are packed into bags of 6. How many bags do you get?", "target": "30 / 6"}
+{"grade": "3-4", "input": "One lap lasts 3 minutes. How long do 3 laps last?", "target": "3 * 3"}
+{"grade": "3-4", "input": "A library has 7 shelves with 15 books each. How many books are there in total?", "target": "7 * 15"}
+{"grade": "3-4", "input": "Marco pays for 2 tickets at 9 euros each. How much does he pay altogether?", "target": "2 * 9"}
+{"grade": "3-4", "input": "A pool is 25 m long. How many meters is that if you swim 8 laps?", "target": "8 * 25"}
+{"grade": "3-4", "input": "A group of 24 children goes to the park. 3 stay in the car. How many get out?", "target": "24 - 3"}
+{"grade": "3-4", "input": "A timer ticks 60 seconds a minute. How many seconds are 7 minutes?", "target": "7 * 60"}
+{"grade": "3-4", "input": "There are 6 apples on one plate. On 3 more plates there is the same number. How many in total?", "target": "6 * 4"}
+{"grade": "3-4", "input": "A ball costs 5 euros and a racket 12 euros. How much for both together?", "target": "5 + 12"}
+{"grade": "3-4", "input": "A car drives 30 km in an hour. How far does it go in 5 hours?", "target": "5 * 30"}
+{"grade": "3-4", "input": "A gardener plants 18 seedlings. 7 die. How many still grow?", "target": "18 - 7"}
+{"grade": "3-4", "input": "A folder holds 12 sheets. How many sheets are in 6 folders?", "target": "6 * 12"}
+{"grade": "3-4", "input": "A bag contains 30 chips. 4 friends share them fairly. How many per friend?", "target": "30 / 4"}
+{"grade": "3-4", "input": "A bicycle has 2 wheels. How many wheels do 14 bicycle bikes have?", "target": "14 * 2"}
+{"grade": "3-4", "input": "Kle counts 45 stars. Then he sees 29 more. How many does he see altogether?", "target": "45 + 29"}
+{"grade": "3-4", "input": "A cake weighs 3 kg and is cut into 4 equal parts. How heavy is one part?", "target": "3 / 4"}
+{"grade": "3-4", "input": "A lamp has 5 levels and each level has 3 lights. How many lights are there?", "target": "5 * 3"}
+{"grade": "3-4", "input": "There are 34 birds on a tree. 16 fly away. How many stay?", "target": "34 - 16"}
+{"grade": "3-4", "input": "A window is 1 m wide. If a row has 15 such windows, how long is the row?", "target": "15 * 1"}
+{"grade": "3-4", "input": "A bakery bakes 4 big trays with 12 rolls each. How many rolls are there?", "target": "4 * 12"}
+{"grade": "3-4", "input": "Lina has 8 euros and then saves 2 euros a week for 30 weeks. How much has she saved in total?", "target": "8 + 30 * 2"}
+{"grade": "3-4", "input": "A sheep has 4 legs. How many legs do 9 sheep have?", "target": "9 * 4"}
+{"grade": "3-4", "input": "A car covers 240 km in 4 hours. How many km per hour is that?", "target": "240 / 4"}
+{"grade": "3-4", "input": "Jack has 3 pockets with 5 euros in each. How many euros does he have?", "target": "3 * 5"}
+{"grade": "3-4", "input": "A dragon has 4 legs. How many legs do 12 dragons have?", "target": "12 * 4"}
+{"grade": "3-4", "input": "A school bus has 21 seats. 39 students want to ride. How many are missing?", "target": "39 - 21"}
+{"grade": "3-4", "input": "One branch has 9 flowers and the other has 7. How many in total?", "target": "9 + 7"}
+{"grade": "3-4", "input": "Class 3a has 12 boys and 13 girls. How many children are there?", "target": "12 + 13"}
+{"grade": "3-4", "input": "A nest holds 6 eggs. How many eggs are in 4 nests?", "target": "4 * 6"}
+{"grade": "3-4", "input": "An eraser costs 3 cents. How much do 10 erasers cost?", "target": "10 * 3"}
+{"grade": "3-4", "input": "A plant grows 2 cm a week. How much in 7 weeks?", "target": "7 * 2"}
+{"grade": "3-4", "input": "There are 19 cars in the parking lot. 8 drive away. How many stay?", "target": "19 - 8"}
+{"grade": "3-4", "input": "One cake has 10 candles, another has 15. How many together?", "target": "10 + 15"}
+{"grade": "3-4", "input": "A small truck carries 40 boxes and a big one 20. How many together?", "target": "40 + 20"}
+{"grade": "3-4", "input": "Each class brings 7 chairs to the hall. 5 classes bring chairs. How many in total?", "target": "5 * 7"}
+{"grade": "3-4", "input": "A headstand lasts 8 seconds. How long with 5 headstands?", "target": "5 * 8"}
+{"grade": "3-4", "input": "Milk comes in 6 jugs of 1 litre each. How many litres of milk?", "target": "6 * 1"}
+{"grade": "3-4", "input": "A worm trail: 14 worms today and 11 yesterday. How many were seen altogether?", "target": "14 + 11"}
+{"grade": "3-4", "input": "A plane flies for 2 hours at 500 km per hour. How far?", "target": "2 * 500"}
+{"grade": "3-4", "input": "One shell weighs 4 g. How much do 7 shells weigh?", "target": "7 * 4"}
+{"grade": "3-4", "input": "Three cars each have 4 tyres. How many tyres is that altogether?", "target": "3 * 4"}
+{"grade": "3-4", "input": "Basket 1 holds 17 apples and basket 2 holds 9. How many in total?", "target": "17 + 9"}
+{"grade": "3-4", "input": "A child has 60 bottle caps and gets 35 more. How many does it have?", "target": "60 + 35"}
+{"grade": "3-4", "input": "A teacher has 72 pencils and puts 6 on each desk. How many desks?", "target": "72 / 6"}
+{"grade": "3-4", "input": "A tower has 10 floors with 8 windows each. How many windows?", "target": "10 * 8"}
+{"grade": "3-4", "input": "A baker sells 12 pretzels in the morning and 9 in the afternoon. How many more in the morning?", "target": "12 - 9"}
+{"grade": "3-4", "input": "Four friends buy a present for 20 euros. How much does each pay?", "target": "20 / 4"}
+{"grade": "3-4", "input": "A fence has 5 posts on each of 4 sides. How many posts?", "target": "5 * 4"}
+{"grade": "3-4", "input": "The sun shines 6 hours on Saturday and 7 on Sunday. How many together?", "target": "6 + 7"}
+{"grade": "3-4", "input": "An ice cube has 6 faces. How many faces do 10 cubes have?", "target": "6 * 10"}
+{"grade": "3-4", "input": "Deck 1 has 54 cards and deck 2 has 29. How many fewer cards are in deck 2?", "target": "54 - 29"}
+{"grade": "3-4", "input": "A living room has 4 walls. On each wall hang 3 pictures. How many pictures?", "target": "4 * 3"}
+{"grade": "3-4", "input": "A stamp costs 2 euros. How much do 3 stamps cost?", "target": "3 * 2"}
+{"grade": "3-4", "input": "12 children are in the garden. 5 of them are on the swing. How many are not?", "target": "12 - 5"}
+{"grade": "3-4", "input": "A small box has 4 animal cards, a red one? One packet has 4 yellow, 5 green and 6 blue stickers. How many stickers in all?", "target": "4 + 5 + 6"}
+{"grade": "3-4", "input": "A beach ball costs 7 euros. How much do 5 beach balls cost?", "target": "5 * 7"}
+{"grade": "3-4", "input": "In a gym 12 people each run for 5 minutes. How many minutes in total?", "target": "12 * 5"}
+{"grade": "3-4", "input": "A child reads 8 pages on Monday and 14 on Tuesday. How many in total?", "target": "8 + 14"}
+{"grade": "3-4", "input": "The fridge holds 24 yogurts and you take out 9. How many are left?", "target": "24 - 9"}
+{"grade": "3-4", "input": "A dog eats 2 bowls of food each day. How many in 7 days?", "target": "7 * 2"}
+{"grade": "3-4", "input": "An umbrella costs 4 euros and a raincoat costs 3 times as much. How much is the raincoat?", "target": "4 * 3"}
+{"grade": "3-4", "input": "A treasure map shows 13 treasures. The pirate finds 9. How many are missing?", "target": "13 - 9"}
+{"grade": "3-4", "input": "A boy has 4 coins worth 5 cents each. How many cents does he have?", "target": "4 * 5"}
+{"grade": "3-4", "input": "At a tournament there are 6 teams with 9 players each. How many players?", "target": "6 * 9"}
+{"grade": "3-4", "input": "A tree drops 48 leaves in autumn; 17 blow away. How many fall to the ground?", "target": "48 - 17"}
+{"grade": "3-4", "input": "One pill weighs 1 gram. How much do 9 pills weigh?", "target": "9 * 1"}
+{"grade": "3-4", "input": "She counts 27 friendly dogs and her brother counts 11. How many altogether?", "target": "27 + 11"}
+{"grade": "3-4", "input": "A TV is on for 5 hours a day. How many hours in 3 days?", "target": "5 * 3"}
+{"grade": "3-4", "input": "Now there are 16 birds sitting on the fence, 9 fly off. How many are left?", "target": "16 - 9"}
+{"grade": "3-4", "input": "A recipe needs 12 eggs and you already have 9. How many more do you need?", "target": "12 - 5"}
+{"grade": "3-4", "input": "9 pencils cost 9 cents altogether. How much does one pencil cost?", "target": "9 / 9"}
+{"grade": "3-4", "input": "A tower has 6 layers with 4 blocks per layer. How many blocks?", "target": "6 * 4"}
+{"grade": "3-4", "input": "One string is 7 m long, another is 3 m shorter. How long is the second string?", "target": "7 - 3"}
+{"grade": "3-4", "input": "Roller-skating takes 15 minutes to get there and 15 back. How many minutes in total?", "target": "15 + 15"}
+{"grade": "3-4", "input": "A hedgehog collects 6 berries a day. How many in 4 days?", "target": "6 * 4"}
+{"grade": "3-4", "input": "The class has 30 stickers. 19 are already used. How many are left?", "target": "30 - 19"}
+{"grade": "3-4", "input": "A hare makes 7 jumps of 3 m each. How far does it jump?", "target": "7 * 3"}
+{"grade": "3-4", "input": "A bicycle needs 2 wheels. How many for 10 bicycles?", "target": "10 * 2"}
+{"grade": "3-4", "input": "There are 36 magnets and 6 children share them equally. How many per child?", "target": "36 / 6"}
+{"grade": "3-4", "input": "There are 6 geese in front and 4 behind. How many geese altogether?", "target": "6 + 4"}
+{"grade": "3-4", "input": "A classroom has 11 kids by 9 and 5 kids join later. Wait: 11 kids are present and 5 more come. How many children are there now?", "target": "11 + 5"}
+{"grade": "3-4", "input": "A photo album has 6 pages with 4 photos on each. How many photos?", "target": "6 * 4"}
+{"grade": "3-4", "input": "The stair to the tower has 3 sections of 10 steps each. How many steps?", "target": "3 * 10"}
+{"grade": "3-4", "input": "A sticker sheet has 25 stickers. You hand 7 of them to friends. How many are left?", "target": "25 - 7"}
+{"grade": "3-4", "input": "A tractor drives 6 km every hour for 4 hours. How many kilometres?", "target": "4 * 6"}
+{"grade": "3-4", "input": "A child has 3 chocolate bars, buys 4 more and eats 2. How many are left?", "target": "3 + 4 - 2"}
+{"grade": "3-4", "input": "A shuttle bus drives 5 rounds, each round 6 km. How many kilometres?", "target": "5 * 6"}
+{"grade": "3-4", "input": "A girl watches TV for 30 minutes and her brother 50. How many minutes together?", "target": "30 + 50"}
+{"grade": "3-4", "input": "A schoolbag has 4 large pockets. How many pockets in 5 schoolbags?", "target": "4 * 5"}
+{"grade": "3-4", "input": "A dog chases a ball 8 times for 3 minutes each. How many minutes?", "target": "8 * 3"}
+{"grade": "3-4", "input": "There are 50 grapes in a bunch, 19 are eaten. How many are left?", "target": "50 - 19"}
+{"grade": "3-4", "input": "A toy plane has 2 wings. How many wings do 9 toy planes have?", "target": "9 * 2"}
+{"grade": "3-4", "input": "Two lemonade stands sell 18 and 5 cups. How many cups in total?", "target": "18 + 5"}
+{"grade": "3-4", "input": "A box holds 64 cubes arranged in 8 equal rows. How many cubes in each row?", "target": "64 / 8"}
+{"grade": "3-4", "input": "One swimmer does 15 laps, the other 12. How many more laps does the first one do?", "target": "15 - 12"}
+{"grade": "3-4", "input": "A colouring book has 100 dots. You connect 35. How many are still blank?", "target": "100 - 35"}
+{"grade": "3-4", "input": "In 3 vegetable patches grow 6 carrots each. How many carrots?", "target": "3 * 6"}
+{"grade": "3-4", "input": "A bird drinks 6 ml of water a day. How much in 5 days?", "target": "5 * 6"}
+{"grade": "3-4", "input": "One aquarium holds 9 fish and another 8. How many fish altogether?", "target": "9 + 8"}
+{"grade": "3-4", "input": "A brick castle needs 28 red and 14 blue bricks. How many bricks in total?", "target": "28 + 14"}
+{"grade": "3-4", "input": "A week has 7 days. How many days are 12 weeks?", "target": "7 * 12"}
+{"grade": "3-4", "input": "Out of 25 swimmers, 4 wear red caps. How many wear other colours?", "target": "25 - 4"}
+{"grade": "3-4", "input": "A drum beat: 30 beats in 5 seconds. How many beats per second?", "target": "30 / 5"}
+{"grade": "3-4", "input": "One unicorn has 1 horn. How many horns do 9 unicorns have?", "target": "9 * 1"}
+{"grade": "3-4", "input": "Of 11 elephants, 6 are in the water. How many are on land?", "target": "11 - 6"}
+{"grade": "3-4", "input": "A poster is made of 8 strips with 2 pictures each. How many pictures?", "target": "8 * 2"}
+{"grade": "3-4", "input": "A butterfly has 2 wings. How many wings do 8 butterflies have?", "target": "8 * 2"}
+{"grade": "3-4", "input": "An ice cream ball costs 45 cents. How much for 3 balls?", "target": "3 * 45"}
+{"grade": "3-4", "input": "There are 5 maths lessons in a school week. How many in 4 weeks?", "target": "5 * 4"}
+{"grade": "3-4", "input": "A choir has 24 singers, 9 of them children. How many adults?", "target": "24 - 9"}
+{"grade": "3-4", "input": "A jogger runs 6 km and then walks 2 km. How many kilometres altogether?", "target": "6 + 2"}
+{"grade": "3-4", "input": "A box with 24 pralines is shared by 6 people. How many each?", "target": "24 / 6"}
+{"grade": "3-4", "input": "A child eats 3 portions of fruit a day. How many in 7 days?", "target": "3 * 7"}
+{"grade": "3-4", "input": "Each compass has 4 directions. How many directions do 9 compasses show in total? (Each shows 4.)", "target": "9 * 4"}
+{"grade": "3-4", "input": "A snail climbs 40 cm in 5 minutes. How many cm per minute?", "target": "40 / 5"}
+{"grade": "3-4", "input": "A book has 28 pages. You read 12 of them. How many pages are left to read?", "target": "28 - 12"}
+{"grade": "3-4", "input": "On 4 swings, 2 children sit on each. How many children in total?", "target": "4 * 2"}
+{"grade": "3-4", "input": "An Easter basket contains 7 chocolate eggs and 12 real eggs. How many eggs together?", "target": "7 + 12"}
+{"grade": "3-4", "input": "A ceiling fan has 3 blades. How many blades do 8 fans have?", "target": "8 * 3"}
+{"grade": "3-4", "input": "One child counts 34 stars, another 21. How many more does the first see?", "target": "34 - 21"}
+{"grade": "3-4", "input": "6 packets contain 3 oranges each. How many oranges in total?", "target": "6 * 3"}
+{"grade": "3-4", "input": "A street light burns for 8 hours each night. How many hours in 4 nights?", "target": "8 * 4"}
+{"grade": "3-4", "input": "A wheel turns 10 times per minute. How many times in 6 minutes?", "target": "10 * 6"}
+{"grade": "3-4", "input": "A house has 6 doors. How many handles does it have if every door has 1?", "target": "6 * 1"}
+{"grade": "3-4", "input": "Three dice have 6 sides each. How many sides together?", "target": "3 * 6"}
+{"grade": "3-4", "input": "You find 35 pebbles and your friend finds 43. How many more does your friend have?", "target": "43 - 35"}
+{"grade": "3-4", "input": "A playground has 4 climbing frames. How many climbing frames in 2 playgrounds?", "target": "2 * 4"}
+{"grade": "3-4", "input": "A goldfish gets 3 crumbs of food a day. How many in 6 days?", "target": "6 * 3"}
+{"grade": "3-4", "input": "45 people sit on a bus and 5 have to stand. How many people are on the bus in total?", "target": "45 + 5"}
+{"grade": "3-4", "input": "A sticker sheet has 80 stickers. How many stickers do 3 sheets have?", "target": "3 * 80"}
+{"grade": "3-4", "input": "On a sports day there are 8 relays with 4 runners each. How many runners?", "target": "8 * 4"}
+{"grade": "3-4", "input": "A ball rolls 3 m in one second. How far in 7 seconds?", "target": "7 * 3"}
+{"grade": "5-6", "input": "Mom pours 1/2 litre of milk and 1/4 litre of water into a pot. How much liquid is in the pot?", "target": "1/2 + 1/4"}
+{"grade": "5-6", "input": "3/4 of a pizza is left over. Mia eats another 1/4 of it. How much pizza is left?", "target": "3/4 - 1/4"}
+{"grade": "5-6", "input": "Half of 2/3 of a cake belongs to Uncle Tom. What fraction of the cake is that?", "target": "1/2 * 2/3"}
+{"grade": "5-6", "input": "1/2 litre of juice is poured into bottles of 1/8 litre each. How many bottles are needed?", "target": "1/2 / 1/8"}
+{"grade": "5-6", "input": "Lisa buys 1.5 kg of apples and 0.75 kg of pears. How much fruit does she buy altogether?", "target": "1.5 + 0.75"}
+{"grade": "5-6", "input": "A sweater costs 40 euros. During the sale there is 25% off. How many euros do you save?", "target": "40 * 0.25"}
+{"grade": "5-6", "input": "In a class of 24 children, 50% wear sports clothes. How many children is that?", "target": "24 * 0.5"}
+{"grade": "5-6", "input": "The temperatures on three days are 20, 22 and 24 degrees. What is the average temperature?", "target": "(20 + 22 + 24) / 3"}
+{"grade": "5-6", "input": "Tim's grades are 2, 3, 2 and 4. What is his average?", "target": "(2 + 3 + 2 + 4) / 4"}
+{"grade": "5-6", "input": "A garden is 12 m long and 8 m wide. What is the area of the garden?", "target": "12 * 8"}
+{"grade": "5-6", "input": "A square sheet of paper has a side length of 7 cm. What is its area?", "target": "7^2"}
+{"grade": "5-6", "input": "A triangle has a base of 10 cm and a height of 6 cm. What is its area?", "target": "(10 * 6) / 2"}
+{"grade": "5-6", "input": "How many centimetres are 2.5 m?", "target": "2.5 * 100"}
+{"grade": "5-6", "input": "How many grams are 3 kg?", "target": "3 * 1000"}
+{"grade": "5-6", "input": "When baking, 5/2 kg of flour and 5/4 kg of sugar are used. How much ingredient is that together?", "target": "5/2 + 5/4"}
+{"grade": "5-6", "input": "A phone costs 500 euros. The price increases by 10%. How much does it cost afterwards?", "target": "500 * 1.1"}
+{"grade": "5-6", "input": "What is 20% of 150 euros?", "target": "150 * 0.2"}
+{"grade": "5-6", "input": "A 2.4 m long ribbon is shortened by 1.05 m. How long is it afterwards?", "target": "2.4 - 1.05"}
+{"grade": "5-6", "input": "A hidden number plus 7 gives 15. What is the number?", "target": "x + 7 = 15"}
+{"grade": "5-6", "input": "Twice a number minus 3 is 9. What is the number?", "target": "2x - 3 = 9"}
+{"grade": "5-6", "input": "A box is 20 cm long, 10 cm wide and 5 cm high. What is its volume?", "target": "20 * 10 * 5"}
+{"grade": "5-6", "input": "120 euros are split between two children in the ratio 2 : 1. How much does the older child get?", "target": "120 * 2/3"}
+{"grade": "5-6", "input": "A car drives 90 km in 2 hours. What is its average speed?", "target": "90 / 2"}
+{"grade": "5-6", "input": "Mrs Huber buys 3 kg of potatoes at 2 euros per kg and 1 kg of onions at 3 euros. How much does she have to pay?", "target": "3 * 2 + 1 * 3"}
+{"grade": "5-6", "input": "A barrel holds 60 litres. After bottling, 23 litres are still inside. How many litres were bottled?", "target": "60 - 23"}
+{"grade": "5-6", "input": "A pack has 6 rows with 8 stickers each. How many stickers are in the pack?", "target": "6 * 8"}
+{"grade": "5-6", "input": "A T-shirt costs 12 euros after a 50% discount. What was the original price?", "target": "0.5 * x = 12"}
+{"grade": "5-6", "input": "126 pages are split equally into 6 chapters. How many pages does each chapter have?", "target": "126 / 6"}
+{"grade": "5-6", "input": "An equilateral triangle has a side length of 9 cm. What is its perimeter?", "target": "3 * 9"}
+{"grade": "5-6", "input": "Ben has 3.25 euros in pocket money and gets 1.75 euros more. How much money does he have now?", "target": "3.25 + 1.75"}
+{"grade": "5-6", "input": "How much is 2/3 of 18?", "target": "2/3 * 18"}
+{"grade": "5-6", "input": "One litre of juice costs 80 cents. How much do 1.5 litres cost?", "target": "1.5 * 80"}
+{"grade": "5-6", "input": "How much is half of 3/4?", "target": "1/2 * 3/4"}
+{"grade": "5-6", "input": "Add 1/3 and 1/6.", "target": "1/3 + 1/6"}
+{"grade": "5-6", "input": "Calculate 5/6 minus 1/2.", "target": "5/6 - 1/2"}
+{"grade": "5-6", "input": "The pot contains 3/4 litre of soup and 1/2 litre of water. How much liquid is that together?", "target": "3/4 + 1/2"}
+{"grade": "5-6", "input": "Calculate 2.4 times 3.", "target": "2.4 * 3"}
+{"grade": "5-6", "input": "How much is 0.25 of 200?", "target": "0.25 * 200"}
+{"grade": "5-6", "input": "How much is 15% of 80 euros?", "target": "80 * 0.15"}
+{"grade": "5-6", "input": "A price of 120 euros gets a 20% discount. How many euros of discount?", "target": "120 * 0.2"}
+{"grade": "5-6", "input": "An item costs 120 euros, plus 19% VAT. How many euros of tax?", "target": "120 * 0.19"}
+{"grade": "5-6", "input": "The average of 5, 7 and 9.", "target": "(5 + 7 + 9) / 3"}
+{"grade": "5-6", "input": "The average of 1.5, 2.5 and 3.5.", "target": "(1.5 + 2.5 + 3.5) / 3"}
+{"grade": "5-6", "input": "A rectangle is 14 m long and 6 m wide. What is its area?", "target": "14 * 6"}
+{"grade": "5-6", "input": "A square has a side length of 16 cm. What is its area?", "target": "11^2"}
+{"grade": "5-6", "input": "A triangle has a base of 15 cm and a height of 8 cm. What is its area?", "target": "15 * 8 / 2"}
+{"grade": "5-6", "input": "A rectangle is 7 m long and 4 m wide. What is its perimeter?", "target": "2 * (7 + 4)"}
+{"grade": "5-6", "input": "A cuboid is 3, 4 and 5 cm long. What is its volume?", "target": "3 * 4 * 5"}
+{"grade": "5-6", "input": "How many grams does 1.2 kg have?", "target": "1.2 * 1000"}
+{"grade": "5-6", "input": "How many kilometres are 2500 m?", "target": "2500 / 1000"}
+{"grade": "5-6", "input": "How many minutes are 2 hours and 5 minutes?", "target": "2 * 60 + 5"}
+{"grade": "5-6", "input": "A number divided by 5 gives 12. What is the number?", "target": "x / 5 = 12"}
+{"grade": "5-6", "input": "Four times a number is 36. What is the number?", "target": "4x = 36"}
+{"grade": "5-6", "input": "A number plus half the number gives 15. What is the number?", "target": "x + 1/2 x = 15"}
+{"grade": "5-6", "input": "3/4 kg of apples cost 6 euros. How much does 1 kg cost?", "target": "6 / (3/4)"}
+{"grade": "5-6", "input": "2/5 of a cake has been eaten. How much cake is left?", "target": "1 - 2/5"}
+{"grade": "5-6", "input": "Calculate 1/4 plus 3/8.", "target": "1/4 + 3/8"}
+{"grade": "5-6", "input": "Add 2.5 and 3.75.", "target": "2.5 + 3.75"}
+{"grade": "5-6", "input": "Calculate 100 minus 4.5.", "target": "100 - 4.5"}
+{"grade": "5-6", "input": "Calculate 3.2 times 10.", "target": "3.2 * 10"}
+{"grade": "5-6", "input": "How much is 75% of 240?", "target": "240 * 0.75"}
+{"grade": "5-6", "input": "There is a 40% discount on 35 euros. How many euros of discount?", "target": "35 * 0.4"}
+{"grade": "5-6", "input": "The average of 12, 14, 16 and 18.", "target": "(12 + 14 + 16 + 18) / 4"}
+{"grade": "5-6", "input": "5 notebooks cost 2 euros each and 3 pencils cost 1 euro each. How much does everything cost together?", "target": "5 * 2 + 3 * 1"}
+{"grade": "5-6", "input": "A trapezoid has parallel sides of 10 cm and 6 cm and a height of 4 cm. What is its area?", "target": "(10 + 6) * 4 / 2"}
+{"grade": "5-6", "input": "A parallelogram has a base of 12 cm and a height of 5 cm. What is its area?", "target": "12 * 5"}
+{"grade": "5-6", "input": "A cube has an edge length of 6 cm. What is its volume?", "target": "6^3"}
+{"grade": "5-6", "input": "How many kilograms are 250 g?", "target": "250 / 1000"}
+{"grade": "5-6", "input": "How many minutes are 1.5 hours?", "target": "1.5 * 60"}
+{"grade": "5-6", "input": "A car drives 90 km in 1.5 hours. What is its average speed?", "target": "90 / 1.5"}
+{"grade": "5-6", "input": "Divide 12.5 euros by 5.", "target": "12.5 / 5"}
+{"grade": "5-6", "input": "Half of a number is 8. What is the number?", "target": "x / 2 = 8"}
+{"grade": "5-6", "input": "A number plus 3.5 gives 10. What is the number?", "target": "x + 3.5 = 10"}
+{"grade": "5-6", "input": "Three times a number minus 2 gives 13. What is the number?", "target": "3x - 2 = 13"}
+{"grade": "5-6", "input": "Calculate 2/5 plus 3/10.", "target": "2/5 + 3/10"}
+{"grade": "5-6", "input": "Calculate 3/4 times 2/3.", "target": "3/4 * 2/3"}
+{"grade": "5-6", "input": "Calculate 5/6 divided by 1/3.", "target": "5/6 / 1/3"}
+{"grade": "5-6", "input": "Divide 4.8 by 6.", "target": "4.8 / 6"}
+{"grade": "5-6", "input": "How much is 5% of 400?", "target": "400 * 0.05"}
+{"grade": "5-6", "input": "Half a pizza has 3 slices. How many slices does a whole pizza have?", "target": "3 * 2"}
+{"grade": "5-6", "input": "Calculate 2/5 plus 1/4.", "target": "2/5 + 1/4"}
+{"grade": "5-6", "input": "Calculate 3/4 minus 1/6.", "target": "3/4 - 1/6"}
+{"grade": "5-6", "input": "How much is 9 times 1/3?", "target": "9 * 1/3"}
+{"grade": "5-6", "input": "Calculate 2/7 divided by 4/7.", "target": "2/7 / 4/7"}
+{"grade": "5-6", "input": "How much is 3/10 of 50?", "target": "3/10 * 50"}
+{"grade": "5-6", "input": "Calculate 0.4 plus 0.35.", "target": "0.4 + 0.35"}
+{"grade": "5-6", "input": "Calculate 1.8 minus 0.55.", "target": "1.8 - 0.55"}
+{"grade": "5-6", "input": "Calculate 2.25 times 4.", "target": "2.25 * 4"}
+{"grade": "5-6", "input": "How much is 30% of 10 euros?", "target": "10 * 0.3"}
+{"grade": "5-6", "input": "How much is 12.5% of 200?", "target": "200 * 0.125"}
+{"grade": "5-6", "input": "A price of 80 euros is reduced by 30%. How much does it cost afterwards?", "target": "80 * 0.7"}
+{"grade": "5-6", "input": "The average of 3, 4, 5, 6 and 7.", "target": "(3 + 4 + 5 + 6 + 7) / 5"}
+{"grade": "5-6", "input": "A triangle has a base of 12 cm and a height of 6 cm. What is its area?", "target": "12 * 6 / 2"}
+{"grade": "5-6", "input": "A square has a side length of 13 cm. What is its perimeter?", "target": "4 * 13"}
+{"grade": "5-6", "input": "A cuboid is 5 cm long, 7 cm wide and 2 cm high. What is its volume?", "target": "5 * 7 * 2"}
+{"grade": "5-6", "input": "How many grams does 3.7 kg have?", "target": "3.7 * 1000"}
+{"grade": "5-6", "input": "How many minutes are 0.75 hours?", "target": "0.75 * 60"}
+{"grade": "5-6", "input": "Calculate 100 minus 50.5.", "target": "100 - 50.5"}
+{"grade": "5-6", "input": "A number minus 4 gives 11. What is the number?", "target": "x - 4 = 11"}
+{"grade": "5-6", "input": "Six times a number is 42. What is the number?", "target": "6x = 42"}
+{"grade": "5-6", "input": "Half of a number minus 3 gives 4. What is the number?", "target": "x/2 - 3 = 4"}
+{"grade": "5-6", "input": "Take the difference of 10 and 2 and multiply it by 3.", "target": "(10 - 2) * 3"}
+{"grade": "5-6", "input": "Divide the product of 8 and 4 by 2.", "target": "8 * 4 / 2"}
+{"grade": "5-6", "input": "The price rises from 40 to 65 euros. By how many euros did it rise?", "target": "65 - 40"}
+{"grade": "5-6", "input": "Two bottles each contain 1.25 litres. How many litres are there in total?", "target": "1.25 * 2"}
+{"grade": "5-6", "input": "Calculate 1/2 times 1/2 times 1/2.", "target": "1/2 * 1/2 * 1/2"}
+{"grade": "5-6", "input": "Calculate 5/8 plus 3/8.", "target": "5/8 + 3/8"}
+{"grade": "5-6", "input": "Calculate 7/9 minus 2/9.", "target": "7/9 - 2/9"}
+{"grade": "5-6", "input": "Calculate 0.2 times 0.3.", "target": "0.2 * 0.3"}
+{"grade": "5-6", "input": "Calculate 0.5 divided by 0.1.", "target": "0.5 / 0.1"}
+{"grade": "5-6", "input": "How much is 60% of 25?", "target": "25 * 0.6"}
+{"grade": "5-6", "input": "A shelf has 4 compartments, each 1.2 m wide. How wide is the shelf?", "target": "4 * 1.2"}
+{"grade": "5-6", "input": "The way to school is 650 m long. How long is the way there and back?", "target": "650 * 2"}
+{"grade": "5-6", "input": "How many days do 8 weeks have?", "target": "8 * 7"}
+{"grade": "5-6", "input": "One litre of juice costs 80 cents. How much do 3.5 litres cost?", "target": "3.5 * 0.8"}
+{"grade": "5-6", "input": "The average of 100, 200 and 300.", "target": "(100 + 200 + 300) / 3"}
+{"grade": "5-6", "input": "How much is 2/3 of 21?", "target": "2/3 * 21"}
+{"grade": "5-6", "input": "How many minutes are 3/4 of an hour?", "target": "3/4 * 60"}
+{"grade": "5-6", "input": "How many minutes are 1/5 of an hour?", "target": "1/5 * 60"}
+{"grade": "5-6", "input": "The price drops from 45 to 36 euros. By how many euros is it less?", "target": "45 - 36"}
+{"grade": "5-6", "input": "4 T-shirts cost 12 euros each plus 5 euros shipping. How much does everything cost together?", "target": "4 * 12 + 5"}
+{"grade": "5-6", "input": "How much is 2/3 of 24?", "target": "2/3 * 24"}
+{"grade": "5-6", "input": "Divide 9.99 by 3.", "target": "9.99 / 3"}
+{"grade": "5-6", "input": "What percentage is 4 out of 5?", "target": "4 / 5 * 100"}
+{"grade": "5-6", "input": "Calculate 1.25 plus 2.5.", "target": "1.25 + 2.5"}
+{"grade": "5-6", "input": "What is five times 3.2?", "target": "5 * 3.2"}
+{"grade": "5-6", "input": "A number minus 7 is 33. What is the number?", "target": "x - 7 = 33"}
+{"grade": "5-6", "input": "Eight times a number is 96. What is the number?", "target": "8x = 96"}
+{"grade": "5-6", "input": "Half of a number plus 6 is 14. What is the number?", "target": "x / 2 + 6 = 14"}
+{"grade": "5-6", "input": "Calculate 4.8 divided by 0.8.", "target": "4.8 / 0.8"}
+{"grade": "5-6", "input": "A rectangle is 12 cm long and 5 cm wide. What is its area?", "target": "12 * 5"}
+{"grade": "5-6", "input": "3/4 of the 24 pupils handed in their homework. How many is that?", "target": "3/4 * 24"}
+{"grade": "5-6", "input": "A book costs 12 euros and you get 15 percent off. How much is the discount?", "target": "12 * 0.15"}
+{"grade": "5-6", "input": "A bottle contains 1.5 litres of juice. How many millilitres are 4 bottles?", "target": "4 * 1500"}
+{"grade": "5-6", "input": "A train travels at 90 km/h. How far does it go in 2.5 hours?", "target": "90 * 2.5"}
+{"grade": "5-6", "input": "A cube has edges of 2 cm. How big is the volume?", "target": "2^3"}
+{"grade": "5-6", "input": "A rectangle has a perimeter of 30 cm. One side is 7 cm. How long is the other side?", "target": "(30 - 14) / 2"}
+{"grade": "5-6", "input": "5 friends share 10 sandwiches fairly. How many does each get?", "target": "10 / 5"}
+{"grade": "5-6", "input": "A t-shirt costs 25 euros. After a 20% discount, how much does it cost?", "target": "25 * 0.8"}
+{"grade": "5-6", "input": "A square has a side length of 8 cm. What is the perimeter?", "target": "4 * 8"}
+{"grade": "5-6", "input": "There are 36 students. 1/4 of them are in the chess club. How many are in it?", "target": "36 / 4"}
+{"grade": "5-6", "input": "A car uses 5 litres per 100 km. How much fuel for 250 km?", "target": "250 / 100 * 5"}
+{"grade": "5-6", "input": "A cake is cut in half and each half is cut into quarters. What fraction is one piece?", "target": "1/2 / 4"}
+{"grade": "5-6", "input": "A bag of dog food weighs 3.5 kg. How much do 4 bags weigh?", "target": "4 * 3.5"}
+{"grade": "5-6", "input": "Lisa has read 2/3 of her book. The book has 120 pages. How many pages has she read?", "target": "2/3 * 120"}
+{"grade": "5-6", "input": "A path is 4.5 km long. You walk it twice. How many km?", "target": "4.5 * 2"}
+{"grade": "5-6", "input": "A pizza costs 20 euros and is shared among 4 people. How much each?", "target": "20 / 4"}
+{"grade": "5-6", "input": "A pool holds 6000 litres. How many minutes at 400 litres per minute to fill it?", "target": "6000 / 400"}
+{"grade": "5-6", "input": "There are 200 flyers. Half of them are distributed. How many are left?", "target": "200 / 2"}
+{"grade": "5-6", "input": "A chocolate bar is cut into 12 pieces and 1/6 is eaten. How many pieces are eaten?", "target": "12 / 6"}
+{"grade": "5-6", "input": "A train ticket costs 48 euros and a railcard halves it. How much money do you save?", "target": "48 * 0.5"}
+{"grade": "5-6", "input": "A bicycle must be ridden 12 km a day. How many km in 3 days?", "target": "12 * 3"}
+{"grade": "5-6", "input": "Erik has 150 euros and spends 3/4 of it. How much is left?", "target": "150 * 1/4"}
+{"grade": "5-6", "input": "A square has 5 cm side length. What is the area?", "target": "5 * 5"}
+{"grade": "5-6", "input": "Mix 2 litres of water with 0.5 litres of syrup. How much in total?", "target": "2 + 0.5"}
+{"grade": "5-6", "input": "What is one quarter of 64?", "target": "64 * 1/4"}
+{"grade": "5-6", "input": "A triangle has a base of 10 cm and a height of 6 cm. What is the area?", "target": "10 * 6 / 2"}
+{"grade": "5-6", "input": "A banana costs 30 cents and an apple 45 cents. How much do 3 bananas and 2 apples cost?", "target": "3 * 0.30 + 2 * 0.45"}
+{"grade": "5-6", "input": "Two buses with 12 seats each are needed for a trip, 5 children get sick. How many kids can ride?", "target": "2 * 12 - 5"}
+{"grade": "5-6", "input": "A pool is 25 m long. You swim 12 lengths. How many km is that?", "target": "12 * 25 / 1000"}
+{"grade": "5-6", "input": "Three brothers share 450 g of chocolate equally. How much for each?", "target": "450 / 3"}
+{"grade": "5-6", "input": "A rectangle is 15 cm long and has a height of 6 cm. What is the area?", "target": "15 * 6"}
+{"grade": "5-6", "input": "What percentage is 25 out of 200?", "target": "25 / 200 * 100"}
+{"grade": "5-6", "input": "A shirt costs 30 euros and is reduced by one third. What does it cost now?", "target": "30 * 2/3"}
+{"grade": "5-6", "input": "240 runners start a race and one eighth drops out. How many finish?", "target": "240 * 7/8"}
+{"grade": "5-6", "input": "A box is 4 cm long, 3 cm wide and 2 cm high. What is the volume?", "target": "4 * 3 * 2"}
+{"grade": "5-6", "input": "A pool fills 600 litres in 5 minutes. How many litres per minute?", "target": "600 / 5"}
+{"grade": "5-6", "input": "You buy 3 kg of apples at 2.50 euros per kg. How much does it cost?", "target": "3 * 2.5"}
+{"grade": "5-6", "input": "A train covers 150 km in 3 hours. What is its average speed?", "target": "150 / 3"}
+{"grade": "5-6", "input": "The perimeter of a square is 36 cm. How long is one side?", "target": "36 / 4"}
+{"grade": "5-6", "input": "A cake is cut into 8 pieces. 5 pieces are left. How much has been eaten?", "target": "8 - 5"}
+{"grade": "5-6", "input": "Lea has 2.75 euros and gets half as much again as a present. How much does she have?", "target": "2.75 + 2.75 * 1/2"}
+{"grade": "5-6", "input": "In a cinema 40% of the 250 seats are occupied. How many seats are free?", "target": "250 * 0.6"}
+{"grade": "5-6", "input": "A truck unloads half of its 6.4 t cargo. What is left on the truck?", "target": "6.4 * 1/2"}
+{"grade": "5-6", "input": "A swimmer needs 6 minutes for 600 m. How fast per 100 m?", "target": "6 / 6"}
+{"grade": "5-6", "input": "A school year has 40 weeks and 1/4 of them are holidays. How many holiday weeks?", "target": "40 / 4"}
+{"grade": "5-6", "input": "A rectangle has an area of 27 m² and is 9 m long. How wide is it?", "target": "27 / 9"}
+{"grade": "5-6", "input": "Calculate 6 divided by one third.", "target": "6 / 1/3"}
+{"grade": "5-6", "input": "A house has 3 floors with 5 windows each. How many windows in total?", "target": "3 * 5"}
+{"grade": "5-6", "input": "A recipe for 12 rolls has 1.5 kg flour. How much flour for 8 rolls?", "target": "1.5 / 12 * 8"}
+{"grade": "5-6", "input": "Interest: 800 euros at 3% per year. What is the interest for one year?", "target": "800 * 0.03"}
+{"grade": "5-6", "input": "A shelf has 4 levels, each a 1.5 m board. How many metres of wood?", "target": "4 * 1.5"}
+{"grade": "5-6", "input": "A circle has a radius of 5 m. What is the circumference?", "target": "2 * 3.14 * 5"}
+{"grade": "5-6", "input": "A circle has a radius of 4 cm. What is the area?", "target": "3.14 * 4^2"}
+{"grade": "5-6", "input": "A trapezoid has bases 8 cm and 4 cm and a height of 5 cm. What is the area?", "target": "(8 + 4) / 2 * 5"}
+{"grade": "5-6", "input": "A number is doubled and gives 26. What was the number?", "target": "26 / 2"}
+{"grade": "5-6", "input": "A spoon of sugar weighs 15 g. How many spoons make 75 g?", "target": "75 / 15"}
+{"grade": "5-6", "input": "The area of a square is 25 cm². How long is one side?", "target": "sqrt(25)"}
+{"grade": "5-6", "input": "Two thirds of a 12 kg watermelon are eaten. How many kg are left?", "target": "12 * 1/3"}
+{"grade": "5-6", "input": "A path is 3 km long and you walk it in 20 minutes. What is the speed in km/h?", "target": "3 / 20 * 60"}
+{"grade": "5-6", "input": "A cube has a volume of 64 cm³. How long is one edge?", "target": "64 ^ (1/3)"}
+{"grade": "5-6", "input": "A letter goes out after 24 minutes: 6 pages, each needs the same time. How long per page?", "target": "24 / 6"}
+{"grade": "5-6", "input": "Shipping costs 4.80 euros, but you get 30% off. What do you pay?", "target": "4.8 * 0.7"}
+{"grade": "5-6", "input": "You buy 3 items at 4.50 euros each and pay 1.80 shipping. How much in total?", "target": "3 * 4.5 + 1.8"}
+{"grade": "5-6", "input": "A rectangle is 5 m wide and 12 m long. What is the area?", "target": "12 * 5"}
+{"grade": "5-6", "input": "A 600 ml cup is three quarters empty? Actually 3/4 is used. How much is left?", "target": "600 * 1/4"}
+{"grade": "5-6", "input": "A break of 15 minutes, the lesson lasts 45 minutes. What percentage is the break?", "target": "15 / 45 * 100"}
+{"grade": "5-6", "input": "Ten sheets each have 8 stickers. How many stickers in total?", "target": "10 * 8"}
+{"grade": "5-6", "input": "A shower flows 10 litres per minute. How much after 6 minutes?", "target": "10 * 6"}
+{"grade": "5-6", "input": "A round trip: 6 km there and 6 km back. How many km in total?", "target": "6 + 6"}
+{"grade": "5-6", "input": "A bag weighs 1.5 kg and the box adds 0.8 kg. How much together?", "target": "1.5 + 0.8"}
+{"grade": "5-6", "input": "Sound travels 340 m in one second. How far in 4 seconds?", "target": "340 * 4"}
+{"grade": "5-6", "input": "A table top is 2 m long and 1.5 m wide. What is the area?", "target": "2 * 1.5"}
+{"grade": "5-6", "input": "Two fifths of 30 is 12. What is 4/5 of 60?", "target": "60 * 4/5"}
+{"grade": "5-6", "input": "A scale: 1.2 kg of flour plus 500 g of sugar. How many kg together?", "target": "1.2 + 0.5"}
+{"grade": "5-6", "input": "Pocket money is 18 euros a month, half is saved. How much is saved in 6 months?", "target": "18 * 1/2 * 6"}
+{"grade": "5-6", "input": "A pie weighs 0.8 kg and 25% is eaten. How many kg are left?", "target": "0.8 * 0.75"}
+{"grade": "5-6", "input": "A stack of paper is 4.5 cm high and has 90 sheets. How thick is one sheet in cm?", "target": "4.5 / 90"}
+{"grade": "5-6", "input": "A parallelogram has a base of 9 cm and a height of 5 cm. What is the area?", "target": "9 * 5"}
+{"grade": "5-6", "input": "Seven teams run 2 km each at the sports day. How many km in total?", "target": "7 * 2"}
+{"grade": "5-6", "input": "A fridge has 5 shelves with 2 bowls of fruit each. How many bowls?", "target": "5 * 2"}
+{"grade": "5-6", "input": "A child collects 12 shells per hour for 3 hours. How many shells?", "target": "12 * 3"}
+{"grade": "5-6", "input": "Two thirds of a 90 minute lesson is theory. How many minutes?", "target": "90 * 2/3"}
+{"grade": "5-6", "input": "Eight boxes of 15 kg are delivered. How many kg in total?", "target": "8 * 15"}
+{"grade": "5-6", "input": "Electrical power = voltage × current. 220 V and 0.5 A: how many watts?", "target": "220 * 0.5"}
+{"grade": "5-6", "input": "A carton with 36 eggs, one sixth broken. How many are broken?", "target": "36 / 6"}
+{"grade": "5-6", "input": "40 boards, each 12 mm thick, are stacked. How many cm high is the stack?", "target": "40 * 12 / 10"}
+{"grade": "5-6", "input": "A holiday: 21 days, one third with rain. How many dry days?", "target": "21 * 2/3"}
+{"grade": "5-6", "input": "A lamp uses 40 watts for 5 hours. How many watt-hours?", "target": "40 * 5"}
+{"grade": "5-6", "input": "Three quarters of 68 students are present. How many are present?", "target": "68 * 3/4"}
+{"grade": "5-6", "input": "One storey is 92 m long. Two storeys?", "target": "92 * 2"}
+{"grade": "5-6", "input": "Four bottles contain 0.25 L each. How many litres in total?", "target": "4 * 0.25"}
+{"grade": "5-6", "input": "Six cats need 2.5 kg of food a month. How much together?", "target": "6 * 2.5"}
+{"grade": "5-6", "input": "You save 15 % on a 1600 euro vacuum. How much do you save?", "target": "1600 * 0.15"}
+{"grade": "5-6", "input": "A class has 27 students present, which is 9/10 of the class. How many students are absent?", "target": "27 / (9/10) - 27"}
+{"grade": "5-6", "input": "A rectangle with sides 12 and 6. What is the area?", "target": "12 * 6"}
+{"grade": "5-6", "input": "A price of 64 euros is reduced by one eighth. How much is the discount?", "target": "64 / 8"}
+{"grade": "5-6", "input": "A basket holds 24 eggs and you take out 8. How many are left?", "target": "24 - 8"}
+{"grade": "5-6", "input": "You buy a book for 8 euros, a pencil for 0.5 and a CD for 12. How much in total?", "target": "8 + 0.5 + 12"}
+{"grade": "5-6", "input": "60 people are asked, 12 prefer blue. What percentage?", "target": "12 / 60 * 100"}
+{"grade": "5-6", "input": "A plane flies 800 km/h for 2.5 hours. How far does it go?", "target": "800 * 2.5"}
+{"grade": "5-6", "input": "Monthly salary 1800 euros, rent 20 %. How much rent?", "target": "1800 * 0.2"}
+{"grade": "5-6", "input": "A race track is 4 km long. Five laps. How many metres?", "target": "4 * 5 * 1000"}
+{"grade": "5-6", "input": "Four friends share 72 euros for tickets. How much per person?", "target": "72 / 4"}
+{"grade": "5-6", "input": "A triangle has a base of 4 cm and a height of 6 cm. What is the area?", "target": "4 * 6 / 2"}
+{"grade": "5-6", "input": "A litre of fuel costs 1.80 euros. How much do 3.5 litres cost?", "target": "3.5 * 1.8"}
+{"grade": "5-6", "input": "A recipe uses 500 g of flour, you use 375 g. What percentage is that?", "target": "375 / 500 * 100"}
+{"grade": "5-6", "input": "A high-speed train goes 300 km/h for 40 minutes. How far does it travel?", "target": "300 * 2/3"}
+{"grade": "5-6", "input": "On a farm, 12 hens lay 5 eggs each per week. How many eggs is that per week?", "target": "12 * 5"}
+{"grade": "5-6", "input": "A wall is 2 m high and 6 m wide. How many square metres?", "target": "2 * 6"}
+{"grade": "5-6", "input": "Six bags of 5 kg each plus four bags of 8 kg. How many kg in total?", "target": "6 * 5 + 4 * 8"}
+{"grade": "5-6", "input": "A basket has 350 balls and one quarter is handed out. How many?", "target": "350 * 1/4"}
+{"grade": "5-6", "input": "A sprinter covers 100 m in 10 seconds. How many metres per second?", "target": "100 / 10"}
+{"grade": "5-6", "input": "A garden is 20 m by 12 m and one quarter is a pond. What is the pond area?", "target": "20 * 12 * 1/4"}
+{"grade": "5-6", "input": "Buy 3 drinks at 2.40 euros and 2 snacks at 1.50. How much together?", "target": "3 * 2.4 + 2 * 1.5"}
+{"grade": "5-6", "input": "A bus needs 45 minutes for 90 km. What is its speed in km/h?", "target": "90 / 0.75"}
+{"grade": "5-6", "input": "Out of 80 cars, 16 are red. What fraction is red?", "target": "16 / 80"}
+{"grade": "5-6", "input": "How much is one eighth of 480?", "target": "480 / 8"}
+{"grade": "5-6", "input": "From 1.5 kg of meat, four fifths becomes minced meat. How many kg?", "target": "1.5 * 4/5"}
+{"grade": "5-6", "input": "A class set: 30 books of 24 pages each. How many pages in total?", "target": "30 * 24"}
+{"grade": "5-6", "input": "A table has 4 rows and 7 columns. How many cells?", "target": "4 * 7"}
+{"grade": "5-6", "input": "A train travels at 25 km/h. How far does it go in 10 minutes?", "target": "25 / 60 * 10"}
+{"grade": "5-6", "input": "Two melons at 2.75 each plus an pineapple at 3.20. How much in total?", "target": "2 * 2.75 + 3.2"}
+{"grade": "5-6", "input": "What is 25% of 16 kg?", "target": "16 * 0.25"}
+{"grade": "5-6", "input": "A stamp booklet has 6 pages with 8 stamps each. How many stamps?", "target": "6 * 8"}
+{"grade": "5-6", "input": "A year has 365 days. How many days are 3 years?", "target": "365 * 3"}
+{"grade": "5-6", "input": "A price of 90 euros is halved. What is the new price?", "target": "90 / 2"}
+{"grade": "5-6", "input": "A climbing wall is 12 m long and is split into two equal sections. How long is each section?", "target": "12 / 2"}
+{"grade": "5-6", "input": "The party has 5 bowls with 12 cookies in each. How many cookies?", "target": "5 * 12"}
+{"grade": "5-6", "input": "Four long baguettes, each 1.25 m long. What is the total length?", "target": "4 * 1.25"}
+{"grade": "7-8", "input": "Three times a number increased by 4 gives 19. What is the number?", "target": "3x + 4 = 19"}
+{"grade": "7-8", "input": "Twice the sum of x and 3 gives 14. What is x?", "target": "2(x + 3) = 14"}
+{"grade": "7-8", "input": "3 kg of apples cost 6 euros. How much do 5 kg cost?", "target": "6 / 3 * 5"}
+{"grade": "7-8", "input": "5 machines need 4 hours for a job. How long does a single machine need?", "target": "5 * 4"}
+{"grade": "7-8", "input": "In a right triangle the legs are 3 cm and 4 cm long. How long is the hypotenuse?", "target": "sqrt(3^2 + 4^2)"}
+{"grade": "7-8", "input": "In a right triangle the hypotenuse is 13 cm and one leg is 5 cm long. How long is the other leg?", "target": "sqrt(13^2 - 5^2)"}
+{"grade": "7-8", "input": "Calculate 2 to the power of 5.", "target": "2^5"}
+{"grade": "7-8", "input": "A square field has an area of 144 m^2. How long is one side?", "target": "sqrt(144)"}
+{"grade": "7-8", "input": "A circle has a radius of 5 cm. What is its circumference?", "target": "2 * pi * 5"}
+{"grade": "7-8", "input": "A cylinder has a radius of 3 cm and a height of 10 cm. What is its volume?", "target": "pi * 3^2 * 10"}
+{"grade": "7-8", "input": "A price of 80 euros is increased by 15%. How high is the new price?", "target": "80 * 1.15"}
+{"grade": "7-8", "input": "After a 20% discount an item costs 64 euros. What was the original price?", "target": "0.8 * x = 64"}
+{"grade": "7-8", "input": "Mrs Kurz invests 2000 euros at 3% annual interest. How much interest does she get after one year?", "target": "2000 * 0.03"}
+{"grade": "7-8", "input": "Two numbers have the sum 10 and the difference 2. What are the numbers?", "target": "x + y = 10; x - y = 2"}
+{"grade": "7-8", "input": "A train travels at 120 km/h. How far does it get in 3 hours?", "target": "120 * 3"}
+{"grade": "7-8", "input": "The sides of a rectangle are in the ratio 3 : 4. The perimeter is 28 cm. How long are the sides?", "target": "2(3x + 4x) = 28"}
+{"grade": "7-8", "input": "Two angles of a triangle are 50 and 60 degrees. How big is the third angle?", "target": "180 - 50 - 60"}
+{"grade": "7-8", "input": "Half of a number is 9. What is the number?", "target": "x / 2 = 9"}
+{"grade": "7-8", "input": "In a school of 600 students, 45% are girls. How many girls are there?", "target": "600 * 0.45"}
+{"grade": "7-8", "input": "4 workers need 9 days for a job. How many days do 6 workers need?", "target": "4 * 9 / 6"}
+{"grade": "7-8", "input": "A room is 6 m long and 4 m wide. A carpet of 3 m × 2 m lies in the middle. How big is the free area?", "target": "6 * 4 - 3 * 2"}
+{"grade": "7-8", "input": "A prism has a base area of 12 cm^2 and a height of 5 cm. What is its volume?", "target": "12 * 5"}
+{"grade": "7-8", "input": "x kg of pears cost 3 euros per kilogram. Shipping costs 2 euros extra. What is the total price as an expression?", "target": "3x + 2"}
+{"grade": "7-8", "input": "If you double a number and add 10, you get 34. What is the number?", "target": "2x + 10 = 34"}
+{"grade": "7-8", "input": "A circle has a radius of 7 cm. What is its area?", "target": "pi * 7^2"}
+{"grade": "7-8", "input": "A swimming pool is 25 m long, 10 m wide and 2 m deep. How many cubic metres of water fit in?", "target": "25 * 10 * 2"}
+{"grade": "7-8", "input": "What capital produces 40 euros of interest in one year at 4% interest?", "target": "x * 0.04 = 40"}
+{"grade": "7-8", "input": "Two angles are supplementary; one is 35 degrees. How big is the other?", "target": "180 - 35"}
+{"grade": "7-8", "input": "A number divided by 4 equals the number minus 6. What is the number?", "target": "x / 4 = x - 6"}
+{"grade": "7-8", "input": "A basketball player scores 18, 22, 25 and 15 points in 4 games. How many points per game on average?", "target": "(18 + 22 + 25 + 15) / 4"}
+{"grade": "7-8", "input": "Solve the equation: 5x + 3 = 3x + 28.", "target": "5x + 3 = 3x + 28"}
+{"grade": "7-8", "input": "Solve the equation: 4(x - 1) = 12.", "target": "4(x - 1) = 12"}
+{"grade": "7-8", "input": "Solve the equation: 3x - 7 = 2x + 5.", "target": "3x - 7 = 2x + 5"}
+{"grade": "7-8", "input": "Solve the equation: x/3 + 2 = 5.", "target": "x/3 + 2 = 5"}
+{"grade": "7-8", "input": "Solve the equation: 2x + 5 = 8x - 7.", "target": "2x + 5 = 8x - 7"}
+{"grade": "7-8", "input": "Calculate (-3)^2.", "target": "(-3)^2"}
+{"grade": "7-8", "input": "Calculate 2^-3.", "target": "2^-3"}
+{"grade": "7-8", "input": "Calculate 3^3.", "target": "3^3"}
+{"grade": "7-8", "input": "What is the square root of 121?", "target": "sqrt(121)"}
+{"grade": "7-8", "input": "Calculate (5^2)^3 using the law of exponents.", "target": "(5^2)^3"}
+{"grade": "7-8", "input": "Write 4.5 * 10^6 as a regular number.", "target": "4.5 * 10^6"}
+{"grade": "7-8", "input": "Calculate -8 plus 7.", "target": "-8 + 7"}
+{"grade": "7-8", "input": "Calculate -13 minus -7.", "target": "-13 - (-7)"}
+{"grade": "7-8", "input": "Calculate -7 times 6.", "target": "(-7) * 6"}
+{"grade": "7-8", "input": "Expand: 3(x + 4).", "target": "3(x + 4)"}
+{"grade": "7-8", "input": "Expand: -(2x - 5).", "target": "-(2x - 5)"}
+{"grade": "7-8", "input": "Simplify: 3x + 5x - 2x.", "target": "3x + 5x - 2x"}
+{"grade": "7-8", "input": "Simplify: 4a - 3b + 2a + b.", "target": "4a - 3b + 2a + b"}
+{"grade": "7-8", "input": "7 kg of potatoes cost 21 euros. How much do 4 kg cost?", "target": "21 / 7 * 4"}
+{"grade": "7-8", "input": "6 workers need 8 days for a job. How many days do 4 workers need?", "target": "6 * 8 / 4"}
+{"grade": "7-8", "input": "The price of 250 euros increases by 12%. What is the new price?", "target": "250 * 1.12"}
+{"grade": "7-8", "input": "After a 25% price cut, an item costs 75 euros. What was the old price?", "target": "0.75 * x = 75"}
+{"grade": "7-8", "input": "Mrs Vogel invests 3000 euros at 2.5% annual interest. How much interest after one year?", "target": "3000 * 0.025"}
+{"grade": "7-8", "input": "In a right triangle the legs are 9 cm and 12 cm long. How long is the hypotenuse?", "target": "sqrt(9^2 + 12^2)"}
+{"grade": "7-8", "input": "In a right triangle the hypotenuse is 17 cm and one leg is 15 cm long. How long is the other leg?", "target": "sqrt(17^2 - 15^2)"}
+{"grade": "7-8", "input": "A trapezoid has parallel sides of 12 cm and 8 cm and a height of 6 cm. What is its area?", "target": "(12 + 8) * 6 / 2"}
+{"grade": "7-8", "input": "A parallelogram has a base of 14 cm and a height of 9 cm. What is its area?", "target": "14 * 9"}
+{"grade": "7-8", "input": "A cylinder has a radius of 4 cm and a height of 10 cm. What is its volume?", "target": "pi * 4^2 * 10"}
+{"grade": "7-8", "input": "A cylinder has a radius of 5 cm and a height of 2 cm. What is its volume?", "target": "pi * 5^2 * 2"}
+{"grade": "7-8", "input": "A circle has a radius of 6 cm. What is its circumference?", "target": "2 * pi * 6"}
+{"grade": "7-8", "input": "A circle has a radius of 9 cm. What is its area?", "target": "pi * 9^2"}
+{"grade": "7-8", "input": "Solve the equation: x/2 + x/3 = 5.", "target": "x/2 + x/3 = 5"}
+{"grade": "7-8", "input": "Solve the equation: 3/4 x = 24.", "target": "3/4 x = 24"}
+{"grade": "7-8", "input": "Two numbers have the sum 8 and the difference 2. What are the numbers?", "target": "x + y = 8; x - y = 2"}
+{"grade": "7-8", "input": "Two numbers have the sum 10, and one is 2 greater than the other. What are the numbers?", "target": "x + y = 10; x - y = 2"}
+{"grade": "7-8", "input": "How much is 12% of 350?", "target": "350 * 0.12"}
+{"grade": "7-8", "input": "The price of 2200 euros increases by 8%. What is the new price?", "target": "2200 * 1.08"}
+{"grade": "7-8", "input": "Mr Braun invests 600 euros at 5% for 2 years. How much interest does he get in total?", "target": "600 * 0.05 * 2"}
+{"grade": "7-8", "input": "Calculate 5 plus -3.", "target": "5 + (-3)"}
+{"grade": "7-8", "input": "Calculate 2/3 divided by 4/5.", "target": "2/3 / 4/5"}
+{"grade": "7-8", "input": "Two fifths of a number is 10. What is the number?", "target": "2/5 x = 10"}
+{"grade": "7-8", "input": "A cuboid is 8 cm long, 5 cm wide and 3 cm high. What is its volume?", "target": "8 * 5 * 3"}
+{"grade": "7-8", "input": "A line through the origin has a slope of 3. What is f(5)?", "target": "3 * 5"}
+{"grade": "7-8", "input": "Factor as much as possible: 6x + 6.", "target": "6x + 6"}
+{"grade": "7-8", "input": "What percentage is 3/5?", "target": "3/5 * 100"}
+{"grade": "7-8", "input": "How much is 2.5% of 4000 euros?", "target": "4000 * 0.025"}
+{"grade": "7-8", "input": "What percentage of 60 is 15?", "target": "15 / 60 * 100"}
+{"grade": "7-8", "input": "Convert 36 km/h into metres per second.", "target": "36 * 1000 / 3600"}
+{"grade": "7-8", "input": "Solve the equation: 2(x - 3) = x + 4.", "target": "2(x - 3) = x + 4"}
+{"grade": "7-8", "input": "Solve the equation: 7x - 2 = 3x + 10.", "target": "7x - 2 = 3x + 10"}
+{"grade": "7-8", "input": "Solve the equation: 3(x + 2) - 4 = 2x + 1.", "target": "3(x + 2) - 4 = 2x + 1"}
+{"grade": "7-8", "input": "Solve the equation: 5x - 8 = 2x + 7.", "target": "5x - 8 = 2x + 7"}
+{"grade": "7-8", "input": "Solve the equation: 2x + 1 = x/2 + 5.", "target": "2x + 1 = x/2 + 5"}
+{"grade": "7-8", "input": "Solve the equation: 6 - 2x = 3x - 4.", "target": "6 - 2x = 3x - 4"}
+{"grade": "7-8", "input": "Calculate (-2)^3.", "target": "(-2)^3"}
+{"grade": "7-8", "input": "Calculate 3^-2.", "target": "3^-2"}
+{"grade": "7-8", "input": "Calculate 10^4.", "target": "10^4"}
+{"grade": "7-8", "input": "What is the square root of 64?", "target": "sqrt(64)"}
+{"grade": "7-8", "input": "What is the square root of 0.25?", "target": "sqrt(0.25)"}
+{"grade": "7-8", "input": "Write 0.007 in scientific notation.", "target": "7 * 10^-3"}
+{"grade": "7-8", "input": "Calculate -6 minus -3.", "target": "-6 - (-3)"}
+{"grade": "7-8", "input": "Calculate -15 divided by 5.", "target": "-15 / 5"}
+{"grade": "7-8", "input": "Calculate -2 times -4.", "target": "(-2) * (-4)"}
+{"grade": "7-8", "input": "Expand: 2x(3x - 5).", "target": "2x(3x - 5)"}
+{"grade": "7-8", "input": "Expand: (x + 2)(x + 3).", "target": "(x + 2)(x + 3)"}
+{"grade": "7-8", "input": "Simplify: 5a - 2b + 3a + b.", "target": "5a - 2b + 3a + b"}
+{"grade": "7-8", "input": "Simplify: 3x^2 + 2x - x^2 + 4x.", "target": "3x^2 + 2x - x^2 + 4x"}
+{"grade": "7-8", "input": "5 litres of petrol cost 6.50 euros. How much do 2 litres cost?", "target": "6.5 / 5 * 2"}
+{"grade": "7-8", "input": "8 people need 3 hours for a move. How long do 2 people need?", "target": "8 * 3 / 2"}
+{"grade": "7-8", "input": "A price of 320 euros increases by 15%. What is the new price?", "target": "320 * 1.15"}
+{"grade": "7-8", "input": "After a 20% increase, a ticket costs 48 euros. How much did it cost before?", "target": "1.2 * x = 48"}
+{"grade": "7-8", "input": "Mrs Roth invests 5000 euros at 1.5% interest. How much interest after one year?", "target": "5000 * 0.015"}
+{"grade": "7-8", "input": "In a right triangle the legs are 7 cm and 24 cm long. How long is the hypotenuse?", "target": "sqrt(7^2 + 24^2)"}
+{"grade": "7-8", "input": "In a right triangle the hypotenuse is 25 cm and one leg is 7 cm long. How long is the other leg?", "target": "sqrt(25^2 - 7^2)"}
+{"grade": "7-8", "input": "A trapezoid has parallel sides of 15 cm and 9 cm and a height of 8 cm. What is its area?", "target": "(15 + 9) * 8 / 2"}
+{"grade": "7-8", "input": "Solve the equation: 6x + 3 = 5x - 1.", "target": "6x + 3 = 5x - 1"}
+{"grade": "7-8", "input": "Solve: 2(x - 5) = 4x + 1.", "target": "2(x - 5) = 4x + 1"}
+{"grade": "7-8", "input": "Solve the equation: 7(x + 3) = 5x + 17.", "target": "7(x + 3) = 5x + 17"}
+{"grade": "7-8", "input": "Solve: x/2 = x + 3.", "target": "x/2 = x + 3"}
+{"grade": "7-8", "input": "Calculate 1/2 + 2/3.", "target": "1/2 + 2/3"}
+{"grade": "7-8", "input": "Solve: 5/8 - 3/10.", "target": "5/8 - 3/10"}
+{"grade": "7-8", "input": "Divide: 3/4 by 2/5.", "target": "3/4 / 2/5"}
+{"grade": "7-8", "input": "What percentage is 35 of 140?", "target": "35 / 140 * 100"}
+{"grade": "7-8", "input": "Calculate 0.5 times 0.3.", "target": "0.5 * 0.3"}
+{"grade": "7-8", "input": "Calculate 4.5 divided by 0.9.", "target": "4.5 / 0.9"}
+{"grade": "7-8", "input": "A price of 450 euros is increased by 12.5%. What is the new price?", "target": "450 * 1.125"}
+{"grade": "7-8", "input": "After a 10% discount, an item costs 143 euros. What was the old price?", "target": "0.9 * x = 143"}
+{"grade": "7-8", "input": "2000 euros are invested at 5% for 2 years. How much interest in total (no compound)?", "target": "2000 * 0.05 * 2"}
+{"grade": "7-8", "input": "In a right triangle the legs are 9 cm and 40 cm long. How long is the hypotenuse?", "target": "sqrt(9^2 + 40^2)"}
+{"grade": "7-8", "input": "What is the space diagonal of a cuboid with edges 2, 3 and 6?", "target": "sqrt(2^2 + 3^2 + 6^2)"}
+{"grade": "7-8", "input": "A trapezoid has an area of 240, one base a = 32 and height h = 8. How long is the other base?", "target": "(2 * 240 / 8) - 32"}
+{"grade": "7-8", "input": "A circle has a diameter of 14 cm. What is its circumference?", "target": "pi * 14"}
+{"grade": "7-8", "input": "A circle has radius 14. What is its area?", "target": "pi * 14^2"}
+{"grade": "7-8", "input": "Calculate the volume of a cone with radius 5 and height 9.", "target": "(1/3) * pi * 5^2 * 9"}
+{"grade": "7-8", "input": "Calculate the volume of a sphere with radius 4.", "target": "(4/3) * pi * 4^3"}
+{"grade": "7-8", "input": "7000 euros are invested at 4.5% compound interest for 3 years. How much money after 3 years?", "target": "7000 * 1.045^3"}
+{"grade": "7-8", "input": "Calculate two-thirds of 18.", "target": "2/3 * 18"}
+{"grade": "7-8", "input": "What is the reciprocal of 2/3?", "target": "3/2"}
+{"grade": "7-8", "input": "Solve the equation: 3x + 4 = 4x - 2.", "target": "3x + 4 = 4x - 2"}
+{"grade": "7-8", "input": "8 kg of apples cost 12 euros. How much do 3 kg cost?", "target": "12 / 8 * 3"}
+{"grade": "7-8", "input": "Solve the equation: 3x + 7 = 22.", "target": "3x + 7 = 22"}
+{"grade": "7-8", "input": "Twice a number minus 5 is 13. Which is the equation?", "target": "2x - 5 = 13"}
+{"grade": "7-8", "input": "Evaluate the term 4(x - 3) for x = 7.", "target": "4 * (7 - 3)"}
+{"grade": "7-8", "input": "Simplify: 3a + 2b - a + 4b.", "target": "2a + 6b"}
+{"grade": "7-8", "input": "Expand: 2(x + 3).", "target": "2x + 6"}
+{"grade": "7-8", "input": "A triangle has angles of 29 and 71 degrees. What is the third angle?", "target": "180 - 29 - 71"}
+{"grade": "7-8", "input": "What is the slope of a line through (0, 0) and (5, 8)?", "target": "8 / 5"}
+{"grade": "7-8", "input": "An old price of 80 euros is raised by 15 %. How do you express the new price?", "target": "80 * 1.15"}
+{"grade": "7-8", "input": "Solve the simple equation: 2y = 18.", "target": "2y = 18"}
+{"grade": "7-8", "input": "The area of a square with side 3 is 9. And of a square with side 9?", "target": "9^2"}
+{"grade": "7-8", "input": "Convert 6/8 to a decimal. Write it as a calculation.", "target": "3/4"}
+{"grade": "7-8", "input": "What is the simplified form of (x + 1)^2?", "target": "x^2 + 2x + 1"}
+{"grade": "7-8", "input": "A number plus twice itself is 30. Which equation?", "target": "x + 2x = 30"}
+{"grade": "7-8", "input": "Simplify: 8p - (3p - 2).", "target": "8p - (3p - 2)"}
+{"grade": "7-8", "input": "A cylinder has radius 2 and height 5. What is the volume formula filled in?", "target": "π * 2^2 * 5"}
+{"grade": "7-8", "input": "What is the circumference of a circle with radius 3?", "target": "π * 6"}
+{"grade": "7-8", "input": "After a 20% discount a shirt costs 48 euros. The original price is?", "target": "48 / 0.8"}
+{"grade": "7-8", "input": "One fifth of a number is 8. Which equation describes that?", "target": "x / 5 = 8"}
+{"grade": "7-8", "input": "A car needs 6 litres per 100 km. For 450 km that is?", "target": "6 / 100 * 450"}
+{"grade": "7-8", "input": "A cylinder has radius 2 cm and height 5 cm. What is the volume?", "target": "π * 2^2 * 5"}
+{"grade": "7-8", "input": "A rectangle has perimeter 34 and length 10. Its width is?", "target": "(34 - 2 * 10) / 2"}
+{"grade": "7-8", "input": "Simplify 2^5 * 3^0.", "target": "2^5 * 1"}
+{"grade": "7-8", "input": "The slope between the points (1, 2) and (3, 8).", "target": "(8 - 2) / (3 - 1)"}
+{"grade": "7-8", "input": "Express as a term: the square of the sum of m and 4.", "target": "(m + 4)^2"}
+{"grade": "7-8", "input": "Solve the formula v = s / t for s.", "target": "s = v * t"}
+{"grade": "7-8", "input": "Simplify: 3/4 of 12x.", "target": "3/4 * 12x"}
+{"grade": "7-8", "input": "Three apples cost 1.80 euros. How much do 8 apples cost?", "target": "1.8 / 3 * 8"}
+{"grade": "7-8", "input": "A circle has radius 5 cm. What is the area?", "target": "π * 5^2"}
+{"grade": "7-8", "input": "Find the slope through (2, 1) and (4, 7).", "target": "(7 - 1) / (4 - 2)"}
+{"grade": "7-8", "input": "Convert the fraction 3/8 to a decimal. What is the calculation?", "target": "3 / 8"}
+{"grade": "7-8", "input": "Remove the brackets: -5(x - 3).", "target": "-5x + 15"}
+{"grade": "7-8", "input": "Simplify the powers: 3^3 * 3^2.", "target": "3^5"}
+{"grade": "7-8", "input": "A right triangle has legs 5 and 12. The hypotenuse is?", "target": "sqrt(5^2 + 12^2)"}
+{"grade": "7-8", "input": "A car covers 120 km in 1.5 hours. What is its average speed?", "target": "120 / 1.5"}
+{"grade": "7-8", "input": "One fifth of a number plus 5 equals 10.", "target": "x/5 + 5 = 10"}
+{"grade": "7-8", "input": "How many litres per hour is 12 litres per minute?", "target": "12 * 60"}
+{"grade": "7-8", "input": "What percentage term is 30% of 200 euros?", "target": "200 * 0.3"}
+{"grade": "7-8", "input": "Write the product of -2 and (x - 5) without brackets.", "target": "-2x + 10"}
+{"grade": "7-8", "input": "A square plot has sides of 4 m. What is the area?", "target": "4^2"}
+{"grade": "7-8", "input": "A VAT of 19% is added to a net price of 400 euros. How do you express that?", "target": "400 * 1.19"}
+{"grade": "7-8", "input": "What is the expanded form of -3(x + 2)?", "target": "-3x - 6"}
+{"grade": "7-8", "input": "Simplify: 2(a + b) + 3(a - b).", "target": "2a + 2b + 3a - 3b"}
+{"grade": "7-8", "input": "Simplify: 5x + x.", "target": "6x"}
+{"grade": "7-8", "input": "Simplify the powers: x^2 * x^5.", "target": "x^7"}
+{"grade": "7-8", "input": "Multiply: 3/(x+1) by (x+1).", "target": "3/x * (x + 1)"}
+{"grade": "7-8", "input": "Proportional: 12 notebooks cost 18 euros. How much do 7 cost?", "target": "18 / 12 * 7"}
+{"grade": "7-8", "input": "Set the lines f(x)=2x+1 and g(x)=x+3 equal.", "target": "2x + 1 = x + 3"}
+{"grade": "7-8", "input": "The perimeter of a square with area 64 cm² is?", "target": "sqrt(64) * 4"}
+{"grade": "7-8", "input": "Simplify: 3(2x + 1) - 5(x - 4). Write the expanded term.", "target": "6x + 3 - 5x + 20"}
+{"grade": "7-8", "input": "Solve the fractional equation: x/2 + 3 = 9.", "target": "x/2 + 3 = 9"}
+{"grade": "7-8", "input": "A cylinder has radius 6 cm and height 7 cm. Its curved surface area is?", "target": "2π * 6 * 7"}
+{"grade": "7-8", "input": "A triangle has angles of 60 and 30 degrees. What is the third angle?", "target": "180 - 60 - 30"}
+{"grade": "7-8", "input": "A recipe for 6 people needs 400 g of flour. How much for 4 people?", "target": "400 / 6 * 4"}
+{"grade": "7-8", "input": "Solve the equation: x/3 = 6.", "target": "x/3 = 6"}
+{"grade": "7-8", "input": "A sphere has radius 4. What is the volume formula?", "target": "4/3 * π * 4^3"}
+{"grade": "7-8", "input": "Expand: (x + 2)(x - 5).", "target": "x^2 - 3x - 10"}
+{"grade": "7-8", "input": "A line has slope 2 and y-intercept -3. What is its equation?", "target": "y = 2x - 3"}
+{"grade": "7-8", "input": "Simplify the power: (a^4)^2.", "target": "a^8"}
+{"grade": "7-8", "input": "The ratio 2 : 5 equals 6 : x. Write the proportion.", "target": "2/5 = 6/x"}
+{"grade": "7-8", "input": "A cube has edge 8. What is the volume?", "target": "8^3"}
+{"grade": "7-8", "input": "Evaluate: 2 * (3 + 4) - 5.", "target": "2 * (3 + 4) - 5"}
+{"grade": "7-8", "input": "Set up the system: x + y = 10 and x - y = 4.", "target": "x + y = 10, x - y = 4"}
+{"grade": "7-8", "input": "What percentage are 45 of 900?", "target": "45 / 900 * 100"}
+{"grade": "7-8", "input": "A square has a diagonal of 10. What is a side length?", "target": "10 / sqrt(2)"}
+{"grade": "7-8", "input": "A litre of fuel costs 1.45. What do 4.5 litres cost?", "target": "1.45 * 4.5"}
+{"grade": "7-8", "input": "One quarter of a class is 7 students. Write the equation.", "target": "1/4 * k = 7"}
+{"grade": "7-8", "input": "Simplify the term: 12a / 4.", "target": "12a / 4"}
+{"grade": "7-8", "input": "Convert 3^2 + 4^2 to a single number using Pythagoras notation: keep the term.", "target": "3^2 + 4^2"}
+{"grade": "7-8", "input": "A bacterium doubles every hour. By what factor does it grow after 5 hours?", "target": "2^5"}
+{"grade": "7-8", "input": "Evaluate: 6 / 2 * 3.", "target": "6 / 2 * 3"}
+{"grade": "7-8", "input": "A runner trains z hours and 3 more hours on Sunday. Write the expression.", "target": "z + 3"}
+{"grade": "7-8", "input": "Calculate the slope between (4, 1) and (2, 7).", "target": "(7 - 1) / (2 - 4)"}
+{"grade": "7-8", "input": "A trapezoid has bases 4 and 6 and height 3. What is the area term?", "target": "(4 + 6) / 2 * 3"}
+{"grade": "7-8", "input": "Inversely proportional: 2 bricklayers take 9 hours, how long take 6?", "target": "2 * 9 / 6"}
+{"grade": "7-8", "input": "One fifth of x equals 3/10. Write the equation.", "target": "1/5 * x = 3/10"}
+{"grade": "7-8", "input": "Solve start of equation: root x = 7. First step?", "target": "x = 7^2"}
+{"grade": "7-8", "input": "A pyramid has base area 9 and height 4. What is the volume?", "target": "1/3 * 9 * 4"}
+{"grade": "7-8", "input": "Write the inversely proportional equation with the constant 3, if x = 2. Which term results?", "target": "3 / 2"}
+{"grade": "7-8", "input": "Convert 3 hours and 30 minutes to minutes.", "target": "3 * 60 + 30"}
+{"grade": "7-8", "input": "A sheet is 21 by 29.7 cm. One quarter of its area is?", "target": "21 * 29.7 / 4"}
+{"grade": "7-8", "input": "A bike tour: 5 km uphill and 2 times that downhill. How many km downhill?", "target": "2 * 5"}
+{"grade": "7-8", "input": "A line y = 3x + 1. What is y for x = 4?", "target": "3 * 4 + 1"}
+{"grade": "7-8", "input": "Mix 2 litres at 3 euros each and 3 litres at 4 euros each. Total price?", "target": "2 * 3 + 3 * 4"}
+{"grade": "7-8", "input": "Find the common denominator expression for 1/3 and 1/5.", "target": "kgV(3, 5)"}
+{"grade": "7-8", "input": "One third of the perimeter of a square with side s.", "target": "4s / 3"}
+{"grade": "7-8", "input": "Solve start: 12 - 4x = -8.", "target": "12 - 4x = -8"}
+{"grade": "7-8", "input": "A triangle has Angle alpha = 35° and beta = 55°. What is gamma?", "target": "180 - 35 - 55"}
+{"grade": "7-8", "input": "A net price of 100 euros has 19 % VAT added. The gross price term?", "target": "100 * 1.19"}
+{"grade": "7-8", "input": "The perimeter of a rectangle of length 12 and width 5.", "target": "2 * (12 + 5)"}
+{"grade": "7-8", "input": "Simplify the powers: x^5 / x^3.", "target": "x^2"}
+{"grade": "7-8", "input": "Create the table values for y = x + 1 at x = 3.", "target": "3 + 1"}
+{"grade": "7-8", "input": "A quadrilateral: what is the sum of all angles?", "target": "2 * 180"}
+{"grade": "7-8", "input": "A car worth 8000 loses 12 % value per year. The term for next year?", "target": "8000 * 0.88"}
+{"grade": "7-8", "input": "Write the equation: 2x = 3x - 5.", "target": "2x = 3x - 5"}
+{"grade": "7-8", "input": "Perimeter of a quadrilateral with side 7 is 4*7. What is the area?", "target": "7^2"}
+{"grade": "7-8", "input": "Calculate power P = U * I with U = 230 and I = 9.", "target": "230 * 9"}
+{"grade": "7-8", "input": "By how many percent does 50 grow to 75? Write the term.", "target": "(75 - 50) / 50 * 100"}
+{"grade": "7-8", "input": "Write the equation: 5(3x - 1) = 10.", "target": "5 * (3x - 1) = 10"}
+{"grade": "7-8", "input": "A picture is 30 cm by 20 cm. Its area is?", "target": "30 * 20"}
+{"grade": "7-8", "input": "Convert the decimal 0.04 to a percentage.", "target": "0.04 * 100"}
+{"grade": "7-8", "input": "The root of 144 in expression form.", "target": "sqrt(144)"}
+{"grade": "7-8", "input": "Solve step 1: x^2 = 81, write the root down.", "target": "x = sqrt(81)"}
+{"grade": "7-8", "input": "Absolute value |x - 2| for x = 5.", "target": "|5 - 2|"}
+{"grade": "7-8", "input": "Write down the formula for the area of a circle with radius r.", "target": "π * r^2"}
+{"grade": "7-8", "input": "Express the sum of three consecutive numbers starting at n.", "target": "n + (n+1) + (n+2)"}
+{"grade": "7-8", "input": "Write down the equation: 4x - 9 = 7.", "target": "4x - 9 = 7"}
+{"grade": "7-8", "input": "A car drives at 80 km/h. Give the function f(t) for the distance.", "target": "f(t) = 80 * t"}
+{"grade": "7-8", "input": "Five times a number minus 12 equals 38.", "target": "5x - 12 = 38"}
+{"grade": "7-8", "input": "Evaluate: 3x^2 for x = 4.", "target": "3 * 4^2"}
+{"grade": "7-8", "input": "A rectangle has an area of 20 and a length of 8. Write the expression for the width.", "target": "20 / 8"}
+{"grade": "7-8", "input": "The percentage: 15 out of 60 as a calculation.", "target": "15 / 60 * 100"}
+{"grade": "7-8", "input": "Interest calculation: 500 euros at 4 % per year for one year.", "target": "500 * 0.04"}
+{"grade": "7-8", "input": "A line g(x) = mx + b passes through P(1, 7) with m = 2. Write the equation for b.", "target": "7 = 2 * 1 + b"}
+{"grade": "7-8", "input": "The volume of a cylinder in terms of r and h.", "target": "π * r^2 * h"}
+{"grade": "7-8", "input": "An isosceles triangle has base 12 and perimeter 40. The two equal sides are?", "target": "(40 - 12) / 2"}
+{"grade": "7-8", "input": "Simplify: 2(3x - 1) - (x + 2).", "target": "6x - 2 - x - 2"}
+{"grade": "7-8", "input": "The equation root(x + 5) = 4: write the first squaring step.", "target": "x + 5 = 16"}
+{"grade": "7-8", "input": "Rewrite 3/4 + 1/8 with a common denominator.", "target": "6/8 + 1/8"}
+{"grade": "7-8", "input": "Two cars drive towards each other at 60 and 50 km/h. Their relative speed?", "target": "60 + 50"}
+{"grade": "7-8", "input": "A trip of 5 days, driving 8 hours and 30 km/h. Model the distance term.", "target": "5 * 8 * 30"}
+{"grade": "7-8", "input": "5 kg of apples cost 15 euros. How much does 1 kg cost?", "target": "15 / 5"}
+{"grade": "7-8", "input": "Mass = density × volume. Density 0.9, volume 20.", "target": "0.9 * 20"}
+{"grade": "7-8", "input": "A rise of 4 % per year. Growth factor for one year?", "target": "1.04"}
+{"grade": "7-8", "input": "Multiply: (3a)(2a).", "target": "6a^2"}
+{"grade": "7-8", "input": "Write down: 10 - x = 3.", "target": "10 - x = 3"}
+{"grade": "7-8", "input": "Check whether the point (2, 1) lies on the line y = x - 1 by substitution.", "target": "1 = 2 - 1"}
+{"grade": "7-8", "input": "An angle of 40 degrees and its corresponding angle at parallel lines. Which term is equal?", "target": "40°"}
+{"grade": "7-8", "input": "A row of 4 squares with side length 3? Give the area term.", "target": "4 * 3^2"}
+{"grade": "7-8", "input": "Expand the power: (x * y)^3.", "target": "x^3 * y^3"}
+{"grade": "7-8", "input": "Find the roots of f(x) = x^2 - 2x - 8 by writing down the equation.", "target": "x^2 - 2x - 8 = 0"}
+{"grade": "7-8", "input": "What is the formula for the area of a triangle with base g and height h?", "target": "g * h / 2"}
+{"grade": "7-8", "input": "What is the angle sum of an octagon in degrees?", "target": "(8 - 2) * 180"}
+{"grade": "9-10", "input": "Solve the equation x^2 - 5x + 6 = 0.", "target": "x^2 - 5x + 6 = 0"}
+{"grade": "9-10", "input": "Solve the equation x^2 + 4x - 5 = 0.", "target": "x^2 + 4x - 5 = 0"}
+{"grade": "9-10", "input": "Solve the equation 2x^2 - 8x + 6 = 0.", "target": "2x^2 - 8x + 6 = 0"}
+{"grade": "9-10", "input": "The square of a number is 9 greater than eight times the number. What is the number?", "target": "x^2 = 8x + 9"}
+{"grade": "9-10", "input": "Solve the system: 3x + 2y = 13 and x - y = 1.", "target": "3x + 2y = 13; x - y = 1"}
+{"grade": "9-10", "input": "Solve the system: 2x + y = 7 and x - 2y = -4.", "target": "2x + y = 7; x - 2y = -4"}
+{"grade": "9-10", "input": "A line has slope 2 and crosses the y-axis at 3. What is its equation?", "target": "f(x) = 2x + 3"}
+{"grade": "9-10", "input": "A line passes through the points (0, 1) and (2, 5). What is its equation?", "target": "m = 2; f(x) = 2x + 1"}
+{"grade": "9-10", "input": "Where do the lines f(x) = 2x + 1 and g(x) = -x + 4 intersect?", "target": "2x + 1 = -x + 4"}
+{"grade": "9-10", "input": "Calculate (2^3)^2.", "target": "(2^3)^2"}
+{"grade": "9-10", "input": "In a right triangle the side opposite to angle alpha is 3 cm and the hypotenuse is 6 cm. How big is angle alpha?", "target": "sin(a) = 3 / 6"}
+{"grade": "9-10", "input": "In a right triangle the side adjacent to angle beta is 4 cm and the hypotenuse is 8 cm. How big is angle beta?", "target": "cos(b) = 4 / 8"}
+{"grade": "9-10", "input": "Calculate (x + 3)^2.", "target": "(x + 3)^2"}
+{"grade": "9-10", "input": "Factorise x^2 - 9.", "target": "x^2 - 9"}
+{"grade": "9-10", "input": "Twice a number plus 5 is less than 13. What is the solution?", "target": "2x + 5 < 13"}
+{"grade": "9-10", "input": "A trapezoid has parallel sides of 8 cm and 5 cm and a height of 4 cm. What is its area?", "target": "(8 + 5) * 4 / 2"}
+{"grade": "9-10", "input": "A parallelogram has a base of 9 cm and a height of 6 cm. What is its area?", "target": "9 * 6"}
+{"grade": "9-10", "input": "An item costs 50 euros. The price is first reduced by 20% and then by another 10% on the new price. What does it cost at the end?", "target": "50 * 0.8 * 0.9"}
+{"grade": "9-10", "input": "Leo invests 2000 euros at 5% interest for 2 years. How much money does he have after 2 years?", "target": "2000 * 1.05^2"}
+{"grade": "9-10", "input": "A bacteria culture starts with 100 bacteria and doubles every hour. How many bacteria are there after 4 hours?", "target": "100 * 2^4"}
+{"grade": "9-10", "input": "The circumference of a circle is 31.4 cm. What is its radius?", "target": "2 * pi * r = 31.4"}
+{"grade": "9-10", "input": "The square root of x plus 1 gives 5. What is x?", "target": "sqrt(x + 1) = 5"}
+{"grade": "9-10", "input": "A cyclist rides 40 km in 2.5 hours. What is his average speed?", "target": "40 / 2.5"}
+{"grade": "9-10", "input": "An adult ticket costs 5 euros, a child ticket 3 euros. 20 people pay 76 euros together. How many adults are there?", "target": "a + k = 20; 5a + 3k = 76"}
+{"grade": "9-10", "input": "A rectangle has an area of 50 m^2. One side is 5 m longer than the other. How long are the sides?", "target": "x(x + 5) = 50"}
+{"grade": "9-10", "input": "Given f(x) = 3x - 2. What is f(4)?", "target": "f(4) = 3 * 4 - 2"}
+{"grade": "9-10", "input": "Find the zeros of f(x) = x^2 - 4.", "target": "x^2 - 4 = 0"}
+{"grade": "9-10", "input": "12 bakers bake 480 rolls. How many rolls do 5 bakers bake in the same time?", "target": "480 / 12 * 5"}
+{"grade": "9-10", "input": "A circle has a diameter of 14 cm. What is its area?", "target": "pi * 7^2"}
+{"grade": "9-10", "input": "Write 3.5 * 10^4 as a regular number.", "target": "3.5 * 10^4"}
+{"grade": "9-10", "input": "Solve the equation: x^2 - 6x + 9 = 0.", "target": "x^2 - 6x + 9 = 0"}
+{"grade": "9-10", "input": "Solve the equation: x^2 - 2x - 8 = 0.", "target": "x^2 - 2x - 8 = 0"}
+{"grade": "9-10", "input": "Solve the equation: x^2 + 9x + 25 = 0.", "target": "x^2 + 9x + 25 = 0"}
+{"grade": "9-10", "input": "Solve the equation: 3x^2 - 27 = 0.", "target": "3x^2 - 27 = 0"}
+{"grade": "9-10", "input": "Solve the equation: x^2 - x - 12 = 0.", "target": "x^2 - x - 12 = 0"}
+{"grade": "9-10", "input": "Solve the equation: x^2 = 9.", "target": "x^2 = 9"}
+{"grade": "9-10", "input": "The square of a number minus twice the number is 15. What is the number?", "target": "x^2 - 2x = 15"}
+{"grade": "9-10", "input": "Solve the system: 3x + 4y = 17 and 2x - y = 4.", "target": "3x + 4y = 17; 2x - y = 4"}
+{"grade": "9-10", "input": "Solve the system: x + 2y = 7 and 3x - y = 7.", "target": "x + 2y = 7; 3x - y = 7"}
+{"grade": "9-10", "input": "Solve the system: 5x + 2y = 16 and x - 2y = -4.", "target": "5x + 2y = 16; x - 2y = -4"}
+{"grade": "9-10", "input": "A line passes through the points (1, 3) and (3, 7). What is its slope?", "target": "(7 - 3) / (3 - 1)"}
+{"grade": "9-10", "input": "A line is parallel to f(x) = 3x + 1 and passes through (0, 4). What is its equation?", "target": "f(x) = 3x + 4"}
+{"grade": "9-10", "input": "A line is perpendicular to f(x) = 2x and passes through (0, 1). What is its equation?", "target": "f(x) = -1/2 x + 1"}
+{"grade": "9-10", "input": "Where do the lines f(x) = 3x - 2 and g(x) = -x + 2 intersect?", "target": "3x - 2 = -x + 2"}
+{"grade": "9-10", "input": "Find the zeros of f(x) = x^2 - 9.", "target": "x^2 - 9 = 0"}
+{"grade": "9-10", "input": "Given f(x) = (x - 2)^2 + 3 in vertex form. What is the vertex of the function?", "target": "(x - 2)^2 + 3"}
+{"grade": "9-10", "input": "Given f(x) = 2x^2 + 4x - 6. Convert it into vertex form.", "target": "2x^2 + 4x - 6"}
+{"grade": "9-10", "input": "In a right triangle the side opposite to angle alpha is 6 cm and the angle is 30 degrees. How long is the hypotenuse?", "target": "6 / sin(30°)"}
+{"grade": "9-10", "input": "In a right triangle the side adjacent to angle beta is 5 cm and the angle is 60 degrees. How long is the hypotenuse?", "target": "5 / cos(60°)"}
+{"grade": "9-10", "input": "In a right triangle the hypotenuse is 10 cm and the angle is 30 degrees. How long is the side opposite to the angle?", "target": "10 * sin(30°)"}
+{"grade": "9-10", "input": "In a right triangle the side opposite to angle alpha is 3 cm and the adjacent side is 3 cm. How big is angle alpha?", "target": "tan(a) = 3 / 3"}
+{"grade": "9-10", "input": "A circle sector has a radius of 8 and an angle of 90 degrees. What is its area?", "target": "pi * 8^2 * 90 / 360"}
+{"grade": "9-10", "input": "What is the arc length with radius 5 cm and angle 72 degrees?", "target": "2 * pi * 5 * 72 / 360"}
+{"grade": "9-10", "input": "Leo invests 1500 euros at 3% compound interest for 3 years. How much money does he have afterwards?", "target": "1500 * 1.03^3"}
+{"grade": "9-10", "input": "A population grows by a factor of 1.5 per year. How much of 200 units after 5 years?", "target": "200 * 1.5^5"}
+{"grade": "9-10", "input": "A medicine breaks down by 20% per year. How much of 800 mg is left after 3 years?", "target": "800 * 0.8^3"}
+{"grade": "9-10", "input": "What is the distance between the points (1, 1) and (4, 5) in the coordinate system?", "target": "sqrt((4 - 1)^2 + (5 - 1)^2)"}
+{"grade": "9-10", "input": "What is the distance between the points (0, 0) and (6, 8)?", "target": "sqrt(6^2 + 8^2)"}
+{"grade": "9-10", "input": "How long is the space diagonal of a cuboid with edges 3, 4 and 12?", "target": "sqrt(3^2 + 4^2 + 12^2)"}
+{"grade": "9-10", "input": "Given f(x) = 1/x. What is f(4)?", "target": "1 / 4"}
+{"grade": "9-10", "input": "Given f(x) = 2/x. What is f(6)?", "target": "2 / 6"}
+{"grade": "9-10", "input": "Solve the equation ax + b = c for x.", "target": "ax + b = c"}
+{"grade": "9-10", "input": "What is f(-3) for f(x) = x^2 - 4?", "target": "(-3)^2 - 4"}
+{"grade": "9-10", "input": "What is f(2) for f(x) = 2x^2 - 3x + 1?", "target": "2 * 2^2 - 3 * 2 + 1"}
+{"grade": "9-10", "input": "Solve the equation: 2/x = 6.", "target": "2/x = 6"}
+{"grade": "9-10", "input": "Solve the equation: 3/(x + 1) = 1.", "target": "3/(x + 1) = 1"}
+{"grade": "9-10", "input": "How much is 34% of 850?", "target": "850 * 0.34"}
+{"grade": "9-10", "input": "The price increases by 7% and is now 856 euros. How high was it before?", "target": "1.07 * x = 856"}
+{"grade": "9-10", "input": "A plot of land is 12 m wide and x m long and has an area of 96 m^2. How long is it?", "target": "12x = 96"}
+{"grade": "9-10", "input": "The sum of a number and its square is 12. What is the number?", "target": "x + x^2 = 12"}
+{"grade": "9-10", "input": "Where do the parabola y = x^2 and the line y = 2x + 3 intersect?", "target": "2x + 3 = x^2"}
+{"grade": "9-10", "input": "Factor as much as possible: x^2 + 6x + 9.", "target": "x^2 + 6x + 9"}
+{"grade": "9-10", "input": "Factor as much as possible: x^2 - 10x + 25.", "target": "x^2 - 10x + 25"}
+{"grade": "9-10", "input": "Solve the equation: x^3 - 4x = 0 (factor out x).", "target": "x^3 - 4x = 0"}
+{"grade": "9-10", "input": "y is proportional to x. For x = 3, y = 12. What is the constant of proportionality k?", "target": "k = 12 / 3"}
+{"grade": "9-10", "input": "y is inversely proportional to x. For x = 2, y = 5. What is k?", "target": "k = 5 * 2"}
+{"grade": "9-10", "input": "What is the volume of a cone with radius 3 and height 7?", "target": "(1/3) * pi * 3^2 * 7"}
+{"grade": "9-10", "input": "What is the volume of a sphere with radius 3?", "target": "(4/3) * pi * 3^3"}
+{"grade": "9-10", "input": "What is the surface area of a cylinder with radius 2 and height 10?", "target": "2 * pi * 2^2 + 2 * pi * 2 * 10"}
+{"grade": "9-10", "input": "Solve the equation: sqrt(2x) = 6.", "target": "sqrt(2x) = 6"}
+{"grade": "9-10", "input": "Solve the equation: x^2 - 5x - 14 = 0.", "target": "x^2 - 5x - 14 = 0"}
+{"grade": "9-10", "input": "Solve the equation: x^2 + 7x + 12 = 0.", "target": "x^2 + 7x + 12 = 0"}
+{"grade": "9-10", "input": "Solve the equation: 2x^2 + 8x + 6 = 0.", "target": "2x^2 + 8x + 6 = 0"}
+{"grade": "9-10", "input": "Solve the equation: x^2 - 16 = 0.", "target": "x^2 - 16 = 0"}
+{"grade": "9-10", "input": "Solve the equation: x^2 - 4x + 4 = 0.", "target": "x^2 - 4x + 4 = 0"}
+{"grade": "9-10", "input": "The square of a number is 4 times the number. What is the number?", "target": "x^2 = 4x"}
+{"grade": "9-10", "input": "Solve the system: 4x + y = 9 and 2x - y = 3.", "target": "4x + y = 9; 2x - y = 3"}
+{"grade": "9-10", "input": "Two numbers have the sum 15 and the difference 5. What are the numbers?", "target": "x + y = 15; x - y = 5"}
+{"grade": "9-10", "input": "Solve the system: 3x + 5y = 19 and x - 2y = -12.", "target": "3x + 5y = 19; x - 2y = -12"}
+{"grade": "9-10", "input": "A line passes through the points (2, 5) and (6, 13). What is its slope?", "target": "(13 - 5) / (6 - 2)"}
+{"grade": "9-10", "input": "A line passes through the points (0, -1) and (4, 7). What is its slope?", "target": "(7 - (-1)) / (4 - 0)"}
+{"grade": "9-10", "input": "A line is parallel to y = 4x and passes through (1, 6). What is its equation?", "target": "f(x) = 4x + 2"}
+{"grade": "9-10", "input": "A line is perpendicular to y = 3x and passes through (0, 2). What is its equation?", "target": "f(x) = -1/3 x + 2"}
+{"grade": "9-10", "input": "Where do the lines y = 2x and y = x + 3 intersect?", "target": "2x = x + 3"}
+{"grade": "9-10", "input": "Where do the lines y = -x + 2 and y = 2x - 1 intersect?", "target": "-x + 2 = 2x - 1"}
+{"grade": "9-10", "input": "Find the zeros of f(x) = x^2 - x - 6.", "target": "x^2 - x - 6 = 0"}
+{"grade": "9-10", "input": "Find the zeros of f(x) = x^2 + x - 12.", "target": "x^2 + x - 12 = 0"}
+{"grade": "9-10", "input": "Find the x-coordinate of the vertex of f(x) = x^2 - 8x + 7.", "target": "8 / 2"}
+{"grade": "9-10", "input": "In a right triangle the side opposite to angle alpha is 5 cm and the hypotenuse is 10 cm. How big is angle alpha?", "target": "sin(a) = 5 / 10"}
+{"grade": "9-10", "input": "In a right triangle the side opposite to angle alpha is 3 cm and the adjacent side is 6 cm. How big is angle alpha?", "target": "tan(a) = 3 / 6"}
+{"grade": "9-10", "input": "At an angle of 30 degrees, the adjacent side is 8 cm long. How long is the opposite side?", "target": "8 * tan(30°)"}
+{"grade": "9-10", "input": "At an angle of 45 degrees, the opposite side is 7 cm long. How long is the hypotenuse?", "target": "7 / sin(45°)"}
+{"grade": "9-10", "input": "A circle sector has a radius of 6 and an angle of 120 degrees. What is its area?", "target": "pi * 6^2 * 120 / 360"}
+{"grade": "9-10", "input": "What is the arc length with radius 9 cm and angle 40 degrees?", "target": "2 * pi * 9 * 40 / 360"}
+{"grade": "9-10", "input": "A population starts at 40 and doubles every 3 hours. How big is it after 6 hours?", "target": "40 * 2^(6 / 3)"}
+{"grade": "9-10", "input": "A substance has a half-life of 30 minutes. How much of 100 g is left after 90 minutes?", "target": "100 * (1/2)^(90 / 30)"}
+{"grade": "9-10", "input": "2500 euros are invested at 6% compound interest for 4 years. How much money is there afterwards?", "target": "2500 * 1.06^4"}
+{"grade": "9-10", "input": "A price of 200 euros first rises by 12% and then by 8%. What is the final price?", "target": "200 * 1.12 * 1.08"}
+{"grade": "9-10", "input": "Solve the equation: 4/x = 12.", "target": "4/x = 12"}
+{"grade": "9-10", "input": "Solve the equation: 1/(x - 3) = 2.", "target": "1/(x - 3) = 2"}
+{"grade": "9-10", "input": "Solve the equation: sqrt(x) = 8.", "target": "sqrt(x) = 8"}
+{"grade": "9-10", "input": "Solve the equation: sqrt(x + 3) = 5.", "target": "sqrt(x + 3) = 5"}
+{"grade": "9-10", "input": "What is f(-1) for f(x) = x^2 - 3x?", "target": "(-1)^2 - 3 * (-1)"}
+{"grade": "9-10", "input": "What is f(3) for f(x) = 3x - x^2?", "target": "3 * 3 - 3^2"}
+{"grade": "9-10", "input": "y is proportional to x. For x = 7, y = 21. What is k?", "target": "k = 21 / 7"}
+{"grade": "9-10", "input": "y is inversely proportional to x. For x = 4, y = 3. What is k?", "target": "k = 3 * 4"}
+{"grade": "9-10", "input": "A parallelogram has a base of 18 cm and a height of 7 cm. What is its area?", "target": "18 * 7"}
+{"grade": "9-10", "input": "A triangle has a base of 18 cm and a height of 7 cm. What is its area?", "target": "18 * 7 / 2"}
+{"grade": "9-10", "input": "What is the distance of the point (5, 12) from the origin?", "target": "sqrt(5^2 + 12^2)"}
+{"grade": "9-10", "input": "What is the distance between the points (2, 3) and (6, 6)?", "target": "sqrt((6 - 2)^2 + (6 - 3)^2)"}
+{"grade": "9-10", "input": "A circle has an area of 50. What is its radius?", "target": "pi * r^2 = 50"}
+{"grade": "9-10", "input": "A cylinder has a radius of 5 and a height of 4. What is its volume?", "target": "pi * 5^2 * 4"}
+{"grade": "9-10", "input": "Two numbers have the product 56, one of them is 7. What is the other?", "target": "7 * x = 56"}
+{"grade": "9-10", "input": "Solve the equation: x^2 - 3x + 2 = 0 (by factoring).", "target": "x^2 - 3x + 2 = 0"}
+{"grade": "9-10", "input": "Solve the equation: x^2 + 5x = 0.", "target": "x^2 + 5x = 0"}
+{"grade": "9-10", "input": "Solve the equation: x^2 - 9x = 0.", "target": "x^2 - 9x = 0"}
+{"grade": "9-10", "input": "A line has a slope of -2 and passes through (1, 1). What is f(4)?", "target": "-2 * 4 + 3"}
+{"grade": "9-10", "input": "Where do the parabola y = x^2 and the line y = x intersect?", "target": "x^2 = x"}
+{"grade": "9-10", "input": "What is the y-intercept of f(x) = 2x - 7?", "target": "f(0) = 2 * 0 - 7"}
+{"grade": "9-10", "input": "Solve the quadratic equation: x^2 - 5x + 6 = 0.", "target": "x^2 - 5x + 6 = 0"}
+{"grade": "9-10", "input": "Find the vertex of y = (x - 2)^2 + 4.", "target": "S(2, 4)"}
+{"grade": "9-10", "input": "Calculate the opposite side using sine: sin(30°) with a hypotenuse of 20.", "target": "sin(30°) * 20"}
+{"grade": "9-10", "input": "Find the intersection of the lines y = 2x + 1 and y = 4 - x. Set them equal.", "target": "2x + 1 = 4 - x"}
+{"grade": "9-10", "input": "The radical equation root(x + 8) = 6. Which is the first step?", "target": "x + 8 = 36"}
+{"grade": "9-10", "input": "Write 2x^2 + 8x as a quadratic equation set to zero.", "target": "2x^2 + 8x = 0"}
+{"grade": "9-10", "input": "A lighthouse casts shadow 40 m long; tan(30°) = h / 40. Solve for h.", "target": "h = 40 * tan(30°)"}
+{"grade": "9-10", "input": "The slope of a line perpendicular to m = 5.", "target": "m = -1/5"}
+{"grade": "9-10", "input": "Growth factor after 4 doubling steps.", "target": "2^4"}
+{"grade": "9-10", "input": "Kinematics s = v² / (2a). Rearrange for v.", "target": "v = sqrt(2as)"}
+{"grade": "9-10", "input": "The space diagonal of a box with sides x = 3, 4, 12.", "target": "sqrt(3^2 + 4^2 + 12^2)"}
+{"grade": "9-10", "input": "A parabola has roots 2 and 3. Its factored form is?", "target": "(x - 2)(x - 3)"}
+{"grade": "9-10", "input": "A circle equation is x^2 + y^2 = 81. Its radius?", "target": "sqrt(81)"}
+{"grade": "9-10", "input": "Simplify fully: (x^2 - 9) / (x - 3).", "target": "(x^2 - 9) / (x - 3)"}
+{"grade": "9-10", "input": "Derivative of f(x) = x^2 at a = 3. Write f'(3).", "target": "2 * 3"}
+{"grade": "9-10", "input": "After 3 half-lives, which decay factor remains?", "target": "(1/2)^3"}
+{"grade": "9-10", "input": "Compound interest: 1000 euros at 5 % for 3 years.", "target": "1000 * 1.05^3"}
+{"grade": "9-10", "input": "Solve by substitution: 3x + y = 9 and y = x + 1.", "target": "3x + (x + 1) = 9"}
+{"grade": "9-10", "input": "Add the vectors (2, 3) and (4, -1).", "target": "(2 + 4, 3 + (-1))"}
+{"grade": "9-10", "input": "The scalar product of (2, 1, 3) and (4, 0, 2).", "target": "2 * 4 + 1 * 0 + 3 * 2"}
+{"grade": "9-10", "input": "The distance between (1, 5) and (4, 9).", "target": "sqrt((4-1)^2 + (9-5)^2)"}
+{"grade": "9-10", "input": "Complete the square: x^2 + 6x + 9 as a square.", "target": "(x + 3)^2"}
+{"grade": "9-10", "input": "The slope of the line through A(0, 3) and B(4, 5).", "target": "(5 - 3) / 4"}
+{"grade": "9-10", "input": "In a right triangle, sin(A) = 5 / 13. Write the sine ratio.", "target": "sin(A) = 5 / 13"}
+{"grade": "9-10", "input": "Solve 2^x = 64: give the logarithm form.", "target": "x = log_2(64)"}
+{"grade": "9-10", "input": "The binomial theorem for (a + b)^2.", "target": "(a + b)^2"}
+{"grade": "9-10", "input": "The pq-formula for x^2 + px + q = 0.", "target": "x = -p/2 ± sqrt((p/2)^2 - q)"}
+{"grade": "9-10", "input": "First step in solving 2x^2 - 14 = 0: isolate x^2.", "target": "x^2 = 7"}
+{"grade": "9-10", "input": "An airplane window: cos(30°) adj = 8 / hyp. Solve the term for hyp.", "target": "hyp = 8 / cos(30°)"}
+{"grade": "9-10", "input": "The slope of the line -2x + 5y = 1. Bring to slope-intercept and state m.", "target": "m = 2/5"}
+{"grade": "9-10", "input": "Compound growth: base 120 grows 3 % a year for 4 years.", "target": "120 * 1.03^4"}
+{"grade": "9-10", "input": "The discriminant of 2x^2 - 4x + 1=0.", "target": "(-4)^2 - 4 * 2 * 1"}
+{"grade": "9-10", "input": "The denominator x^2 + 2x for a rational function: when is it zero? Write equation.", "target": "x^2 + 2x = 0"}
+{"grade": "9-10", "input": "Arc length practice: central angle 60°, radius 9.", "target": "60 / 180 * π * 9"}
+{"grade": "9-10", "input": "In a right triangle with adj 6 and hyp 10, write cos(gamma).", "target": "cos(gamma) = 6 / 10"}
+{"grade": "9-10", "input": "A line parallel to y = 5x - 2 goes through (0, 4). Its equation?", "target": "y = 5x + 4"}
+{"grade": "9-10", "input": "Annuity? Use K_n = 5000 * (1.02)^10.", "target": "5000 * 1.02^10"}
+{"grade": "9-10", "input": "Convert 4^x = 1/16 into a log equation.", "target": "x = log_4(1/16)"}
+{"grade": "9-10", "input": "Complete the square for y = x^2 - 6x + 10.", "target": "y = (x - 3)^2 + 1"}
+{"grade": "9-10", "input": "Distance term: v = 12 m/s and t = 5 s. s = ?", "target": "12 * 5"}
+{"grade": "9-10", "input": "The Pythagorean identity: sin^2(θ) + cos^2(θ) = ?", "target": "1"}
+{"grade": "9-10", "input": "The volume of a sphere with r = 2 dm.", "target": "4/3 * π * 2^3"}
+{"grade": "9-10", "input": "For which x does the line y = 5x - 3 have the value 12?", "target": "5x - 3 = 12"}
+{"grade": "9-10", "input": "Stretch or compress: g(x) = x^2 compressed by factor 1/3.", "target": "g(x) = 1/3 x^2"}
+{"grade": "9-10", "input": "A parabola and a line: f(x) = x^2 - 3 and g(x) = 2x - 1. Set equal.", "target": "x^2 - 3 = 2x - 1"}
+{"grade": "9-10", "input": "Find x when sin(x) = 0.8.", "target": "x = arcsin(0.8)"}
+{"grade": "9-10", "input": "How much is 20 % of 80 ml?", "target": "0.2 * 80"}
+{"grade": "9-10", "input": "Concentration: start 10 mg, halved 3 times. The term?", "target": "10 * (1/2)^3"}
+{"grade": "9-10", "input": "Drop height: s = 0.5 g t^2 but with g=? For small s=5, g=10: g*(t²)/2.Form the term for t²", "target": "t^2 = 2 * 5 / 10"}
+{"grade": "9-10", "input": "Evaluate y = x^2 - x for x = -3.", "target": "(-3)^2 - (-3)"}
+{"grade": "9-10", "input": "Area formula: 1/2 a b sin(gamma) with a=3, b=4, sin=1/2.", "target": "1/2 * 3 * 4 * 1/2"}
+{"grade": "9-10", "input": "Domain of (x + 1) / (x - 1).", "target": "x ≠ 1"}
+{"grade": "9-10", "input": "Write the inequality: 7x - 3 < 1.", "target": "7x - 3 < 1"}
+{"grade": "9-10", "input": "The root of g(x) = 2x - 10: write the equation.", "target": "2x - 10 = 0"}
+{"grade": "9-10", "input": "Opposite side o, hypotenuse 13, sin = 12/13. Write o = ?", "target": "o = 12/13 * 13"}
+{"grade": "9-10", "input": "A parabola in vertex form with a = -1, h = -2, k = 5.", "target": "y = -(x + 2)^2 + 5"}
+{"grade": "9-10", "input": "Are the slopes 2 and -1/2 perpendicular? Write m1 * m2.", "target": "2 * (-1/2)"}
+{"grade": "9-10", "input": "Write down the equation: 3(2x - 5) = 3x + 6.", "target": "3(2x - 5) = 3x + 6"}
+{"grade": "9-10", "input": "The magnitude of the vector (3, -4) in term form.", "target": "sqrt(3^2 + 4^2)"}
+{"grade": "9-10", "input": "Evaluate the exponential: 5 * 2^n at n = 2.", "target": "5 * 2^2"}
+{"grade": "9-10", "input": "Convert 180 degrees to radians.", "target": "π"}
+{"grade": "9-10", "input": "Apply the pq-formula to x^2 - 4x + 1 = 0: write x1,2.", "target": "x = 2 ± sqrt(2^2 - 1)"}
+{"grade": "9-10", "input": "The probability of rolling a 5 on one fair die.", "target": "1/6"}
+{"grade": "9-10", "input": "Two consecutive coin flips both landing heads: term?", "target": "1/2 * 1/2"}
+{"grade": "9-10", "input": "A line through a point P with direction vector v = (2, 1).", "target": "X = P + t * (2, 1)"}
+{"grade": "9-10", "input": "Check perpendicularity of (2, 1) and (-1, 2) via dot product.", "target": "2 * (-1) + 1 * 2"}
+{"grade": "9-10", "input": "A cone with r = 6 and h = 8. Its volume term?", "target": "1/3 * π * 6^2 * 8"}
+{"grade": "9-10", "input": "Einstein's E = m c^2 with m = 2.", "target": "2 * c^2"}
+{"grade": "9-10", "input": "Rearrange z = (a + b) / 2 * h to solve for a.", "target": "a = 2z/h - b"}
+{"grade": "9-10", "input": "Write the geometric series 1 + r with r = 5 for two terms.", "target": "1 + 5"}
+{"grade": "9-10", "input": "Probability: drawing two red balls from a bag with 2 of 5 red, without replacement.", "target": "2/5 * 1/4"}
+{"grade": "9-10", "input": "Exponential decay: 15 % decrease per year from 100.", "target": "100 * 0.85^n"}
+{"grade": "9-10", "input": "The x-coordinates of the intersection of y = x^2 and y = 9.", "target": "x^2 = 9"}
+{"grade": "9-10", "input": "The mean of -4 and 8.", "target": "(-4 + 8) / 2"}
+{"grade": "9-10", "input": "Write the ratio sin(alpha) = 8 / H.", "target": "sin(alpha) = 8 / H"}
+{"grade": "9-10", "input": "Write B = x + 2 as equation to solve for x.", "target": "x + 2 = 5"}
+{"grade": "9-10", "input": "A parabola opens upward if is coefficient a > 0. Check a = 3.", "target": "3 > 0"}
+{"grade": "9-10", "input": "Simplify x^2 / x.", "target": "x^2 / x"}
+{"grade": "9-10", "input": "Evaluate sin(30°) + cos(60°) as a term.", "target": "0.5 + 0.5"}
+{"grade": "9-10", "input": "Where is the vertex of y = (x - 1)^2 - 4?", "target": "S(1, -4)"}
+{"grade": "9-10", "input": "Write the inequality: 3x + 2 >= 5.", "target": "3x + 2 >= 5"}
+{"grade": "9-10", "input": "Factorize: x^2 - 49.", "target": "(x - 7)(x + 7)"}
+{"grade": "9-10", "input": "Shift the graph of y = x^2 up by 1 and right by 4.", "target": "y = (x - 4)^2 + 1"}
+{"grade": "9-10", "input": "Apply the pq-formula to x^2 - 6x + 8 = 0.", "target": "x = 3 ± sqrt(9 - 8)"}
+{"grade": "9-10", "input": "Convert a speed 72 km/h to m/s.", "target": "72 / 3.6"}
+{"grade": "9-10", "input": "Probability of three heads in three coin flips.", "target": "(1/2)^3"}
+{"grade": "9-10", "input": "Split a circle into 4 equal sectors: write 360/4.", "target": "360 / 4"}
+{"grade": "9-10", "input": "The volume of a prism with base 15 cm² and height 7 cm.", "target": "15 * 7"}
+{"grade": "9-10", "input": "The second binomial formula: (a - b)^2.", "target": "a^2 - 2ab + b^2"}
+{"grade": "9-10", "input": "Evaluate f(x) = |x| + 1 at x = -4.", "target": "|-4| + 1"}
+{"grade": "9-10", "input": "A horizontal line has slope m = ?", "target": "m = 0"}
+{"grade": "9-10", "input": "Evaluate f(4) for the basic parabola y = x^2.", "target": "4^2"}
+{"grade": "9-10", "input": "Express in a term: half of b plus 3.", "target": "b/2 + 3"}
+{"grade": "9-10", "input": "Write the inequality representing x greater than 2.", "target": "x > 2"}
+{"grade": "9-10", "input": "Write the doubling time equation: 2^x = 32, give x = ?", "target": "x = log_2(32)"}
+{"grade": "9-10", "input": "For the inverse proportional y = 12/x, find y for x = 4.", "target": "12 / 4"}
+{"grade": "9-10", "input": "The length/magnitude of direction vector (2, -1).", "target": "sqrt(2^2 + (-1)^2)"}
+{"grade": "9-10", "input": "Increase its radius from 3 and 6: difference of circles circumference.", "target": "2π * 6 - 2π * 3"}
+{"grade": "9-10", "input": "The area of a rectangle under a curve is wide 4 height 7.", "target": "4 * 7"}
+{"grade": "9-10", "input": "The surface area of a sphere 4πr² with r = 2.", "target": "4π * 2^2"}
+{"grade": "9-10", "input": "Rearrange ab + c = 0 for a.", "target": "a = -c / b"}
+{"grade": "9-10", "input": "Write the vertex form: 5(x - 2)^2 - 3.", "target": "y = 5(x - 2)^2 - 3"}
+{"grade": "9-10", "input": "Half of 2^8. Give the term.", "target": "2^8 / 2"}
+{"grade": "9-10", "input": "Arc length of 45° on a circle of radius 6.", "target": "45/180 * π * 6"}
+{"grade": "9-10", "input": "Write the vertex form of 2x^2 + 8x + 8.", "target": "2(x + 2)^2"}
+{"grade": "9-10", "input": "Evaluate the exponential 0.5^x at x = 2.", "target": "0.5^2"}
+{"grade": "9-10", "input": "Write the amplitude of 3 sin(x).", "target": "3"}
+{"grade": "9-10", "input": "The difference of two numbers is 4. Write a - b = 4.", "target": "a - b = 4"}
+{"grade": "9-10", "input": "A line has y-intercept 5 and slope 2.", "target": "y = 2x + 5"}
+{"grade": "9-10", "input": "First step for solving 3x² - 27 = 0: isolate x².", "target": "3x^2 = 27"}
+{"grade": "9-10", "input": "A 40% markup is written as a factor.", "target": "1.4"}
+{"grade": "9-10", "input": "The slope of a 8 % incline over 100 m.", "target": "8 / 100"}
+{"grade": "9-10", "input": "Write the pq-formula steps for x² - 2x - 3 = 0.", "target": "x = 1 ± sqrt(1 + 3)"}
+{"grade": "9-10", "input": "Heron's formula? Instead: the triangle sides 3, 4, 5. Write the half-perimeter.", "target": "(3 + 4 + 5) / 2"}
+{"grade": "9-10", "input": "Simplify (4x^2) / (2x).", "target": "(4x^2) / (2x)"}
+{"grade": "9-10", "input": "Write the quadratic equation 5x^2 = 0.", "target": "5x^2 = 0"}
+{"grade": "9-10", "input": "What is the domain of f(x) = |x|?", "target": "D = R"}
+{"grade": "9-10", "input": "Model the doubling: 2 = 1.1^x.", "target": "1.1^x = 2"}
+{"grade": "9-10", "input": "The absolute value of the determinant of (2,2) and (5,1), written out.", "target": "|2 * 1 - 2 * 5|"}
+{"grade": "9-10", "input": "A triangle with alpha + beta = 90°. Write the sum equation.", "target": "alpha + beta = 90°"}
+{"grade": "9-10", "input": "Evaluate h(x) = 10 - x² at x = 3.", "target": "10 - 9"}
+{"grade": "9-10", "input": "Write the circle equation centered at origin with radius 6.", "target": "x^2 + y^2 = 36"}
+{"grade": "9-10", "input": "15 sweets shared by 3 children. The term?", "target": "15 / 3"}
+{"grade": "9-10", "input": "The slope of the line through (0, 0) and (5, 4).", "target": "4 / 5"}
+{"grade": "9-10", "input": "Solve 3^x = 27: give the log form.", "target": "x = log_3(27)"}
+{"grade": "9-10", "input": "Find critical points: set the derivative 2x + 4 to zero.", "target": "2x + 4 = 0"}
+{"grade": "9-10", "input": "Combinatorics: choose 3 from 10 as factorial formula.", "target": "10! / (3! * 7!)"}
+{"grade": "9-10", "input": "Evaluate f(x) = e^x at 0.", "target": "e^0"}
+{"grade": "9-10", "input": "Check perpendicularity of (1, 2) and (2, -1) via dot product.", "target": "1 * 2 + 2 * (-1)"}
+{"grade": "9-10", "input": "The perimeter of a semicircle with radius 3.", "target": "π * 3 + 6"}
+{"grade": "9-10", "input": "Find the intersection of the lines y = 3x - 2 and y = -x + 6 by setting the equations equal.", "target": "3x - 2 = -x + 6"}
+{"grade": "9-10", "input": "What is the arc length of a quarter circle with radius 5?", "target": "1/4 * 2π * 5"}
+{"grade": "9-10", "input": "Write the equation that represents the zeros of f(x) = x^2 - 5x.", "target": "x^2 - 5x = 0"}
+{"grade": "11-12", "input": "Given f(x) = x^3. What is the derivative?", "target": "d/dx x^3"}
+{"grade": "11-12", "input": "Given f(x) = x^2 + 3x - 5. What is the derivative?", "target": "d/dx (x^2 + 3x - 5)"}
+{"grade": "11-12", "input": "Given f(x) = x * e^x. What is the derivative?", "target": "d/dx (x * e^x)"}
+{"grade": "11-12", "input": "What is the slope of the tangent to f(x) = x^2 at x = 3?", "target": "f'(3) = 2 * 3"}
+{"grade": "11-12", "input": "Find the vertex of f(x) = x^2 - 4x + 5.", "target": "f'(x) = 2x - 4 = 0"}
+{"grade": "11-12", "input": "What is the antiderivative of f(x) = x^2?", "target": "∫ x^2 dx"}
+{"grade": "11-12", "input": "Calculate the integral from 0 to 2 of x dx.", "target": "∫_0^2 x dx"}
+{"grade": "11-12", "input": "How big is the area between f(x) = x and the x-axis from 0 to 3?", "target": "∫_0^3 x dx"}
+{"grade": "11-12", "input": "Solve the equation 2^x = 16.", "target": "2^x = 16"}
+{"grade": "11-12", "input": "Solve the equation 3^(x + 1) = 81.", "target": "3^(x + 1) = 81"}
+{"grade": "11-12", "input": "Calculate the base-10 logarithm of 1000.", "target": "log10(1000)"}
+{"grade": "11-12", "input": "Solve the equation ln(x) = 2.", "target": "ln(x) = 2"}
+{"grade": "11-12", "input": "Solve the equation 2^x = 10.", "target": "2^x = 10"}
+{"grade": "11-12", "input": "Solve sin(x) = 1/2 for x between 0 and 360 degrees.", "target": "sin(x) = 1/2"}
+{"grade": "11-12", "input": "A triangle has sides a = 5, b = 6 and c = 7. Calculate cos(gamma).", "target": "cos(g) = (5^2 + 6^2 - 7^2) / (2 * 5 * 6)"}
+{"grade": "11-12", "input": "2 people are to be chosen out of 5. How many possibilities are there?", "target": "C(5, 2)"}
+{"grade": "11-12", "input": "What is the probability of getting heads on a coin toss?", "target": "P = 1/2"}
+{"grade": "11-12", "input": "What is the probability of rolling a 6 with a die?", "target": "P = 1/6"}
+{"grade": "11-12", "input": "Given f(x) = (2x + 1)^3. What is the derivative?", "target": "d/dx (2x + 1)^3"}
+{"grade": "11-12", "input": "Given f(x) = e^(2x). What is the derivative?", "target": "d/dx e^(2x)"}
+{"grade": "11-12", "input": "Given f(x) = ln(x). What is the derivative?", "target": "d/dx ln(x)"}
+{"grade": "11-12", "input": "Simplify f(x) = (x^2 - 1) / (x - 1).", "target": "(x^2 - 1) / (x - 1)"}
+{"grade": "11-12", "input": "Calculate the limit of sin(x) / x as x approaches 0.", "target": "lim x→0 (sin(x) / x)"}
+{"grade": "11-12", "input": "Give an antiderivative of f(x) = 3x^2.", "target": "∫ 3x^2 dx"}
+{"grade": "11-12", "input": "A rectangle has a fixed perimeter of 20. How big must it be so the area becomes maximal?", "target": "A = l(10 - l); A' = 10 - 2l = 0"}
+{"grade": "11-12", "input": "Solve the equation e^x = 5.", "target": "e^x = 5"}
+{"grade": "11-12", "input": "What is the magnitude of the vector (3, 4)?", "target": "sqrt(3^2 + 4^2)"}
+{"grade": "11-12", "input": "Are the vectors (1, 2) and (2, -1) perpendicular?", "target": "1 * 2 + 2 * (-1)"}
+{"grade": "11-12", "input": "A substance has a half-life of 10 hours. How much of 1000 mg is left after 20 hours?", "target": "1000 * (1/2)^(20 / 10)"}
+{"grade": "11-12", "input": "Given sin(30 degrees). What is the exact value?", "target": "sin(30°)"}
+{"grade": "11-12", "input": "Given f(x) = x^5. What is the derivative?", "target": "d/dx x^5"}
+{"grade": "11-12", "input": "Given f(x) = 4x^3. What is the derivative?", "target": "d/dx 4x^3"}
+{"grade": "11-12", "input": "Given f(x) = 1/x. What is the derivative?", "target": "d/dx 1/x"}
+{"grade": "11-12", "input": "Given f(x) = sqrt(x). What is the derivative?", "target": "d/dx sqrt(x)"}
+{"grade": "11-12", "input": "Given f(x) = sin(x). What is the derivative?", "target": "d/dx sin(x)"}
+{"grade": "11-12", "input": "Given f(x) = cos(x). What is the derivative?", "target": "d/dx cos(x)"}
+{"grade": "11-12", "input": "Given f(x) = x / (x + 1). What is the derivative (quotient rule)?", "target": "d/dx (x / (x + 1))"}
+{"grade": "11-12", "input": "Given f(x) = sin(2x). What is the derivative (chain rule)?", "target": "d/dx sin(2x)"}
+{"grade": "11-12", "input": "What is the slope of f(x) = x^3 - 4x at x = 2?", "target": "f'(2) = 3 * 2^2 - 4"}
+{"grade": "11-12", "input": "What is the slope of the tangent to f(x) = x^2 at x = 1?", "target": "f'(1) = 2 * 1"}
+{"grade": "11-12", "input": "Find the extremum of f(x) = x^2 - 6x + 8.", "target": "2x - 6 = 0"}
+{"grade": "11-12", "input": "What is the antiderivative of f(x) = x + 1?", "target": "∫ (x + 1) dx"}
+{"grade": "11-12", "input": "What is the antiderivative of f(x) = sin(x)?", "target": "∫ sin(x) dx"}
+{"grade": "11-12", "input": "Calculate the integral from 0 to 1 of x^2 dx.", "target": "∫_0^1 x^2 dx"}
+{"grade": "11-12", "input": "Calculate the integral from 1 to 3 of 2 dx.", "target": "∫_1^3 2 dx"}
+{"grade": "11-12", "input": "How big is the area under f(x) = 3x from 0 to 3?", "target": "∫_0^3 3x dx"}
+{"grade": "11-12", "input": "Solve the equation: 5^x = 125.", "target": "5^x = 125"}
+{"grade": "11-12", "input": "Solve the equation: (1/2)^x = 1/16.", "target": "(1/2)^x = 1/16"}
+{"grade": "11-12", "input": "Solve the equation: 2^(3x) = 64.", "target": "2^(3x) = 64"}
+{"grade": "11-12", "input": "Calculate log2(8).", "target": "log2(8)"}
+{"grade": "11-12", "input": "Calculate log3(81).", "target": "log3(81)"}
+{"grade": "11-12", "input": "Solve the equation: log10(x) = 2.", "target": "log10(x) = 2"}
+{"grade": "11-12", "input": "Solve the equation: ln(2x) = 1.", "target": "ln(2x) = 1"}
+{"grade": "11-12", "input": "Solve cos(x) = 1/2 for x between 0 and 360 degrees.", "target": "cos(x) = 1/2"}
+{"grade": "11-12", "input": "Solve tan(x) = 1 for x between 0 and 180 degrees.", "target": "tan(x) = 1"}
+{"grade": "11-12", "input": "3 people are to be chosen out of 10. How many possibilities are there?", "target": "C(10, 3)"}
+{"grade": "11-12", "input": "In how many ways can 5 people be arranged in a row?", "target": "5!"}
+{"grade": "11-12", "input": "How many arrangements are there for 4 different letters?", "target": "4!"}
+{"grade": "11-12", "input": "What is the probability of rolling two sixes with two dice?", "target": "1/6 * 1/6"}
+{"grade": "11-12", "input": "What is the probability of getting exactly 2 heads in 3 coin tosses?", "target": "C(3, 2) * (1/2)^2 * (1/2)"}
+{"grade": "11-12", "input": "What is the magnitude of the vector (-3, 4)?", "target": "sqrt((-3)^2 + 4^2)"}
+{"grade": "11-12", "input": "What is the magnitude of the vector (2, 2, 1)?", "target": "sqrt(2^2 + 2^2 + 1^2)"}
+{"grade": "11-12", "input": "Calculate the dot product of the vectors (2, 3) and (2, -4).", "target": "2 * 2 + 3 * (-4)"}
+{"grade": "11-12", "input": "Are the vectors (3, 1) and (1, -3) orthogonal?", "target": "3 * 1 + 1 * (-3)"}
+{"grade": "11-12", "input": "Calculate the limit of (x^2 - 4) / (x - 2) as x approaches 2.", "target": "lim x→2 ((x^2 - 4) / (x - 2))"}
+{"grade": "11-12", "input": "Calculate the limit of 1/x as x approaches infinity.", "target": "lim x→∞ (1 / x)"}
+{"grade": "11-12", "input": "What is the antiderivative of f(x) = e^x?", "target": "∫ e^x dx"}
+{"grade": "11-12", "input": "What is the antiderivative of f(x) = cos(x)?", "target": "∫ cos(x) dx"}
+{"grade": "11-12", "input": "A substance has a half-life of 5 years. How much of 2000 mg is left after 15 years?", "target": "2000 * (1/2)^(15 / 5)"}
+{"grade": "11-12", "input": "A population grows by 6% per year. After how many years has it doubled?", "target": "1.06^t = 2"}
+{"grade": "11-12", "input": "Given f(x) = e^(-x). What is the derivative?", "target": "d/dx e^(-x)"}
+{"grade": "11-12", "input": "Given f(x) = x^2 * e^x. What is the derivative (product rule)?", "target": "d/dx (x^2 * e^x)"}
+{"grade": "11-12", "input": "Given f(x) = ln(3x). What is the derivative (chain rule)?", "target": "d/dx ln(3x)"}
+{"grade": "11-12", "input": "Given f(x) = e^(x^2). What is the derivative (chain rule)?", "target": "d/dx e^(x^2)"}
+{"grade": "11-12", "input": "Are the vectors (1, -2) and (2, 1) perpendicular?", "target": "1 * 2 + (-2) * 1"}
+{"grade": "11-12", "input": "Find the zero of f(x) = 3x - 12.", "target": "3x - 12 = 0"}
+{"grade": "11-12", "input": "Solve the equation: ln(x) + 1 = 3.", "target": "ln(x) + 1 = 3"}
+{"grade": "11-12", "input": "Solve the equation: 2 * 3^x = 54.", "target": "2 * 3^x = 54"}
+{"grade": "11-12", "input": "Solve the inequality: (x - 1)(x + 2) > 0.", "target": "(x - 1)(x + 2) > 0"}
+{"grade": "11-12", "input": "Check the vectors (1, 2) and (3, 6) for parallelism via their ratio.", "target": "3 / 1 = 6 / 2"}
+{"grade": "11-12", "input": "Given f(x) = x^7. What is the derivative?", "target": "d/dx x^7"}
+{"grade": "11-12", "input": "Given f(x) = 5x^2. What is the derivative?", "target": "d/dx 5x^2"}
+{"grade": "11-12", "input": "Given f(x) = x^(-2). What is the derivative?", "target": "d/dx x^(-2)"}
+{"grade": "11-12", "input": "Given f(x) = tan(x). What is the derivative?", "target": "d/dx tan(x)"}
+{"grade": "11-12", "input": "Given f(x) = (x^2 + 1)(x - 2). What is the derivative (product rule)?", "target": "d/dx ((x^2 + 1)(x - 2))"}
+{"grade": "11-12", "input": "Given f(x) = (x^3 + 2x) / x. What is the derivative (quotient rule)?", "target": "d/dx ((x^3 + 2x) / x)"}
+{"grade": "11-12", "input": "Given f(x) = e^(3x). What is the derivative?", "target": "d/dx e^(3x)"}
+{"grade": "11-12", "input": "Given f(x) = ln(2x + 1). What is the derivative?", "target": "d/dx ln(2x + 1)"}
+{"grade": "11-12", "input": "What is the slope of f(x) = x^3 at x = -1?", "target": "f'(-1) = 3 * (-1)^2"}
+{"grade": "11-12", "input": "What is the slope of f(x) = 4x^2 at x = 2?", "target": "f'(2) = 8 * 2"}
+{"grade": "11-12", "input": "Find the extremum of f(x) = 2x^2 - 8x + 3.", "target": "4x - 8 = 0"}
+{"grade": "11-12", "input": "Find the inflection point of f(x) = x^3 - 6x.", "target": "f''(x) = 6x = 0"}
+{"grade": "11-12", "input": "What is the antiderivative of f(x) = x^4?", "target": "∫ x^4 dx"}
+{"grade": "11-12", "input": "What is the antiderivative of f(x) = 4x^3?", "target": "∫ 4x^3 dx"}
+{"grade": "11-12", "input": "What is the antiderivative of f(x) = x^2 + x?", "target": "∫ (x^2 + x) dx"}
+{"grade": "11-12", "input": "Calculate the integral from 1 to 2 of 3x^2 dx.", "target": "∫_1^2 3x^2 dx"}
+{"grade": "11-12", "input": "How big is the area between f(x) = x and g(x) = x^2 from 0 to 1?", "target": "∫_0^1 (x - x^2) dx"}
+{"grade": "11-12", "input": "Solve the equation: e^x = 3.", "target": "e^x = 3"}
+{"grade": "11-12", "input": "Solve the equation: 4^x = 64.", "target": "4^x = 64"}
+{"grade": "11-12", "input": "Solve the equation: 3^(x + 2) = 27.", "target": "3^(x + 2) = 27"}
+{"grade": "11-12", "input": "Calculate log10(0.01).", "target": "log10(0.01)"}
+{"grade": "11-12", "input": "Calculate ln(e).", "target": "ln(e)"}
+{"grade": "11-12", "input": "Calculate ln(1).", "target": "ln(1)"}
+{"grade": "11-12", "input": "Calculate log2(32).", "target": "log2(32)"}
+{"grade": "11-12", "input": "Calculate log5(125).", "target": "log5(125)"}
+{"grade": "11-12", "input": "Solve the equation: ln(x) = 3.", "target": "ln(x) = 3"}
+{"grade": "11-12", "input": "Solve the equation: log10(x) = -1.", "target": "log10(x) = -1"}
+{"grade": "11-12", "input": "Solve the equation: 2 * e^x = 10.", "target": "2 * e^x = 10"}
+{"grade": "11-12", "input": "Solve sin(x) = sqrt(2) / 2 for x between 0 and 360 degrees.", "target": "sin(x) = sqrt(2) / 2"}
+{"grade": "11-12", "input": "Solve cos(x) = 0 for x between 0 and 360 degrees.", "target": "cos(x) = 0"}
+{"grade": "11-12", "input": "What is the probability of getting at least one head in 2 coin tosses?", "target": "1 - (1/2)^2"}
+{"grade": "11-12", "input": "What is the probability of rolling a sum of 7 with two dice?", "target": "6 / 36"}
+{"grade": "11-12", "input": "4 people are to be chosen out of 7. How many possibilities are there?", "target": "C(7, 4)"}
+{"grade": "11-12", "input": "In how many ways can 3 different books be arranged?", "target": "3!"}
+{"grade": "11-12", "input": "What is the magnitude of the vector (7, 24)?", "target": "sqrt(7^2 + 24^2)"}
+{"grade": "11-12", "input": "Calculate the dot product of the vectors (1, 2, 3) and (4, 5, 6).", "target": "1 * 4 + 2 * 5 + 3 * 6"}
+{"grade": "11-12", "input": "Are the vectors (2, 5) and (5, -2) perpendicular?", "target": "2 * 5 + 5 * (-2)"}
+{"grade": "11-12", "input": "Calculate the limit of (x^2 + x) / x as x approaches 0.", "target": "lim x→0 ((x^2 + x) / x)"}
+{"grade": "11-12", "input": "Calculate the limit of (2x + 1) / x as x approaches infinity.", "target": "lim x→∞ ((2x + 1) / x)"}
+{"grade": "11-12", "input": "What is the antiderivative of f(x) = e^(2x)?", "target": "∫ e^(2x) dx"}
+{"grade": "11-12", "input": "What is the antiderivative of f(x) = 1/x?", "target": "∫ 1/x dx"}
+{"grade": "11-12", "input": "Calculate the integral from 0 to pi of sin(x) dx.", "target": "∫_0^pi sin(x) dx"}
+{"grade": "11-12", "input": "A 100 m fence along a house should form a rectangle of maximum area. Set up the objective function.", "target": "A = x(100 - 2x); A' = 100 - 4x = 0"}
+{"grade": "11-12", "input": "A substance has a half-life of 2 hours. How much of 100 g is left after 8 hours?", "target": "100 * (1/2)^(8 / 2)"}
+{"grade": "11-12", "input": "A population grows by 3% per year. After how many years has it doubled?", "target": "1.03^t = 2"}
+{"grade": "11-12", "input": "Given f(x) = sqrt(2x + 1). What is the derivative (chain rule)?", "target": "d/dx sqrt(2x + 1)"}
+{"grade": "11-12", "input": "Given f(x) = (x - 3)^4. What is the derivative?", "target": "d/dx (x - 3)^4"}
+{"grade": "11-12", "input": "What is the antiderivative of f(x) = 5x^4?", "target": "∫ 5x^4 dx"}
+{"grade": "11-12", "input": "Find the zeros of f(x) = x^3 - x.", "target": "x^3 - x = 0"}
+{"grade": "11-12", "input": "Given f(x) = x * sin(x). What is the derivative (product rule)?", "target": "d/dx (x * sin(x))"}
+{"grade": "11-12", "input": "Find the derivative of f(x) = 3x^2.", "target": "f'(x) = 6x"}
+{"grade": "11-12", "input": "The derivative of f(x) = e^x.", "target": "d/dx (e^x)"}
+{"grade": "11-12", "input": "What is the derivative of f(x) = ln(x)?", "target": "d/dx (ln(x))"}
+{"grade": "11-12", "input": "Product rule for f(x) = x * sin(x).", "target": "d/dx (x * sin(x))"}
+{"grade": "11-12", "input": "Solve the exponential equation: 2^x = 16.", "target": "x = log_2(16)"}
+{"grade": "11-12", "input": "Write down the antiderivative of 3x^3 - 1.", "target": "∫ (3x^3 - 1) dx"}
+{"grade": "11-12", "input": "The logarithm law: ln(a) + ln(b) = ?", "target": "ln(a * b)"}
+{"grade": "11-12", "input": "Chain rule applied to f(x) = e^(2x).", "target": "d/dx (e^(2x))"}
+{"grade": "11-12", "input": "Binomial distribution: n=9, p=1/3, k=2 as a term.", "target": "C(9,2) * (1/3)^2 * (2/3)^7"}
+{"grade": "11-12", "input": "The limit of sin(x)/x as x approaches 0.", "target": "lim x->0 sin(x)/x"}
+{"grade": "11-12", "input": "The dot product of (2, 3, 1) and (4, 1, 5).", "target": "2*4 + 3*1 + 1*5"}
+{"grade": "11-12", "input": "The cross product of unit vectors (1, 0, 0) and (0, 0, 1).", "target": "(0, -1, 0)"}
+{"grade": "11-12", "input": "Write a line in vector form through A and B.", "target": "g = A + t*(B-A)"}
+{"grade": "11-12", "input": "Binomial probability: P(X=5) for n=10, p=0.4.", "target": "C(10,5) * 0.4^5 * 0.6^5"}
+{"grade": "11-12", "input": "The slope of f(x) = x^2 at x = 3.", "target": "f'(3) = 6"}
+{"grade": "11-12", "input": "Half-life: 60 mg, half-life 5 h. How much after 15 h?", "target": "60 * (1/2)^3"}
+{"grade": "11-12", "input": "Write the indefinite integral of 2x + 1.", "target": "∫ (2x + 1) dx"}
+{"grade": "11-12", "input": "The second derivative of f(x) = x^3.", "target": "f''(x) = 6x"}
+{"grade": "11-12", "input": "The inverse function of f(x) = 2x + 1.", "target": "f^-1(x) = (x - 1)/2"}
+{"grade": "11-12", "input": "Probability of at least one six when rolling two dice.", "target": "1 - (5/6)^2"}
+{"grade": "11-12", "input": "Give the normal vector of the plane x + 2y + 2z = 5.", "target": "(1, 2, 2)"}
+{"grade": "11-12", "input": "Chain rule applied to f(x) = sin(3x).", "target": "d/dx (sin(3x))"}
+{"grade": "11-12", "input": "The second derivative of u(x) = e^x.", "target": "u''(x) = e^x"}
+{"grade": "11-12", "input": "Exponential growth: 200 * e^(0.05t) at t = 10.", "target": "200 * e^(0.5)"}
+{"grade": "11-12", "input": "Combine the logs: log(a) + log(b) into one term.", "target": "log(ab)"}
+{"grade": "11-12", "input": "Write the definite integral of 2x from 0 to 3.", "target": "∫_0^3 2x dx"}
+{"grade": "11-12", "input": "The quotient rule for f(x) = (x^2)/(x + 1).", "target": "d/dx (x^2 / (x+1))"}
+{"grade": "11-12", "input": "The derivative of cos(x).", "target": "d/dx (cos(x))"}
+{"grade": "11-12", "input": "Solve the logarithmic equation: ln(x) = 2.", "target": "x = e^2"}
+{"grade": "11-12", "input": "Find the derivative of the cubic and set it to zero: f(x) = x^3 - 3x.", "target": "3x^2 - 3 = 0"}
+{"grade": "11-12", "input": "The distance between points (3, 5) and (7, 2).", "target": "sqrt((7-3)^2 + (2-5)^2)"}
+{"grade": "11-12", "input": "Orthogonality: (1, a) dot (2, 3) = 0.", "target": "1*2 + a*3 = 0"}
+{"grade": "11-12", "input": "The second derivative of f(x) = 2x^3.", "target": "f''(x) = 12x"}
+{"grade": "11-12", "input": "Doubling time: solve the equation 1.05^x = 2 for x.", "target": "x = log(2) / log(1.05)"}
+{"grade": "11-12", "input": "Use integration by parts: write the integral of x e^x.", "target": "∫ x e^x dx"}
+{"grade": "11-12", "input": "Differentiate term by term: 3x^2 + 4x.", "target": "6x + 4"}
+{"grade": "11-12", "input": "The slope of a tangent is 4. What is the slope of the normal line?", "target": "m_N = -1/4"}
+{"grade": "11-12", "input": "Pyramid volume: (1/3) * A * h with A = 12 and h = 6.", "target": "(1/3) * 12 * 6"}
+{"grade": "11-12", "input": "The derivative of the square root function f(x) = sqrt(x).", "target": "d/dx (sqrt(x))"}
+{"grade": "11-12", "input": "The area of a triangle with two vectors a and b: which formula?", "target": "1/2 * |a x b|"}
+{"grade": "11-12", "input": "Compose g(x) = x^2 and f(u) = u + 1: give f(g(x)).", "target": "x^2 + 1"}
+{"grade": "11-12", "input": "The mean of a data set: 6, 8, 10.", "target": "(6 + 8 + 10) / 3"}
+{"grade": "11-12", "input": "The sum of natural numbers 1 to 10 via n(n+1)/2.", "target": "10 * 11 / 2"}
+{"grade": "11-12", "input": "Doubling equation for growth 50 * 1.03^t: write 1.03^t = 2.", "target": "1.03^t = 2"}
+{"grade": "11-12", "input": "The law of sines for a = 4, A = 30°, B = 45°: write the ratio.", "target": "4 / sin(30°) = b / sin(45°)"}
+{"grade": "11-12", "input": "Write cos(30°) as a known value.", "target": "cos(30°) = 0.866..."}
+{"grade": "11-12", "input": "Solve the simple differential equation y' = 2y by finding the antiderivative.", "target": "y = e^(2x) * C"}
+{"grade": "11-12", "input": "The product rule for f(x) = x * e^x.", "target": "d/dx (x e^x)"}
+{"grade": "11-12", "input": "Evaluate sin(30°).", "target": "sin(30°) = 0.5"}
+{"grade": "11-12", "input": "Subtract the vectors (3, 2, 1) from (1, 2, 3).", "target": "(1 - 3, 2 - 2, 3 - 1)"}
+{"grade": "11-12", "input": "Volume via integral: cylinder radius 2, length 4. Write ∫_0^4 π r^2 dx.", "target": "∫_0^4 π * 4 dx"}
+{"grade": "11-12", "input": "Compute the dot product of (4, 2) and (-1, 3).", "target": "4*(-1) + 2*3"}
+{"grade": "11-12", "input": "Write tan(30°) as an exact value.", "target": "tan(30°) = 1/sqrt(3)"}
+{"grade": "11-12", "input": "Extreme points: derivative of x^2 - 4x set to zero.", "target": "2x - 4 = 0"}
+{"grade": "11-12", "input": "The derivative of the exponential function a^x.", "target": "d/dx (a^x)"}
+{"grade": "11-12", "input": "The definite integral of x^2 from 1 to 2.", "target": "∫_1^2 x^2 dx"}
+{"grade": "11-12", "input": "The magnitude of the vector (3, 4, 12).", "target": "sqrt(3^2 + 4^2 + 12^2)"}
+{"grade": "11-12", "input": "Add complex numbers: (1 + 2i) + (3 - 5i).", "target": "(1 + 2i) + (3 - 5i)"}
+{"grade": "11-12", "input": "Standard normal distribution: notation for P(Z ≤ z).", "target": "Φ(z)"}
+{"grade": "11-12", "input": "Chain rule: derivative of e^(2x).", "target": "e^(2x) * 2"}
+{"grade": "11-12", "input": "The gradient of f(x, y) = x^2 + y^2.", "target": "∇f = (2x, 2y)"}
+{"grade": "11-12", "input": "Coordinate form of the plane with normal (1, 2, 1) and d = 4.", "target": "x + 2y + z = 4"}
+{"grade": "11-12", "input": "The limit of 1/x as x grows to infinity.", "target": "lim x -> ∞ 1/x = 0"}
+{"grade": "11-12", "input": "Evaluate the integral of (x + 2)^3.", "target": "∫ (x + 2)^3 dx"}
+{"grade": "11-12", "input": "The magnitude of the vector from (1, 1) to (4, 5).", "target": "sqrt((4-1)^2 + (5-1)^2)"}
+{"grade": "11-12", "input": "Taylor polynomial of degree 1 for f(x) = e^x at 0.", "target": "T_1(x) = 1 + x"}
+{"grade": "11-12", "input": "The derivative of sphere volume V(r) = (4/3)πr^3 with respect to r.", "target": "dV/dr = 4πr^2"}
+{"grade": "11-12", "input": "Find zeros of the derivative: f'(x) = 2x - 3.", "target": "2x - 3 = 0"}
+{"grade": "11-12", "input": "The midpoint of A(2, 1) and B(8, 5).", "target": "((2+8)/2, (1+5)/2)"}
+{"grade": "11-12", "input": "The velocity is the derivative of position: if s(t) = 2t^2, give s'(t).", "target": "s'(t) = 4t"}
+{"grade": "11-12", "input": "Binomial probability of no success with n = 5, p = 0.1.", "target": "0.9^5"}
+{"grade": "11-12", "input": "Product rule for f'(x)g(x) + f(x)g'(x) with f = x^2 and g = e^x.", "target": "2x * e^x + x^2 * e^x"}
+{"grade": "11-12", "input": "Write 4 * sqrt(x) as a power.", "target": "4 * x^(1/2)"}
+{"grade": "11-12", "input": "Line through (1, 2) with direction (3, 0) in vector form.", "target": "g = (1, 2) + t * (3, 0)"}
+{"grade": "11-12", "input": "Write the cosine angle formula for two vectors a and b.", "target": "cos(theta) = (a·b) / (|a| |b|)"}
+{"grade": "11-12", "input": "Standardize x = 10 with mean 8 and sigma 2.", "target": "z = (10 - 8) / 2"}
+{"grade": "11-12", "input": "Zeros of f(x) = x(x - 3).", "target": "x(x - 3) = 0"}
+{"grade": "11-12", "input": "Standard deviation is the square root of variance. Write the expression.", "target": "sqrt(Var)"}
+{"grade": "11-12", "input": "Find inflection points: f''(x) = 6x - 6 set to zero.", "target": "6x - 6 = 0"}
+{"grade": "11-12", "input": "The derivative of f(x) = 5^x.", "target": "d/dx (5^x) = 5^x * ln(5)"}
+{"grade": "11-12", "input": "Substitution trick: set u = x^2 in the integral of 2x e^(x^2).", "target": "u = x^2, du = 2x dx"}
+{"grade": "11-12", "input": "Tangent equation: f(3) = 5, f'(3) = 2.", "target": "t(x) = 2(x - 3) + 5"}
+{"grade": "11-12", "input": "In y = C * e^(kt): which value is y(0)?", "target": "y(0) = C"}
+{"grade": "11-12", "input": "Two vectors are parallel if...", "target": "a = r * b"}
+{"grade": "11-12", "input": "Find the third derivative of x^4.", "target": "f'''(x) = 24x"}
+{"grade": "11-12", "input": "Partial fractions: write the decomposition start for (2x)/(x(x+1)).", "target": "A/x + B/(x+1)"}
+{"grade": "11-12", "input": "Binomial: p = 0.3, n = 4. Write P(X = 2).", "target": "C(4,2) * 0.3^2 * 0.7^2"}
+{"grade": "11-12", "input": "Write the definite integral of 3 from 0 to 2.", "target": "∫_0^2 3 dx"}
+{"grade": "11-12", "input": "Injectivity: write the condition proof for f.", "target": "f(x1) = f(x2) => x1 = x2"}
+{"grade": "11-12", "input": "Concavity at 0 for f(x) = -x^2.", "target": "f''(0) = -2"}
+{"grade": "11-12", "input": "The magnitude of a cross product: |a x b| = ?", "target": "|a x b| = |a| |b| sin(theta)"}
+{"grade": "11-12", "input": "Arc length s = r * theta with theta = 2 and r = 4.", "target": "4 * 2"}
+{"grade": "11-12", "input": "Simplify x^0 for x ≠ 0.", "target": "f(x) = 1"}
+{"grade": "11-12", "input": "Derivatives of f(x) = x^3 - 3x.", "target": "f'(x) = 3x^2 - 3, f''(x) = 6x"}
+{"grade": "11-12", "input": "Doubling: N(t) = 40 * 2^(t/3). Evaluate for t = 3.", "target": "40 * 2^1"}
+{"grade": "11-12", "input": "How many orderings of the letters A, B, C exist?", "target": "3!"}
+{"grade": "11-12", "input": "The derivative x'(t) for x(t) = t^2.", "target": "x'(t) = 2t"}
+{"grade": "11-12", "input": "Write the limit notation: as x goes to a, f(x) goes to L.", "target": "lim x->a f(x) = L"}
+{"grade": "11-12", "input": "Fundamental theorem of calculus (indefinite): ∫_a^b f(x) dx = ?", "target": "F(b) - F(a)"}
+{"grade": "11-12", "input": "Expected value of a binomial variable with n = 20, p = 0.5.", "target": "20 * 0.5"}
+{"grade": "11-12", "input": "The link between slope m and inclination angle.", "target": "tan(alpha) = m"}
+{"grade": "11-12", "input": "Show (1, 2) and (2, 4) are linearly dependent.", "target": "(2, 4) = 2(1, 2)"}
+{"grade": "11-12", "input": "Integration by parts: write the integral of 1 * ln(x) dx.", "target": "∫ 1 * ln(x) dx"}
+{"grade": "11-12", "input": "Differentiate f(x) = 2x * ln(x) using the product rule.", "target": "d/dx (2x * ln(x))"}
+{"grade": "11-12", "input": "The area under y = 4 from x = 0 to 3 (a rectangle).", "target": "4 * 3"}
+{"grade": "11-12", "input": "Find the vertex form of y = x^2 - 4x + 7.", "target": "y = (x - 2)^2 + 3"}
+{"grade": "11-12", "input": "Two lines are parallel if their direction vectors v1 and v2 meet which condition?", "target": "v1 = k * v2"}
+{"grade": "11-12", "input": "The vector from A(1, 0) to B(3, 4).", "target": "B - A = (2, 4)"}
+{"grade": "11-12", "input": "An antiderivative of sin(x).", "target": "F(x) = -cos(x) + C"}
+{"grade": "11-12", "input": "Find the zeros of the parabola f(x) = x^2 - 9.", "target": "x^2 - 9 = 0"}
+{"grade": "11-12", "input": "Probability of getting at least two heads when flipping a coin three times.", "target": "P(X >= 2)"}
+{"grade": "11-12", "input": "Solve the differential equation y' = ky.", "target": "y = C * e^(kx)"}
+{"grade": "11-12", "input": "Distance from point P(0, 0, 0) to P1(1, -2, 2) as magnitude of the vector.", "target": "|(1, -2, 2)| = 3"}
+{"grade": "11-12", "input": "Write the general term formula for an arithmetic sequence with first term a1 and difference d.", "target": "a_n = a1 + (n-1) * d"}
+{"grade": "11-12", "input": "Stationary points of f(x) = x^2 - 2x: write f'(x) = 0.", "target": "2x - 2 = 0"}
+{"grade": "11-12", "input": "Are (1, 1) and (1, -1) orthogonal? Write the dot product.", "target": "1*1 + 1*(-1)"}
+{"grade": "11-12", "input": "Write the limit of (x - 1)/(x - 1) as x approaches 1.", "target": "lim x->1 (x-1)/(x-1)"}
+{"grade": "11-12", "input": "The notation for the probability within 2 sigma of a normal distribution.", "target": "P(± 2σ)"}
+{"grade": "11-12", "input": "Half-life: 0.5 = e^(k * T_h). Solve for k.", "target": "k = ln(0.5) / T_h"}
+{"grade": "11-12", "input": "The circumference of a circle with radius r.", "target": "2π * r"}
+{"grade": "11-12", "input": "The radius of a circle with circumference 12π.", "target": "r = 12π / (2π)"}
+{"grade": "11-12", "input": "Factorial of 6.", "target": "6!"}
+{"grade": "11-12", "input": "Write down the expression (a + b)^4.", "target": "(a + b)^4"}
+{"grade": "11-12", "input": "Substitute y = 2x into x + y = 9.", "target": "x + 2x = 9"}
+{"grade": "11-12", "input": "Write down the value of cos(0).", "target": "cos(0) = 1"}
+{"grade": "11-12", "input": "For which x is (1, 2) orthogonal to (x, -3)? Write the dot product equation.", "target": "1*x + 2*(-3) = 0"}
+{"grade": "11-12", "input": "The necessary condition for a maximum:", "target": "f'(x) = 0"}
+{"grade": "11-12", "input": "Solve log(x) = 3 for base 10.", "target": "x = 10^3"}
+{"grade": "11-12", "input": "Evaluate 2^x at x = 3.", "target": "2^3"}
+{"grade": "11-12", "input": "Write the indefinite integral of f(x) = 3 * e^(2x).", "target": "∫ 3 e^(2x) dx"}
+{"grade": "11-12", "input": "Find the second derivative of f(x) = x^2 * e^x.", "target": "f''(x) = e^x * (x^2 + 4x + 2)"}
+{"grade": "11-12", "input": "A line segment AB has midpoint M = (3, -1). If A = (1, 3), write the coordinates of B in as a term.", "target": "B = 2*M - A"}

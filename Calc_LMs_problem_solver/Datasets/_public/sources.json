@@ -1,0 +1,65 @@
+{
+  "howto_append": "python Datasets/fetch_public_data.py --append",
+  "sources": {
+    "svamp": {
+      "lang": "en",
+      "license": "MIT",
+      "desc": "SVAMP: 1000 Herausforderungs-Textaufgaben (Kl. 3-4), Gleichungen mit konkreten Zahlen",
+      "url": "https://github.com/arkilpatel/SVAMP",
+      "paper": "Patel et al., NAACL 2021",
+      "grades": {
+        "3-4": 1000,
+        "5-6": 0,
+        "7-8": 0,
+        "9-10": 0,
+        "11-12": 0
+      },
+      "rows_added": 1000
+    },
+    "asdiv": {
+      "lang": "en",
+      "license": "CC BY-NC 4.0 (nur nicht-kommerziell!)",
+      "desc": "ASDiv: 2305 diverse Textaufgaben mit Formeln (Kl. 1-6)",
+      "url": "https://github.com/chaochun/nlu-asdiv-dataset",
+      "paper": "Miao et al., ACL 2020",
+      "grades": {
+        "3-4": 1433,
+        "5-6": 103,
+        "7-8": 0,
+        "9-10": 0,
+        "11-12": 0
+      },
+      "rows_added": 1536
+    },
+    "gsm8k": {
+      "lang": "en",
+      "license": "MIT",
+      "desc": "GSM8K: 7.473 englische Textaufgaben, Ziel = letzter Rechenschritt",
+      "url": "https://github.com/openai/grade-school-math",
+      "paper": "Cobbe et al., 2021",
+      "grades": {
+        "3-4": 322,
+        "5-6": 5729,
+        "7-8": 1238,
+        "9-10": 0,
+        "11-12": 0
+      },
+      "rows_added": 7289
+    },
+    "gsm8k_de": {
+      "lang": "de",
+      "license": "abgeleitet von GSM8K (MIT), Spiegel-Lizenz 'other'",
+      "desc": "Deutsche GSM8K-Übersetzung (7.473 train + 1.319 test) mit CoT",
+      "url": "https://huggingface.co/datasets/math-across-languages/gsm8k-translated",
+      "paper": "Cobbe et al., 2021 (deutsch übersetzt)",
+      "grades": {
+        "3-4": 434,
+        "5-6": 6724,
+        "7-8": 1413,
+        "9-10": 0,
+        "11-12": 0
+      },
+      "rows_added": 8571
+    }
+  }
+}

@@ -34,7 +34,6 @@ MAX_NEW_TOKENS = 1
 MAX_INPUT_TOKENS = 2048
 
 DATASETS = [
-    "ianncity/GLM-5.2-Conversation",
     "sanjay-29-29/math-dataset-instruction",
     "MU-NLPC/Calc-gsm8k",
     "D3xter1922/proofwriter-dataset",
