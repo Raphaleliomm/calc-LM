@@ -28,6 +28,10 @@ Calc_LMs/**/checkpoints/*.pt
 Calc_LMs/**/checkpoints/checkpoint_*.pt
 Calc_LMs/**/checkpoints/best.pt
 Calc_LMs/**/checkpoints/final.pt
+# Numpy exports and packed embedding tables from local smoke runs
+Calc_LMs/**/checkpoints/*.npz
+Calc_LMs/**/checkpoints/*.bin
+Calc_LMs/**/checkpoints/*/
 
 # ===== Environment / secrets =====
 .env

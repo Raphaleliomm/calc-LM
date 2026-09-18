@@ -1,0 +1,16 @@
+{
+  "torch_model.py": "9b4a3ec122509cf54f9869cd63a01bd04afdaa292db5ff20cc607463799fd299",
+  "train.py": "72cf1e3f70652a695eeb873b7043a4ef37ae10a930207a935a9d7c80ac451593",
+  "data_v2.py": "112d5858857ae6ef97132fd9a20894f280e9c1a428564af1acb94bc6c5e2f867",
+  "tokenizer.py": "9df8badf332e3ae33e87f4b022efdf192c7d21c35d2191643efd030933938c4b",
+  "model.py": "55f6e2c45b037461b09135ff696c223c17f5a06ab51bb8c577d4fe5d914fae00",
+  "embedding_store.py": "3156720a53bfd7d061af6ad9eddbde1877e9aba511a714af23b6fe5cc2cda0b7",
+  "resident_embedding.py": "483ac21c10882240316195b054c8b351824f6ed01cbe42e25143f414294d0e52",
+  "inference.py": "55c274ad2b4ae3a0f9c9e63f4b4e51a51a3adfb651eb48daa46604859c218922",
+  "calculator_sim.py": "0259dc517243c3b99ae311e31373a3ff9f8d5f08cc5a00456acd5fe9aa1dd554",
+  "pretokenize_fineweb.py": "3e6a5e8c7380fd3dcfa4d6b8862b75b401c20f62dc10622f003aeba0e695a665",
+  "test_parity.py": "85c2e303f4b223be8789982a98e5bb9184bf899d81a90bc2ceda247c6de2e26a",
+  "test_e2e.py": "c24adbc9957e34f80a2e64a6497b45f9f928fed27d11ced1ee4ab5ec727c723c",
+  "test_resume.py": "dde394b5114498692d180536397dffb3d78d9045e5dd800916d93bc51f3a5470",
+  "checkpoints/tokenizer.json": "77fdb63bf6cec79fe606095399da5235afa3009e6e9fd4bb6d5141bedfe49926"
+}
