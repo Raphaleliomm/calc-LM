@@ -1,8 +1,15 @@
 """Session advance helper for the Kaggle 4B run.
 
-The 4B-token budget does not fit in one 12h session, so the kernel is pushed
-repeatedly. Each new version mounts the previous *successful* version's output
-(/kaggle/input/<slug>/{packed,training}) and continues from its checkpoint.
+The 4B-token budget does not fit in one 12h session, so the run is continued
+across sessions. Kaggle rejects a kernel that lists *itself* in kernel_sources,
+so continuation is expressed as a chain of distinct kernel slugs:
+
+    base -> base-r2 -> base-r3 -> ...
+
+Each link mounts its predecessor's output read-only at /kaggle/input/<prev>/
+and therefore reuses the packed corpus (packed/) and the resumable checkpoint
+(training/model.pt) instead of re-packing 4B tokens (~2.4h) every session.
+The chain state is kept in kaggle_chain.json next to this file.
 
 The one hard rule: never push while a version is RUNNING or QUEUED - that would
 replace the live run and throw away its progress. `decide()` encodes that rule
@@ -11,17 +18,20 @@ as a pure function so it can be tested without touching Kaggle.
 Usage:
   python advance_session.py                 # report status only (safe)
   python advance_session.py --wait          # poll until the run reaches an end state
-  python advance_session.py --wait --push   # then push the next session
+  python advance_session.py --wait --push   # then push the next link in the chain
 """
 from __future__ import annotations
 
 import argparse
+import json
+from pathlib import Path
 import re
 import subprocess
 import sys
 import time
 
 SLUG = 'raphbre/calclm-12loop-4b-pretraining'
+STATE_FILE = 'kaggle_chain.json'
 RUNNING = ('KernelWorkerStatus.RUNNING', 'KernelWorkerStatus.QUEUED')
 DONE_OK = ('KernelWorkerStatus.COMPLETE', 'KernelWorkerStatus.SUCCESS')
 DONE_BAD = ('KernelWorkerStatus.ERROR', 'KernelWorkerStatus.CANCELLED')
