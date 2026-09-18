@@ -49,6 +49,41 @@ def run_script(source, script, *args, tolerate_abort=None):
     raise subprocess.CalledProcessError(proc.returncode, proc.args)
 
 
+INPUT_ROOT = Path('/kaggle/input')
+
+
+def find_packed(root=INPUT_ROOT, fallback=None):
+    """Packed corpus to train from.
+
+    A read-only `packed/` tree mounted from a previous session (kernel_sources
+    or an attached dataset) wins; otherwise fall back to the writable working
+    directory, which the packing step fills. A manifest is required, so a
+    half-copied mount is ignored and the corpus gets re-packed instead.
+    """
+    root = Path(root)
+    if root.is_dir():
+        for manifest in sorted(root.rglob('manifest.json')):
+            if manifest.parent.name == 'packed':
+                return manifest.parent
+    return Path(fallback) if fallback is not None else None
+
+
+def find_checkpoint(root=INPUT_ROOT):
+    """Newest resumable training checkpoint mounted from a previous session.
+
+    Ordered by modification time so that chaining several sessions
+    (base -> -r2 -> -r3) always resumes from the most recent one; ties break on
+    the path to stay deterministic.
+    """
+    root = Path(root)
+    if not root.is_dir():
+        return None
+    found = [p for p in root.rglob('model.pt') if p.parent.name == 'training']
+    if not found:
+        return None
+    return max(found, key=lambda p: (p.stat().st_mtime, str(p)))
+
+
 def main():
     start = time.monotonic()
     work = Path('/kaggle/working')
@@ -75,11 +110,8 @@ def main():
     # Reuse a packed cache from an attached notebook/dataset output (read-only)
     # instead of re-packing 4B tokens (~2.4h of the session) every time.
     total_tokens = 4_000_000_000
-    packed = work / 'packed'
-    for manifest in sorted(Path('/kaggle/input').rglob('manifest.json')):
-        if manifest.parent.name == 'packed':
-            packed = manifest.parent
-            break
+    packed = find_packed(INPUT_ROOT, fallback=work / 'packed')
+    print(f'Packed corpus: {packed}', flush=True)
     run('pretokenize_fineweb.py', '--tokenizer', tokenizer, '--out-dir', packed,
         '--tokens', total_tokens,
         tolerate_abort=lambda: packed_ok(packed, total_tokens))
@@ -90,9 +122,9 @@ def main():
     if remaining <= 0:
         print('Preparation finished; attach this output to a continuation session.', flush=True)
         return
-    checkpoints = sorted(p for p in Path('/kaggle/input').rglob('model.pt')
-                         if p.parent.name == 'training')
-    resume = ['--resume', checkpoints[-1]] if checkpoints else []
+    checkpoint = find_checkpoint(INPUT_ROOT)
+    resume = ['--resume', str(checkpoint)] if checkpoint else []
+    print(f'Resume source: {checkpoint or "none (fresh run)"}', flush=True)
     # Keep the cosine schedule tied to the real budget instead of a fixed guess.
     batch_size, grad_accum, seq_len = 4, 8, 1001
     per_step = grad_accum * batch_size * (seq_len - 1)

@@ -32,6 +32,10 @@ Calc_LMs/**/checkpoints/final.pt
 Calc_LMs/**/checkpoints/*.npz
 Calc_LMs/**/checkpoints/*.bin
 Calc_LMs/**/checkpoints/*/
+# Packed token shards from pretokenize_fineweb.py (multi-GB, rebuildable)
+Calc_LMs/**/packed/
+# Generated Kaggle bundle (rebuild with package_kaggle.py; main.py embeds all sources)
+Calc_LMs/chat_agent/kaggle_push/
 
 # ===== Environment / secrets =====
 .env
