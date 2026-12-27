@@ -141,19 +141,17 @@ def export_npz(model: ChatAgentLM, out_dir: str) -> str:
     """Exportiert das trainierte Torch-Modell als NPZ fuer die numpy-Inferenz
     (ternare Codes + Alpha, fp32-Router/LoRA/Normen) und baut die
     ausgelagerte Embedding-Datei aus den gelernten Embeddings."""
-    from embedding_store import build_embedding_file
+    from embedding_store import write_embedding_file
+    from torch_model import ternary_components
 
     os.makedirs(out_dir, exist_ok=True)
     out = {'format_version': np.int64(2)}
     for name, mod in model.named_modules():
         if isinstance(mod, TernaryLinear):
-            w = mod.weight.detach().float().cpu().numpy()
-            rowwise = getattr(mod, 'rowwise', False)
-            alpha = (np.maximum(np.abs(w).mean(axis=1, keepdims=True), 1e-6)
-                     if rowwise else max(float(np.abs(w).mean()), 1e-8))
-            out[f"{name}.codes"] = np.clip(np.round(w / alpha), -1, 1).astype(np.int8)
-            out[f"{name}.alpha"] = (alpha.astype(np.float16).astype(np.float32)
-                                     if rowwise else np.float32(alpha))
+            codes, scale = ternary_components(
+                mod.weight.detach(), rowwise=getattr(mod, 'rowwise', False))
+            out[f"{name}.codes"] = codes.to(torch.int8).cpu().numpy()
+            out[f"{name}.alpha"] = scale.float().cpu().numpy()
         elif isinstance(mod, RMSNorm):
             out[f"{name}.weight"] = mod.weight.detach().float().cpu().numpy()
     sd = model.state_dict()
@@ -169,9 +167,8 @@ def export_npz(model: ChatAgentLM, out_dir: str) -> str:
     npz_path = os.path.join(out_dir, "chat_agent_state.npz")
     np.savez(npz_path, **out)
     emb_path = os.path.join(out_dir, "embedding_offloaded_ternary.bin")
-    build_embedding_file(
-        emb_path, vocab_size=model.cfg.vocab_size, dim=model.cfg.hidden_size,
-        float_weights=model.embedding.weight.detach().float().cpu().numpy())
+    # The LM head and input embeddings share the very same parameter.
+    write_embedding_file(emb_path, out["lm_head.codes"], out["lm_head.alpha"])
     cfg_path = os.path.join(out_dir, 'model_config.json')
     model.cfg.to_json(cfg_path)
     print(f"NPZ exportiert: {npz_path}\nEmbedding-Datei: {emb_path}")

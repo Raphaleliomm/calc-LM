@@ -19,6 +19,7 @@ caches stay dense.
 
 from __future__ import annotations
 
+import math
 import time
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Tuple
@@ -50,7 +51,11 @@ class ModelConfig:
 
 
 def gelu(x: np.ndarray) -> np.ndarray:
-    return 0.5 * x * (1.0 + np.tanh(np.sqrt(2.0 / np.pi) * (x + 0.044715 * x ** 3)))
+    # Match torch.nn.GELU's default erf variant. The tanh approximation can
+    # change activation rounding in the next quantized projection.
+    scaled = x * np.float32(1.0 / math.sqrt(2.0))
+    erf = np.fromiter(map(math.erf, scaled.flat), dtype=np.float32, count=x.size)
+    return 0.5 * x * (1.0 + erf.reshape(x.shape))
 
 
 def quant_act(x: np.ndarray) -> np.ndarray:
@@ -147,7 +152,7 @@ class MQAAttention:
         self.k.init_random(rng)
         self.v.init_random(rng)
         self.o.init_random(rng)
-        self._scale = 1.0 / np.sqrt(hd)
+        self._scale = np.float32(1.0 / math.sqrt(hd))
 
     def compute_kv(self, x: np.ndarray) -> Tuple[np.ndarray, np.ndarray]:
         k, _ = self.k.forward(x)
