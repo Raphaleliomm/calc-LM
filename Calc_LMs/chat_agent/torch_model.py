@@ -33,11 +33,22 @@ from torch.utils.checkpoint import checkpoint
 # ---------------------------------------------------------------------------
 # BitNet b1.58 ternare Quantisierung (STE) - identisch zu firsttry/model.py
 # ---------------------------------------------------------------------------
+def ternary_components(weight, *, rowwise=False):
+    """Use the same reduction, thresholds and stored scales in QAT and export."""
+    if rowwise:
+        weight = weight.float()
+        raw = weight.abs().mean(-1, keepdim=True).clamp(min=1e-6)
+        scale = raw.half().float()
+    else:
+        raw = scale = weight.abs().mean().clamp(min=1e-8)
+    return (weight / raw).round().clamp(-1, 1), scale
+
+
 class _TernaryQuant(torch.autograd.Function):
     @staticmethod
     def forward(ctx, weight):
-        alpha = weight.abs().mean().clamp(min=1e-8)
-        return torch.clamp(torch.round(weight / alpha), -1, 1) * alpha
+        codes, scale = ternary_components(weight)
+        return codes * scale
 
     @staticmethod
     def backward(ctx, grad_output):
@@ -47,9 +58,8 @@ class _TernaryQuant(torch.autograd.Function):
 class _RowQuant(torch.autograd.Function):
     @staticmethod
     def forward(ctx, weight):
-        raw = weight.float().abs().mean(-1, keepdim=True).clamp(min=1e-6)
-        scale = raw.half().float()
-        return (weight.float() / raw).round().clamp(-1, 1) * scale
+        codes, scale = ternary_components(weight, rowwise=True)
+        return codes * scale
 
     @staticmethod
     def backward(ctx, grad):

@@ -61,6 +61,13 @@ def build_embedding_file(path: str, vocab_size: int, dim: int, seed: int = 0,
     alpha = np.maximum(np.abs(float_weights).mean(axis=1), 1e-6).astype(np.float32)
     codes = np.clip(np.round(float_weights / alpha[:, None]), -1, 1).astype(np.int8)
 
+    return write_embedding_file(path, codes, alpha)
+
+
+def write_embedding_file(path: str, codes: np.ndarray, alpha: np.ndarray) -> float:
+    """Pack prequantized rows without recalculating QAT thresholds in NumPy."""
+    vocab_size, dim = codes.shape
+    alpha = alpha.reshape(vocab_size)
     rows = np.empty((vocab_size, bytes_per_row(dim)), dtype=np.uint8)
     for i in range(vocab_size):
         rows[i] = _pack_row(codes[i])
@@ -118,4 +125,4 @@ class OffloadedEmbedding:
 
     @property
     def file_size_bytes(self) -> int:
-        return HEADER_SIZE + self.vocab_size * (self._row_bytes + 2)
+        return self._whole.nbytes
